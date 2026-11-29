@@ -3,12 +3,89 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-11-28T18:00:00Z</updated>
+  <updated>2026-11-29T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>beautifulrem/tdl-next — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.</title>
+    <id>https://github.com/beautifulrem/tdl-next#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/beautifulrem/tdl-next"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
+
+Why: +428/day · Search
+Score: 95/100 | Language: Rust | ⭐ 857 (+428.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>Root0ne/gguf-radar — Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</title>
+    <id>https://github.com/Root0ne/gguf-radar#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Root0ne/gguf-radar"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.
+
+Why: +350/day · Search
+Score: 94/100 | Language: Python | ⭐ 350 (+350.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>forguse/ref-to-pptx-skill — Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill</title>
+    <id>https://github.com/forguse/ref-to-pptx-skill#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/forguse/ref-to-pptx-skill"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill
+
+Why: +314/day · Search
+Score: 94/100 | Language: Python | ⭐ 314 (+314.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>vix0e0e/VIctory-LITE — VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)</title>
+    <id>https://github.com/vix0e0e/VIctory-LITE#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/vix0e0e/VIctory-LITE"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)
+
+Why: +276/day · Search
+Score: 93/100 | Language: Rust | ⭐ 276 (+276.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>Reukix/Reloc — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)</title>
+    <id>https://github.com/Reukix/Reloc#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Reukix/Reloc"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+
+Why: +789/day · Search
+Score: 90/100 | Language: Swift | ⭐ 3011 (+789.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>mytechnotalent/Reverse-Engineering — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.</title>
+    <id>https://github.com/mytechnotalent/Reverse-Engineering#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mytechnotalent/Reverse-Engineering"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
+
+Why: +5.0/day · AI/ML
+Score: 59/100 | Language: Assembly | ⭐ 15280 (+5.0/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>chenwei810/Semiconductor_Manufacturing_Introduction — Introduction to Semiconductor Manufacturing</title>
+    <id>https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction#2026-11-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction"/>
+    <updated>2026-11-29T18:00:00Z</updated>
+    <published>2026-11-29T18:00:00Z</published>
+    <summary>Introduction to Semiconductor Manufacturing
+
+Why: +3.3/day · AI/ML
+Score: 57/100 | Language: Python | ⭐ 1439 (+3.3/day) | Source: ai-trending</summary>
+  </entry>
   <entry>
     <title>dazacode/vilauncher — VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.</title>
     <id>https://github.com/dazacode/vilauncher#2026-11-28</id>
@@ -888,60 +965,5 @@ Score: 96/100 | Language: Python | ⭐ 512 (+512.0/day) | Source: search</summar
 
 Why: +474/day · AI/ML
 Score: 96/100 | Language: Makefile | ⭐ 474 (+474.0/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>QwenLM/qwen-code — An open-source AI coding agent that lives in your terminal.</title>
-    <id>https://github.com/QwenLM/qwen-code#2026-11-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/QwenLM/qwen-code"/>
-    <updated>2026-11-15T18:00:00Z</updated>
-    <published>2026-11-15T18:00:00Z</published>
-    <summary>An open-source AI coding agent that lives in your terminal.
-
-Why: +306/day · Trending · 5.1x accelerating
-Score: 98/100 | Language: TypeScript | ⭐ 30496 (+305.7/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>TowerStalker/IPTV_Player_2.0 — 🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. </title>
-    <id>https://github.com/TowerStalker/IPTV_Player_2.0#2026-11-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/TowerStalker/IPTV_Player_2.0"/>
-    <updated>2026-11-15T18:00:00Z</updated>
-    <published>2026-11-15T18:00:00Z</published>
-    <summary>🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. 
-
-Why: +665/day · Search
-Score: 96/100 | Language: Rust | ⭐ 665 (+665.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Tornadovonmodify/IPTV_Player_2.0 — 🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. </title>
-    <id>https://github.com/Tornadovonmodify/IPTV_Player_2.0#2026-11-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Tornadovonmodify/IPTV_Player_2.0"/>
-    <updated>2026-11-15T18:00:00Z</updated>
-    <published>2026-11-15T18:00:00Z</published>
-    <summary>🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. 
-
-Why: +663/day · Search
-Score: 96/100 | Language: Rust | ⭐ 663 (+663.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>TorrentArrow/IPTV_Player_2.0 — 🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. </title>
-    <id>https://github.com/TorrentArrow/IPTV_Player_2.0#2026-11-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/TorrentArrow/IPTV_Player_2.0"/>
-    <updated>2026-11-15T18:00:00Z</updated>
-    <published>2026-11-15T18:00:00Z</published>
-    <summary>🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. 
-
-Why: +661/day · Search
-Score: 96/100 | Language: Rust | ⭐ 661 (+661.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>tremorbuffalospire/IPTV_Player_2.0 — 🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. </title>
-    <id>https://github.com/tremorbuffalospire/IPTV_Player_2.0#2026-11-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/tremorbuffalospire/IPTV_Player_2.0"/>
-    <updated>2026-11-15T18:00:00Z</updated>
-    <published>2026-11-15T18:00:00Z</published>
-    <summary>🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android &amp; TV Boxes. 
-
-Why: +661/day · Search
-Score: 96/100 | Language: Rust | ⭐ 661 (+661.0/day) | Source: search</summary>
   </entry>
 </feed>
