@@ -62,23 +62,16 @@
       ],
       "last_recommended": "2026-11-06T12:30:20.232442+00:00"
     },
-    "pingdotgg/t3code": {
-      "count": 2,
-      "scores": [
-        100,
-        97
-      ],
-      "last_recommended": "2026-10-30T11:02:42.080431+00:00"
-    },
     "chenwei810/Semiconductor_Manufacturing_Introduction": {
-      "count": 4,
+      "count": 5,
       "scores": [
         94,
         58,
         58,
-        55
+        55,
+        57
       ],
-      "last_recommended": "2026-11-17T13:52:48.548112+00:00"
+      "last_recommended": "2026-11-29T13:48:21.371618+00:00"
     },
     "shiyu-coder/Kronos": {
       "count": 2,
@@ -89,13 +82,14 @@
       "last_recommended": "2026-11-01T11:31:08.503154+00:00"
     },
     "mytechnotalent/Reverse-Engineering": {
-      "count": 3,
+      "count": 4,
       "scores": [
         86,
         65,
-        60
+        60,
+        59
       ],
-      "last_recommended": "2026-11-17T13:52:48.546076+00:00"
+      "last_recommended": "2026-11-29T13:48:21.370444+00:00"
     },
     "milind-soni/OpenMausBot": {
       "count": 2,
@@ -112,62 +106,6 @@
         96
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "qybaihe/bla": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-10-30T11:02:42.063236+00:00"
-    },
-    "valentderah/totk-pc-recomp": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-30T11:02:42.065334+00:00"
-    },
-    "BryceYuuu/RUN": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-30T11:02:42.067523+00:00"
-    },
-    "paipiange/nvzhuang": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-30T11:02:42.069764+00:00"
-    },
-    "ccch1mneyyy/dsh-Go": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-10-30T11:02:42.071930+00:00"
-    },
-    "yjid/kensaku": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-10-30T11:02:42.074088+00:00"
-    },
-    "oxnw/ai-phone": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-10-30T11:02:42.076206+00:00"
-    },
-    "brainstormity/LightPost": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-10-30T11:02:42.078291+00:00"
     },
     "lightpanda-io/browser": {
       "count": 1,
@@ -2213,7 +2151,77 @@
         88
       ],
       "last_recommended": "2026-11-28T13:38:12.340035+00:00"
+    },
+    "beautifulrem/tdl-next": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-11-29T13:48:21.358568+00:00"
+    },
+    "Root0ne/gguf-radar": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-11-29T13:48:21.360075+00:00"
+    },
+    "forguse/ref-to-pptx-skill": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-11-29T13:48:21.361240+00:00"
+    },
+    "vix0e0e/VIctory-LITE": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-11-29T13:48:21.362384+00:00"
+    },
+    "Reukix/Reloc": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-11-29T13:48:21.363525+00:00"
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-11-29T13:48:21.364691+00:00"
+    },
+    "kitlangton/effect-institute": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-11-29T13:48:21.365847+00:00"
+    },
+    "herreirasaint/machine-learning-signal-finder": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-11-29T13:48:21.366988+00:00"
+    },
+    "kamalnandana/viruagent-automation-cli": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-11-29T13:48:21.368136+00:00"
+    },
+    "abenalisrandolph/riverse-ai-agent": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-11-29T13:48:21.369287+00:00"
     }
   },
-  "updated_at": "2026-11-28T13:38:12.343643+00:00"
+  "updated_at": "2026-11-29T13:48:21.371632+00:00"
 }

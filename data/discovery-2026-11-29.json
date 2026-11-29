@@ -1,0 +1,379 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T13:48:21.374394",
+ "pool_size": 107,
+ "source_health": {
+  "trending": {
+   "fetched": 16,
+   "parsed": 16,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "search": {
+   "fetched": 72,
+   "parsed": 72,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 7
+  },
+  "hn": {
+   "fetched": 8,
+   "parsed": 8,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 0,
+   "parsed": 0,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 38,
+   "parsed": 38,
+   "rejected": 0,
+   "deduplicated": 3,
+   "recommended": 5
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "beautifulrem/tdl-next",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+   "language": "Rust",
+   "stars": 857,
+   "forks": 23,
+   "age_days": 2,
+   "daily_stars": 428.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "AGPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 95,
+    "acceleration": 35,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "Root0ne/gguf-radar",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "language": "Python",
+   "stars": 350,
+   "forks": 31,
+   "age_days": 1,
+   "daily_stars": 350.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "forguse/ref-to-pptx-skill",
+   "url": "https://github.com/forguse/ref-to-pptx-skill",
+   "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+   "language": "Python",
+   "stars": 314,
+   "forks": 49,
+   "age_days": 1,
+   "daily_stars": 314.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 3,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "vix0e0e/VIctory-LITE",
+   "url": "https://github.com/vix0e0e/VIctory-LITE",
+   "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+   "language": "Rust",
+   "stars": 276,
+   "forks": 36,
+   "age_days": 1,
+   "daily_stars": 276.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 4,
+   "scores": {
+    "total": 93,
+    "acceleration": 33,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "language": "Swift",
+   "stars": 3011,
+   "forks": 632,
+   "age_days": 3,
+   "daily_stars": 1003.6666666666666,
+   "real_daily_stars": 789.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "AGPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "language": "JavaScript",
+   "stars": 2108,
+   "forks": 276,
+   "age_days": 6,
+   "daily_stars": 351.3333333333333,
+   "real_daily_stars": 680.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 90,
+    "acceleration": 35,
+    "quality": 30,
+    "antispam": 25,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "kitlangton/effect-institute",
+   "url": "https://github.com/kitlangton/effect-institute",
+   "description": "Strange, semi-interactive, voice-narrated lessons for learning Effect. Built with Effect v4.",
+   "language": "TypeScript",
+   "stars": 117,
+   "forks": 15,
+   "age_days": 1,
+   "daily_stars": 117.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 7,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "herreirasaint/machine-learning-signal-finder",
+   "url": "https://github.com/herreirasaint/machine-learning-signal-finder",
+   "description": "Community-Driven Machine Learning Signal Finder for Discord and Telegram",
+   "language": "HTML",
+   "stars": 212,
+   "forks": 0,
+   "age_days": 2,
+   "daily_stars": 106.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "kamalnandana/viruagent-automation-cli",
+   "url": "https://github.com/kamalnandana/viruagent-automation-cli",
+   "description": "ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow automation a",
+   "language": "HTML",
+   "stars": 211,
+   "forks": 0,
+   "age_days": 2,
+   "daily_stars": 105.5,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 9,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "abenalisrandolph/riverse-ai-agent",
+   "url": "https://github.com/abenalisrandolph/riverse-ai-agent",
+   "description": "Riverse AI Agent: On-Device Personal AI with Persistent Memory and Offline Cognition",
+   "language": "HTML",
+   "stars": 210,
+   "forks": 0,
+   "age_days": 2,
+   "daily_stars": 105.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 10,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "mytechnotalent/Reverse-Engineering",
+   "url": "https://github.com/mytechnotalent/Reverse-Engineering",
+   "description": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
+   "language": "Assembly",
+   "stars": 15280,
+   "forks": 1705,
+   "age_days": 2480,
+   "daily_stars": 6.161290322580645,
+   "real_daily_stars": 5.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "Apache-2.0",
+   "rank": 1,
+   "scores": {
+    "total": 59,
+    "acceleration": 9,
+    "quality": 20,
+    "antispam": 30,
+    "rank_in_pool": 68,
+    "pool_size": 107,
+    "top_pct": 63.6
+   }
+  },
+  {
+   "full_name": "chenwei810/Semiconductor_Manufacturing_Introduction",
+   "url": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+   "description": "Introduction to Semiconductor Manufacturing",
+   "language": "Python",
+   "stars": 1439,
+   "forks": 144,
+   "age_days": 49,
+   "daily_stars": 29.367346938775512,
+   "real_daily_stars": 3.3333333333333335,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "NOASSERTION",
+   "rank": 2,
+   "scores": {
+    "total": 57,
+    "acceleration": 7,
+    "quality": 20,
+    "antispam": 30,
+    "rank_in_pool": 75,
+    "pool_size": 107,
+    "top_pct": 70.1
+   }
+  }
+ ]
+}
