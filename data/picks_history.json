@@ -599,7 +599,47 @@
     "es-ine/mcp": {
       "first_picked": "2026-11-27",
       "source": "github-discovery"
+    },
+    "mattzcarey/everystate": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "AL-255/ventium": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "chunkbuffer/gemma-3-local-ai-win64": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "Graysons504/liveportrait-webui": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "BjornLester82/code-blocks-session-manager-x64": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "catherinehosseini/trellis-3d-cuda": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "enameldrift/gpt-fdisk-setup": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "drawbridgeoasis19/gpt-sovits-local-ai-x64": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "piotrhanson15/stable-diffusion-webui-portable": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
+    },
+    "kiln-port/gpt4all-portable": {
+      "first_picked": "2026-11-30",
+      "source": "github-discovery"
     }
   },
-  "updated_at": "2026-11-27T14:22:14.461935+00:00"
+  "updated_at": "2026-11-30T16:13:47.583150+00:00"
 }

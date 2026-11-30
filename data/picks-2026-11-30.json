@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:13:47+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "mattzcarey/everystate",
+      "url": "https://github.com/mattzcarey/everystate",
+      "description": "lightning fast, formal verification engine",
+      "topic": "semi",
+      "language": "Rust",
+      "topics": [],
+      "license": "MIT",
+      "stars": 843,
+      "forks": 32,
+      "created_at": "2026-11-12T22:07:42Z",
+      "pushed_at": "2026-11-30T13:38:48Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 69,
+      "verified_at": "2026-11-30T16:13:44+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "AL-255/ventium",
+      "url": "https://github.com/AL-255/ventium",
+      "description": "A SystemVerilog reconstruction of the original Intel Pentium (P5 / P54C, non-MMX) microarchitecture",
+      "topic": "semi",
+      "language": "SystemVerilog",
+      "topics": [],
+      "license": "NOASSERTION",
+      "stars": 1,
+      "forks": 0,
+      "created_at": "2026-06-02T10:56:47Z",
+      "pushed_at": "2026-11-16T07:07:07Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "hn"
+        ],
+        "hn_title": "Show HN: Ventium: A Verilog Pentium Implementation That Runs Win95 and Quake",
+        "hn_score": 4,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 50,
+      "verified_at": "2026-11-30T16:13:44+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "chunkbuffer/gemma-3-local-ai-win64",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+      "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "gemma",
+        "gemma-3",
+        "gemma-3-2026",
+        "gemma-3-installer",
+        "gemma-3-local-ai",
+        "gemma-3-local-ai-win64",
+        "gemma-3-portable",
+        "gemma-3-setup",
+        "gemma-3-windows",
+        "gemma-pro"
+      ],
+      "license": "MIT",
+      "stars": 741,
+      "forks": 0,
+      "created_at": "2026-11-30T02:41:13Z",
+      "pushed_at": "2026-11-30T02:41:36Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-11-30T16:13:44+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "Graysons504/liveportrait-webui",
+      "url": "https://github.com/Graysons504/liveportrait-webui",
+      "description": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "liveportrait",
+        "liveportrait-2026",
+        "liveportrait-installer",
+        "liveportrait-portable",
+        "liveportrait-pro",
+        "liveportrait-setup",
+        "liveportrait-webui",
+        "liveportrait-windows",
+        "liveportraitpro-installer",
+        "ollama",
+        "stable-diffusion"
+      ],
+      "license": "MIT",
+      "stars": 612,
+      "forks": 0,
+      "created_at": "2026-11-29T23:11:10Z",
+      "pushed_at": "2026-11-29T23:49:32Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-11-30T16:13:45+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "BjornLester82/code-blocks-session-manager-x64",
+      "url": "https://github.com/BjornLester82/code-blocks-session-manager-x64",
+      "description": "Code::Blocks — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.6.1).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai-ide",
+        "code",
+        "code-blocks",
+        "code-blocks-2026",
+        "code-blocks-portable",
+        "code-blocks-pro",
+        "code-blocks-reset",
+        "code-blocks-session-manager-x64",
+        "code-blocks-trial-reset",
+        "code-blocks-windows",
+        "cursor-pro",
+        "windsurf"
+      ],
+      "license": "MIT",
+      "stars": 524,
+      "forks": 0,
+      "created_at": "2026-11-30T07:41:09Z",
+      "pushed_at": "2026-11-30T07:41:30Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-11-30T16:13:45+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "catherinehosseini/trellis-3d-cuda",
+      "url": "https://github.com/catherinehosseini/trellis-3d-cuda",
+      "description": "TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "ollama",
+        "stable-diffusion",
+        "trellis",
+        "trellis-3d",
+        "trellis-3d-2026",
+        "trellis-3d-cuda",
+        "trellis-3d-installer",
+        "trellis-3d-portable",
+        "trellis-3d-pro",
+        "trellis-3d-setup",
+        "trellis-3d-windows"
+      ],
+      "license": "MIT",
+      "stars": 506,
+      "forks": 0,
+      "created_at": "2026-11-30T03:42:52Z",
+      "pushed_at": "2026-11-30T03:43:15Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-11-30T16:13:45+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "enameldrift/gpt-fdisk-setup",
+      "url": "https://github.com/enameldrift/gpt-fdisk-setup",
+      "description": "GPT fdisk — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.3.2).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "gpt",
+        "gpt-fdisk",
+        "gpt-fdisk-2026",
+        "gpt-fdisk-download",
+        "gpt-fdisk-portable",
+        "gpt-fdisk-pro",
+        "gpt-fdisk-setup",
+        "gpt-fdisk-windows",
+        "gpt-fdisk-windows-11",
+        "portable-app",
+        "windows-10",
+        "windows-11"
+      ],
+      "license": "MIT",
+      "stars": 423,
+      "forks": 0,
+      "created_at": "2026-11-30T03:17:13Z",
+      "pushed_at": "2026-11-30T03:17:36Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 85,
+      "verified_at": "2026-11-30T16:13:46+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "description": "GPT-SoVITS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.5.6).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "gpt",
+        "gpt-sovits",
+        "gpt-sovits-2026",
+        "gpt-sovits-installer",
+        "gpt-sovits-local-ai",
+        "gpt-sovits-local-ai-x64",
+        "gpt-sovits-portable",
+        "gpt-sovits-pro",
+        "gpt-sovits-setup",
+        "gpt-sovits-windows",
+        "ollama"
+      ],
+      "license": "MIT",
+      "stars": 360,
+      "forks": 0,
+      "created_at": "2026-11-30T02:08:10Z",
+      "pushed_at": "2026-11-30T02:08:31Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 84,
+      "verified_at": "2026-11-30T16:13:46+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "piotrhanson15/stable-diffusion-webui-portable",
+      "url": "https://github.com/piotrhanson15/stable-diffusion-webui-portable",
+      "description": "Stable Diffusion WebUI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "stable",
+        "stable-diffusion",
+        "stable-diffusion-2026",
+        "stable-diffusion-portable",
+        "stable-diffusion-webui",
+        "stable-diffusion-webui-installer",
+        "stable-diffusion-webui-portable",
+        "stable-diffusion-webui-setup",
+        "stable-diffusion-webui-windows",
+        "stable-diffusion-windows",
+        "stablediffusionwebui",
+        "stablediffusionwebui-install"
+      ],
+      "license": "MIT",
+      "stars": 305,
+      "forks": 0,
+      "created_at": "2026-11-30T03:29:19Z",
+      "pushed_at": "2026-11-30T03:29:40Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 84,
+      "verified_at": "2026-11-30T16:13:47+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "kiln-port/gpt4all-portable",
+      "url": "https://github.com/kiln-port/gpt4all-portable",
+      "description": "GPT4All — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.3).",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "gpt4all",
+        "gpt4all-2026",
+        "gpt4all-installer",
+        "gpt4all-portable",
+        "gpt4all-pro",
+        "gpt4all-setup",
+        "gpt4all-windows",
+        "llm",
+        "ollama",
+        "stable-diffusion"
+      ],
+      "license": "MIT",
+      "stars": 289,
+      "forks": 0,
+      "created_at": "2026-11-30T03:31:53Z",
+      "pushed_at": "2026-11-30T03:32:15Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 83,
+      "verified_at": "2026-11-30T16:13:47+00:00"
+    }
+  ]
+}

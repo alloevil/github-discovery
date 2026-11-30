@@ -1,0 +1,322 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:13:47.584041",
+ "pool_size": 116,
+ "source_health": {
+  "trending": {
+   "fetched": 16,
+   "parsed": 16,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "search": {
+   "fetched": 72,
+   "parsed": 72,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 10
+  },
+  "hn": {
+   "fetched": 10,
+   "parsed": 10,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 1,
+   "parsed": 1,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 39,
+   "parsed": 39,
+   "rejected": 0,
+   "deduplicated": 2,
+   "recommended": 0
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "leaf7684/windows-modern-media-player",
+   "url": "https://github.com/leaf7684/windows-modern-media-player",
+   "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+   "language": "C#",
+   "stars": 1388,
+   "forks": 0,
+   "age_days": 3,
+   "daily_stars": 462.6666666666667,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 17
+   }
+  },
+  {
+   "full_name": "oatraven/pro-tools-audio-x64",
+   "url": "https://github.com/oatraven/pro-tools-audio-x64",
+   "description": "Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).",
+   "language": "Python",
+   "stars": 786,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 786.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 2,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "syscall879/nsp-box-emulator-x64",
+   "url": "https://github.com/syscall879/nsp-box-emulator-x64",
+   "description": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).",
+   "language": "Python",
+   "stars": 759,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 759.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 3,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "chunkbuffer/gemma-3-local-ai-win64",
+   "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+   "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+   "language": "Python",
+   "stars": 741,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 741.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 4,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "sparktart87/localsend-pro",
+   "url": "https://github.com/sparktart87/localsend-pro",
+   "description": "LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+   "language": "Python",
+   "stars": 677,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 677.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "tantivyassembly/american-truck-simulator-companion-x64",
+   "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+   "description": "American Truck Simulator — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.8.1).",
+   "language": "Python",
+   "stars": 673,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 673.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 6,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "statorwander4815/reaper-daw",
+   "url": "https://github.com/statorwander4815/reaper-daw",
+   "description": "Reaper DAW — Standalone Windows 10/11 (x64) Reaper DAW portable studio, VST3 audio workstation, and setup package.",
+   "language": "Python",
+   "stars": 664,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 664.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "Graysons504/liveportrait-webui",
+   "url": "https://github.com/Graysons504/liveportrait-webui",
+   "description": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
+   "language": "Python",
+   "stars": 612,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 612.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 8,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "BjornLester82/code-blocks-session-manager-x64",
+   "url": "https://github.com/BjornLester82/code-blocks-session-manager-x64",
+   "description": "Code::Blocks — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.6.1).",
+   "language": "Python",
+   "stars": 524,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 524.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "catherinehosseini/trellis-3d-cuda",
+   "url": "https://github.com/catherinehosseini/trellis-3d-cuda",
+   "description": "TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).",
+   "language": "Python",
+   "stars": 506,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 506.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  }
+ ],
+ "repeat": []
+}

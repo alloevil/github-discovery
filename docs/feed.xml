@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-11-29T18:00:00Z</updated>
+  <updated>2026-11-30T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>leaf7684/windows-modern-media-player — Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.</title>
+    <id>https://github.com/leaf7684/windows-modern-media-player#2026-11-30</id>
+    <link rel="alternate" type="text/html" href="https://github.com/leaf7684/windows-modern-media-player"/>
+    <updated>2026-11-30T18:00:00Z</updated>
+    <published>2026-11-30T18:00:00Z</published>
+    <summary>Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.
+
+Why: +463/day · Search
+Score: 96/100 | Language: C# | ⭐ 1388 (+462.7/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>oatraven/pro-tools-audio-x64 — Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).</title>
+    <id>https://github.com/oatraven/pro-tools-audio-x64#2026-11-30</id>
+    <link rel="alternate" type="text/html" href="https://github.com/oatraven/pro-tools-audio-x64"/>
+    <updated>2026-11-30T18:00:00Z</updated>
+    <published>2026-11-30T18:00:00Z</published>
+    <summary>Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).
+
+Why: +786/day · Search
+Score: 96/100 | Language: Python | ⭐ 786 (+786.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>syscall879/nsp-box-emulator-x64 — NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).</title>
+    <id>https://github.com/syscall879/nsp-box-emulator-x64#2026-11-30</id>
+    <link rel="alternate" type="text/html" href="https://github.com/syscall879/nsp-box-emulator-x64"/>
+    <updated>2026-11-30T18:00:00Z</updated>
+    <published>2026-11-30T18:00:00Z</published>
+    <summary>NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).
+
+Why: +759/day · Search
+Score: 96/100 | Language: Python | ⭐ 759 (+759.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>chunkbuffer/gemma-3-local-ai-win64 — Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).</title>
+    <id>https://github.com/chunkbuffer/gemma-3-local-ai-win64#2026-11-30</id>
+    <link rel="alternate" type="text/html" href="https://github.com/chunkbuffer/gemma-3-local-ai-win64"/>
+    <updated>2026-11-30T18:00:00Z</updated>
+    <published>2026-11-30T18:00:00Z</published>
+    <summary>Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).
+
+Why: +741/day · Search
+Score: 96/100 | Language: Python | ⭐ 741 (+741.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>sparktart87/localsend-pro — LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).</title>
+    <id>https://github.com/sparktart87/localsend-pro#2026-11-30</id>
+    <link rel="alternate" type="text/html" href="https://github.com/sparktart87/localsend-pro"/>
+    <updated>2026-11-30T18:00:00Z</updated>
+    <published>2026-11-30T18:00:00Z</published>
+    <summary>LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).
+
+Why: +677/day · Search
+Score: 96/100 | Language: Python | ⭐ 677 (+677.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>beautifulrem/tdl-next — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.</title>
     <id>https://github.com/beautifulrem/tdl-next#2026-11-29</id>
@@ -910,60 +965,5 @@ Score: 90/100 | Language: JavaScript | ⭐ 305060 (+650.7/day) | Source: trendin
 
 Why: +6.3/day · AI/ML
 Score: 60/100 | Language: Assembly | ⭐ 15201 (+6.3/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>ag-ui-protocol/ag-ui — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</title>
-    <id>https://github.com/ag-ui-protocol/ag-ui#2026-11-16</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ag-ui-protocol/ag-ui"/>
-    <updated>2026-11-16T18:00:00Z</updated>
-    <published>2026-11-16T18:00:00Z</published>
-    <summary>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-Why: +844/day · Trending · 25.6x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 18389 (+844.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>dream-num/univer — Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.</title>
-    <id>https://github.com/dream-num/univer#2026-11-16</id>
-    <link rel="alternate" type="text/html" href="https://github.com/dream-num/univer"/>
-    <updated>2026-11-16T18:00:00Z</updated>
-    <published>2026-11-16T18:00:00Z</published>
-    <summary>Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-
-Why: +2259/day · Trending · 124.1x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 27475 (+2259.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>yetanotherbrowser/yab — Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion</title>
-    <id>https://github.com/yetanotherbrowser/yab#2026-11-16</id>
-    <link rel="alternate" type="text/html" href="https://github.com/yetanotherbrowser/yab"/>
-    <updated>2026-11-16T18:00:00Z</updated>
-    <published>2026-11-16T18:00:00Z</published>
-    <summary>Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion
-
-Why: +517/day · Search
-Score: 96/100 | Language: Swift | ⭐ 517 (+517.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>n4ze3m/tiny-voca — A 4.5M-parameter two-voice English text-to-speech model, trained from scratch</title>
-    <id>https://github.com/n4ze3m/tiny-voca#2026-11-16</id>
-    <link rel="alternate" type="text/html" href="https://github.com/n4ze3m/tiny-voca"/>
-    <updated>2026-11-16T18:00:00Z</updated>
-    <published>2026-11-16T18:00:00Z</published>
-    <summary>A 4.5M-parameter two-voice English text-to-speech model, trained from scratch
-
-Why: +512/day · Search
-Score: 96/100 | Language: Python | ⭐ 512 (+512.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>YellowLaborerMarket/Gemini-Config-Checker- — Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </title>
-    <id>https://github.com/YellowLaborerMarket/Gemini-Config-Checker-#2026-11-16</id>
-    <link rel="alternate" type="text/html" href="https://github.com/YellowLaborerMarket/Gemini-Config-Checker-"/>
-    <updated>2026-11-16T18:00:00Z</updated>
-    <published>2026-11-16T18:00:00Z</published>
-    <summary>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) 
-
-Why: +474/day · AI/ML
-Score: 96/100 | Language: Makefile | ⭐ 474 (+474.0/day) | Source: ai-trending</summary>
   </entry>
 </feed>

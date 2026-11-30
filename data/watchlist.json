@@ -1,75 +1,5 @@
 {
  "repos": {
-  "QwenLM/qwen-code": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 30495,
-   "score_at_discovery": 98,
-   "source_at_discovery": "trending"
-  },
-  "TowerStalker/IPTV_Player_2.0": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 665,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "Tornadovonmodify/IPTV_Player_2.0": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 663,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "TorrentArrow/IPTV_Player_2.0": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 661,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "tremorbuffalospire/IPTV_Player_2.0": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 661,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "TurquoiseFarmer/IPTV_Player_2.0": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 660,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "ashhart/TensorFold": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 2229,
-   "score_at_discovery": 94,
-   "source_at_discovery": "trending"
-  },
-  "Noniv/abyssal-garden": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 687,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "haziqahmedqasmi/PeakCut": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 334,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "mit-han-lab/pear": {
-   "first_seen": "2026-11-15",
-   "until": "2026-11-29",
-   "stars_at_discovery": 250,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
   "ag-ui-protocol/ag-ui": {
    "first_seen": "2026-11-16",
    "until": "2026-11-30",
@@ -1077,7 +1007,77 @@
    "stars_at_discovery": 1439,
    "score_at_discovery": 57,
    "source_at_discovery": "ai-trending"
+  },
+  "leaf7684/windows-modern-media-player": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 1388,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "oatraven/pro-tools-audio-x64": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 786,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "syscall879/nsp-box-emulator-x64": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 759,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "chunkbuffer/gemma-3-local-ai-win64": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 741,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "sparktart87/localsend-pro": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 677,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "tantivyassembly/american-truck-simulator-companion-x64": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 673,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "statorwander4815/reaper-daw": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 664,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "Graysons504/liveportrait-webui": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 612,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "BjornLester82/code-blocks-session-manager-x64": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 524,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "catherinehosseini/trellis-3d-cuda": {
+   "first_seen": "2026-11-30",
+   "until": "2026-12-14",
+   "stars_at_discovery": 506,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-11-29T13:51:42.051366+00:00"
+ "updated_at": "2026-11-30T16:17:47.156664+00:00"
 }

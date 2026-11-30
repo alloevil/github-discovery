@@ -107,76 +107,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "lightpanda-io/browser": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-10-31T10:37:36.340829+00:00"
-    },
-    "macro-inc/macro": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-10-31T10:37:36.342549+00:00"
-    },
-    "lexifina/global-law": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-31T10:37:36.343834+00:00"
-    },
-    "kevinraymond/florilegium": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-31T10:37:36.345145+00:00"
-    },
-    "physicsdolphin/nv-uefi-unlocker": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-10-31T10:37:36.346453+00:00"
-    },
-    "expo/skills": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-10-31T10:37:36.347713+00:00"
-    },
-    "QuantumBladesmith/FPS-Optimizer-Universal-Game-Performance-Booster-2026": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-10-31T10:37:36.349025+00:00"
-    },
-    "TinsmithConsole60/Roblox-Account-Manager-Multi-Account-Tool-2026": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-10-31T10:37:36.350297+00:00"
-    },
-    "N1nEmAn/sapper-v2": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-10-31T10:37:36.351610+00:00"
-    },
-    "Pika-Labs/Pika-H3-Flex": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-10-31T10:37:36.352913+00:00"
-    },
     "Donchitos/Claude-Code-Game-Studios": {
       "count": 1,
       "scores": [
@@ -2221,7 +2151,77 @@
         89
       ],
       "last_recommended": "2026-11-29T13:48:21.369287+00:00"
+    },
+    "leaf7684/windows-modern-media-player": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.842912+00:00"
+    },
+    "oatraven/pro-tools-audio-x64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.845197+00:00"
+    },
+    "syscall879/nsp-box-emulator-x64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.847244+00:00"
+    },
+    "chunkbuffer/gemma-3-local-ai-win64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.849258+00:00"
+    },
+    "sparktart87/localsend-pro": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.851311+00:00"
+    },
+    "tantivyassembly/american-truck-simulator-companion-x64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.853307+00:00"
+    },
+    "statorwander4815/reaper-daw": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.855296+00:00"
+    },
+    "Graysons504/liveportrait-webui": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.857648+00:00"
+    },
+    "BjornLester82/code-blocks-session-manager-x64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.859630+00:00"
+    },
+    "catherinehosseini/trellis-3d-cuda": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-11-30T16:13:43.861615+00:00"
     }
   },
-  "updated_at": "2026-11-29T13:48:21.371632+00:00"
+  "updated_at": "2026-11-30T16:13:43.861640+00:00"
 }
