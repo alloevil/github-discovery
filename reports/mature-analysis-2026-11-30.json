@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-30",
+  "stats": {
+    "recommendations": 1189,
+    "labelled": 777,
+    "coverage_pct": 65.3,
+    "median_growth": 54.7,
+    "quartile_cut_pct": 150.2,
+    "table": [
+      {
+        "bucket": "90–100",
+        "n": 631,
+        "breakout_rate": 19.3,
+        "median_growth": 55.0,
+        "insufficient": false
+      },
+      {
+        "bucket": "80–89",
+        "n": 142,
+        "breakout_rate": 18.3,
+        "median_growth": 52.0,
+        "insufficient": false
+      },
+      {
+        "bucket": "70–79",
+        "n": 2,
+        "breakout_rate": 0.0,
+        "median_growth": 13.8,
+        "insufficient": true
+      },
+      {
+        "bucket": "60–69",
+        "n": 2,
+        "breakout_rate": 0.0,
+        "median_growth": 44.4,
+        "insufficient": true
+      },
+      {
+        "bucket": "<60",
+        "n": 0,
+        "breakout_rate": null,
+        "median_growth": null,
+        "insufficient": true
+      }
+    ],
+    "unlabelled": 412,
+    "min_bucket_n": 20
+  },
+  "source_groups": [
+    {
+      "source": "ai-trending",
+      "n": 30,
+      "breakout_rate": 23.3,
+      "median_growth": 43.2,
+      "insufficient": false
+    },
+    {
+      "source": "hf-papers",
+      "n": 9,
+      "breakout_rate": 33.3,
+      "median_growth": 79.5,
+      "insufficient": true
+    },
+    {
+      "source": "hn",
+      "n": 30,
+      "breakout_rate": 13.3,
+      "median_growth": 45.6,
+      "insufficient": false
+    },
+    {
+      "source": "hn+hf-papers",
+      "n": 2,
+      "breakout_rate": 50.0,
+      "median_growth": 176.2,
+      "insufficient": true
+    },
+    {
+      "source": "rising",
+      "n": 20,
+      "breakout_rate": 40.0,
+      "median_growth": 158.6,
+      "insufficient": false
+    },
+    {
+      "source": "search",
+      "n": 407,
+      "breakout_rate": 25.3,
+      "median_growth": 96.2,
+      "insufficient": false
+    },
+    {
+      "source": "search+ai-trending",
+      "n": 24,
+      "breakout_rate": 25.0,
+      "median_growth": 133.6,
+      "insufficient": false
+    },
+    {
+      "source": "search+ai-trending+hf-papers",
+      "n": 1,
+      "breakout_rate": 0.0,
+      "median_growth": 77.0,
+      "insufficient": true
+    },
+    {
+      "source": "search+hf-papers",
+      "n": 3,
+      "breakout_rate": 0.0,
+      "median_growth": 77.7,
+      "insufficient": true
+    },
+    {
+      "source": "search+hn",
+      "n": 3,
+      "breakout_rate": 33.3,
+      "median_growth": 97.9,
+      "insufficient": true
+    },
+    {
+      "source": "search+rising",
+      "n": 11,
+      "breakout_rate": 45.5,
+      "median_growth": 129.0,
+      "insufficient": true
+    },
+    {
+      "source": "trending",
+      "n": 236,
+      "breakout_rate": 4.2,
+      "median_growth": 11.0,
+      "insufficient": false
+    },
+    {
+      "source": "trending+hn",
+      "n": 1,
+      "breakout_rate": 0.0,
+      "median_growth": 5.2,
+      "insufficient": true
+    }
+  ],
+  "age_groups": [
+    {
+      "bucket": "0–2d",
+      "n": 376,
+      "breakout_rate": 29.0,
+      "median_growth": 98.7,
+      "insufficient": false
+    },
+    {
+      "bucket": "3–13d",
+      "n": 143,
+      "breakout_rate": 17.5,
+      "median_growth": 75.3,
+      "insufficient": false
+    },
+    {
+      "bucket": "14–59d",
+      "n": 12,
+      "breakout_rate": 16.7,
+      "median_growth": 68.9,
+      "insufficient": true
+    },
+    {
+      "bucket": "60d+",
+      "n": 246,
+      "breakout_rate": 4.9,
+      "median_growth": 11.2,
+      "insufficient": false
+    }
+  ],
+  "star_groups": [
+    {
+      "bucket": "0–99",
+      "n": 12,
+      "breakout_rate": 25.0,
+      "median_growth": 92.8,
+      "insufficient": true
+    },
+    {
+      "bucket": "100–999",
+      "n": 471,
+      "breakout_rate": 26.1,
+      "median_growth": 93.5,
+      "insufficient": false
+    },
+    {
+      "bucket": "1k–9.9k",
+      "n": 136,
+      "breakout_rate": 13.2,
+      "median_growth": 51.4,
+      "insufficient": false
+    },
+    {
+      "bucket": "10k+",
+      "n": 158,
+      "breakout_rate": 2.5,
+      "median_growth": 6.4,
+      "insufficient": false
+    }
+  ]
+}
