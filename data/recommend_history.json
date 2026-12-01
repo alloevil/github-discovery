@@ -1,7 +1,7 @@
 {
   "repos": {
     "obra/superpowers": {
-      "count": 13,
+      "count": 14,
       "scores": [
         100,
         100,
@@ -15,9 +15,10 @@
         90,
         92,
         90,
-        91
+        91,
+        67
       ],
-      "last_recommended": "2026-11-24T15:19:12.190644+00:00"
+      "last_recommended": "2026-12-01T23:12:49.751877+00:00"
     },
     "affaan-m/ECC": {
       "count": 10,
@@ -73,14 +74,6 @@
       ],
       "last_recommended": "2026-11-29T13:48:21.371618+00:00"
     },
-    "shiyu-coder/Kronos": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-01T11:31:08.503154+00:00"
-    },
     "mytechnotalent/Reverse-Engineering": {
       "count": 4,
       "scores": [
@@ -106,76 +99,6 @@
         96
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "Donchitos/Claude-Code-Game-Studios": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-01T11:31:08.483572+00:00"
-    },
-    "patch-gg/pixelfx": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-01T11:31:08.486099+00:00"
-    },
-    "Djihads80/Eglantine": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-01T11:31:08.488005+00:00"
-    },
-    "Arjun-Ingole/hop": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-01T11:31:08.489898+00:00"
-    },
-    "storytold/craft-anything": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-01T11:31:08.491825+00:00"
-    },
-    "hyz317/HairDeck": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-01T11:31:08.493734+00:00"
-    },
-    "redjellyfishrampart/Bunny-Hop-Script-Auto-Bhop-Movement-Tool-2026": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-01T11:31:08.495625+00:00"
-    },
-    "Centiplatrap/pc-game-fps-doctor": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-01T11:31:08.497509+00:00"
-    },
-    "haydenschmitty/floorplan": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-01T11:31:08.499363+00:00"
-    },
-    "ShineFinancialStrut/game-server-route-racer": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-01T11:31:08.501261+00:00"
     },
     "hyprwm/Hyprland": {
       "count": 1,
@@ -1228,20 +1151,22 @@
       "last_recommended": "2026-11-16T13:10:37.131730+00:00"
     },
     "elementalsouls/Claude-BugHunter": {
-      "count": 2,
+      "count": 3,
       "scores": [
+        100,
         100,
         100
       ],
-      "last_recommended": "2026-11-24T15:19:12.186881+00:00"
+      "last_recommended": "2026-12-01T23:12:49.746164+00:00"
     },
     "mvanhorn/last30days-skill": {
-      "count": 2,
+      "count": 3,
       "scores": [
         100,
-        99
+        99,
+        100
       ],
-      "last_recommended": "2026-11-24T15:19:12.188136+00:00"
+      "last_recommended": "2026-12-01T23:12:49.749247+00:00"
     },
     "Tencent/LoopForge": {
       "count": 1,
@@ -1272,12 +1197,13 @@
       "last_recommended": "2026-11-17T13:52:48.531726+00:00"
     },
     "google-labs-code/stitch-skills": {
-      "count": 2,
+      "count": 3,
       "scores": [
         98,
-        99
+        99,
+        100
       ],
-      "last_recommended": "2026-11-24T15:19:12.189392+00:00"
+      "last_recommended": "2026-12-01T23:12:49.750567+00:00"
     },
     "joshpuckett/allo": {
       "count": 1,
@@ -2221,7 +2147,77 @@
         96
       ],
       "last_recommended": "2026-11-30T16:13:43.861615+00:00"
+    },
+    "readmet3xt-lab/foxhound": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-01T23:12:49.724812+00:00"
+    },
+    "Nwflower/Reims-Go": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-01T23:12:49.726349+00:00"
+    },
+    "uplandmiller/claude-code-cli-studio-x64": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-01T23:12:49.727851+00:00"
+    },
+    "antfu/img-auto-parallax": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-01T23:12:49.729166+00:00"
+    },
+    "QuixiAI/nvdriver": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-01T23:12:49.735283+00:00"
+    },
+    "plug650/geoserver-pro-x64": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-01T23:12:49.738633+00:00"
+    },
+    "quiccheese/code-blocks-session-manager": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-01T23:12:49.741121+00:00"
+    },
+    "finiteloop/truss": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-01T23:12:49.742383+00:00"
+    },
+    "vktory6/VKtory": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-01T23:12:49.743692+00:00"
+    },
+    "morainefailover5640/rabby-wallet-bot-cli": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-01T23:12:49.744957+00:00"
     }
   },
-  "updated_at": "2026-11-30T16:13:43.861640+00:00"
+  "updated_at": "2026-12-01T23:12:49.751905+00:00"
 }
