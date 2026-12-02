@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T06:09:11.973198",
+ "pool_size": 97,
+ "source_health": {
+  "trending": {
+   "fetched": 16,
+   "parsed": 16,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "search": {
+   "fetched": 66,
+   "parsed": 66,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 5
+  },
+  "hn": {
+   "fetched": 5,
+   "parsed": 5,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 2,
+   "parsed": 2,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 34,
+   "parsed": 34,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 5
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "hedgerowriverbed/rustdesk-pro",
+   "url": "https://github.com/hedgerowriverbed/rustdesk-pro",
+   "description": "Rustdesk, Rustdesk Windows, Rustdesk, RustDesk",
+   "language": "Python",
+   "stars": 354,
+   "forks": 14,
+   "age_days": 2,
+   "daily_stars": 177.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 1,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "forth288/code-blocks-session-manager",
+   "url": "https://github.com/forth288/code-blocks-session-manager",
+   "description": "Code::Blocks — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.8.5).",
+   "language": "Python",
+   "stars": 334,
+   "forks": 0,
+   "age_days": 2,
+   "daily_stars": 167.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 2,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "arashpalmer875/sd-xl-offset-example-lora-1-portable-x64",
+   "url": "https://github.com/arashpalmer875/sd-xl-offset-example-lora-1-portable-x64",
+   "description": "sd xl offset example-lora 1.0.safetensors Sd Xl Offset Example Lora 1 Portable, Sd Xl Offset Example Lora 1 Portable, sd xl offset example-lora 1.0.safeten",
+   "language": "Python",
+   "stars": 169,
+   "forks": 10,
+   "age_days": 1,
+   "daily_stars": 169.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 3,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "phillip3275/parallels-desktop-setup",
+   "url": "https://github.com/phillip3275/parallels-desktop-setup",
+   "description": "Parallels Desktop, Parallels Desktop Windows, Parallels Desktop, Parallels Desktop",
+   "language": "Python",
+   "stars": 388,
+   "forks": 15,
+   "age_days": 1,
+   "daily_stars": 388.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 4,
+   "scores": {
+    "total": 90,
+    "acceleration": 35,
+    "quality": 30,
+    "antispam": 25,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "lantern665/meteora-dlmm-bot-cli",
+   "url": "https://github.com/lantern665/meteora-dlmm-bot-cli",
+   "description": "Meteora DLMM Bot, Meteora DLMM Bot Download Free Windows x64, Meteora DLMM Bot Pro Portable Setup Studio Edition, Meteora Dlmm Bot Cli",
+   "language": "TypeScript",
+   "stars": 241,
+   "forks": 12,
+   "age_days": 2,
+   "daily_stars": 120.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "prairiesshd93/jito-mev-shredstream-bot-trading",
+   "url": "https://github.com/prairiesshd93/jito-mev-shredstream-bot-trading",
+   "description": "Jito MEV Shredstream Bot, Jito MEV Shredstream Bot Download Free Windows x64, Jito MEV Shredstream Bot Pro Portable Setup Studio Edition, Jito Mev Shredstream B",
+   "language": "TypeScript",
+   "stars": 237,
+   "forks": 16,
+   "age_days": 2,
+   "daily_stars": 118.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 6,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "gaborhood/ldsr-portable",
+   "url": "https://github.com/gaborhood/ldsr-portable",
+   "description": "LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
+   "language": "Python",
+   "stars": 215,
+   "forks": 0,
+   "age_days": 2,
+   "daily_stars": 107.5,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "HSgod/ps5-fpsunlocker-gta6",
+   "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+   "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+   "language": "C",
+   "stars": 663,
+   "forks": 35,
+   "age_days": 5,
+   "daily_stars": 132.6,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 88,
+    "acceleration": 28,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "shashanks44/play-ht-pro-2026",
+   "url": "https://github.com/shashanks44/play-ht-pro-2026",
+   "description": "Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.",
+   "language": "Rust",
+   "stars": 274,
+   "forks": 0,
+   "age_days": 3,
+   "daily_stars": 91.33333333333333,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 88,
+    "acceleration": 28,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "volkannowak/matlab-r2024b",
+   "url": "https://github.com/volkannowak/matlab-r2024b",
+   "description": "Matlab R2024b for Windows 10/11. Analyzes data, develops algorithms and builds Simulink models, letting engineers and scientists run simulations, process signals and generate code for embedded hardware.",
+   "language": "Rust",
+   "stars": 265,
+   "forks": 0,
+   "age_days": 3,
+   "daily_stars": 88.33333333333333,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 88,
+    "acceleration": 28,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  }
+ ],
+ "repeat": []
+}

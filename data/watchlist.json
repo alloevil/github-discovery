@@ -1,96 +1,5 @@
 {
  "repos": {
-  "elementalsouls/Claude-BugHunter": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 8295,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "mvanhorn/last30days-skill": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 68619,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "Tencent/LoopForge": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 2843,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "getarcaneapp/arcane": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 9084,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "sveltejs/svelte": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 89306,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "google-research/paper-orchestra": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 2272,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "google-labs-code/stitch-skills": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 9941,
-   "score_at_discovery": 98,
-   "source_at_discovery": "trending"
-  },
-  "joshpuckett/allo": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 702,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "sybil-solutions/inference-optimisation-skill": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 609,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "boringmarketer/boring-marketing-skills": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 383,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "obra/superpowers": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 319008,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "affaan-m/ECC": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 305060,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "mytechnotalent/Reverse-Engineering": {
-   "first_seen": "2026-11-17",
-   "until": "2026-12-01",
-   "stars_at_discovery": 15201,
-   "score_at_discovery": 60,
-   "source_at_discovery": "ai-trending"
-  },
   "NVIDIA/SkillEvaluator": {
    "first_seen": "2026-11-18",
    "until": "2026-12-02",
@@ -1077,7 +986,77 @@
    "stars_at_discovery": 282,
    "score_at_discovery": 93,
    "source_at_discovery": "search"
+  },
+  "hedgerowriverbed/rustdesk-pro": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 354,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "forth288/code-blocks-session-manager": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 334,
+   "score_at_discovery": 91,
+   "source_at_discovery": "ai-trending"
+  },
+  "arashpalmer875/sd-xl-offset-example-lora-1-portable-x64": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 169,
+   "score_at_discovery": 91,
+   "source_at_discovery": "ai-trending"
+  },
+  "phillip3275/parallels-desktop-setup": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 388,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "lantern665/meteora-dlmm-bot-cli": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 241,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "prairiesshd93/jito-mev-shredstream-bot-trading": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 237,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "gaborhood/ldsr-portable": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 215,
+   "score_at_discovery": 89,
+   "source_at_discovery": "ai-trending"
+  },
+  "HSgod/ps5-fpsunlocker-gta6": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 663,
+   "score_at_discovery": 88,
+   "source_at_discovery": "search"
+  },
+  "shashanks44/play-ht-pro-2026": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 274,
+   "score_at_discovery": 88,
+   "source_at_discovery": "ai-trending"
+  },
+  "volkannowak/matlab-r2024b": {
+   "first_seen": "2026-12-02",
+   "until": "2026-12-16",
+   "stars_at_discovery": 265,
+   "score_at_discovery": 88,
+   "source_at_discovery": "ai-trending"
   }
  },
- "updated_at": "2026-12-01T23:16:46.190133+00:00"
+ "updated_at": "2026-12-02T06:12:23.699178+00:00"
 }
