@@ -639,7 +639,47 @@
     "kiln-port/gpt4all-portable": {
       "first_picked": "2026-11-30",
       "source": "github-discovery"
+    },
+    "analogdevicesinc/hdl": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "darklife/darkriscv": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "theNetworkChuck/the-burrow": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "joeseesun/qiaomu-ui-learn-agy": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "QwenAudio/Qwen-Audio-Jev": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "nileshgroup1991/izotope-nectar-4": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "xuliang2024/wechat-notify-agent": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "suki052/unspoken-heart": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
+    },
+    "duyunzhoudyz/CV-Tailor": {
+      "first_picked": "2026-12-03",
+      "source": "github-discovery"
     }
   },
-  "updated_at": "2026-11-30T16:13:47.583150+00:00"
+  "updated_at": "2026-12-03T04:21:03.034681+00:00"
 }

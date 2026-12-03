@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T04:21:03.035372",
+ "pool_size": 96,
+ "source_health": {
+  "trending": {
+   "fetched": 16,
+   "parsed": 16,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 1
+  },
+  "search": {
+   "fetched": 65,
+   "parsed": 65,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 10
+  },
+  "hn": {
+   "fetched": 10,
+   "parsed": 10,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 0,
+   "parsed": 0,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 21,
+   "parsed": 21,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 0
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "paipiange/uncensored-nsfw-ai-zh",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+   "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "language": "HTML",
+   "stars": 916,
+   "forks": 196,
+   "age_days": 1,
+   "daily_stars": 916.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 1,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "mxhm11cr/WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "language": "C++",
+   "stars": 953,
+   "forks": 69,
+   "age_days": 1,
+   "daily_stars": 953.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": false,
+   "rank": 2,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "Futureppo/fuck_baidunetdisk",
+   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+   "description": "去你妈的限速，百度网盘不限速下载！",
+   "language": "Go",
+   "stars": 519,
+   "forks": 162,
+   "age_days": 2,
+   "daily_stars": 259.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 91,
+    "acceleration": 33,
+    "quality": 28,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "theNetworkChuck/the-burrow",
+   "url": "https://github.com/theNetworkChuck/the-burrow",
+   "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+   "language": "TypeScript",
+   "stars": 219,
+   "forks": 54,
+   "age_days": 2,
+   "daily_stars": 109.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "lobomfz/VIctory-xmem",
+   "url": "https://github.com/lobomfz/VIctory-xmem",
+   "description": "",
+   "language": "Rust",
+   "stars": 1579,
+   "forks": 351,
+   "age_days": 5,
+   "daily_stars": 315.8,
+   "real_daily_stars": 525.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 88,
+    "acceleration": 33,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "joeseesun/qiaomu-ui-learn-agy",
+   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+   "description": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.",
+   "language": "TypeScript",
+   "stars": 178,
+   "forks": 15,
+   "age_days": 2,
+   "daily_stars": 89.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 88,
+    "acceleration": 28,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 17
+   }
+  },
+  {
+   "full_name": "LumineResearch/Lumine2",
+   "url": "https://github.com/LumineResearch/Lumine2",
+   "description": "",
+   "language": "Python",
+   "stars": 384,
+   "forks": 40,
+   "age_days": 2,
+   "daily_stars": 192.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 86,
+    "acceleration": 31,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "QwenAudio/Qwen-Audio-Jev",
+   "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+   "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditioned forward pass, without autoregressive answer generation or free-text answer parsing.",
+   "language": "Python",
+   "stars": 183,
+   "forks": 18,
+   "age_days": 3,
+   "daily_stars": 61.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 86,
+    "acceleration": 26,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "flatwhiteflow/flatwhite-ha",
+   "url": "https://github.com/flatwhiteflow/flatwhite-ha",
+   "description": "Flatwhite: a Liquid Glass dashboard for Home Assistant, with glass panels, one moving light, and rich cards for lights, music, coffee, TV, dishwasher, Tesla and robot vacuums.",
+   "language": "TypeScript",
+   "stars": 147,
+   "forks": 12,
+   "age_days": 3,
+   "daily_stars": 49.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 85,
+    "acceleration": 25,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "syncproxybyte/crystaldiskinfo-pro",
+   "url": "https://github.com/syncproxybyte/crystaldiskinfo-pro",
+   "description": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your files.",
+   "language": "Rust",
+   "stars": 337,
+   "forks": 0,
+   "age_days": 4,
+   "daily_stars": 84.25,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 85,
+    "acceleration": 25,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 11
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars": 21157,
+   "forks": 2511,
+   "age_days": 314,
+   "daily_stars": 67.37898089171975,
+   "real_daily_stars": 246.0,
+   "watchers": 91,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 93,
+    "acceleration": 37,
+    "quality": 26,
+    "antispam": 30,
+    "quality_bonus": 17
+   }
+  }
+ ]
+}

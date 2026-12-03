@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:21:03+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "analogdevicesinc/hdl",
+      "url": "https://github.com/analogdevicesinc/hdl",
+      "description": "HDL libraries and projects",
+      "topic": "semi",
+      "language": "Tcl",
+      "topics": [
+        "analog-devices",
+        "fpga",
+        "hacktoberfest",
+        "hdl",
+        "jesd204b",
+        "verilog"
+      ],
+      "license": "NOASSERTION",
+      "stars": 2072,
+      "forks": 1704,
+      "created_at": "2014-02-20T20:49:14Z",
+      "pushed_at": "2026-12-02T17:41:42Z",
+      "growth": {
+        "since": "2026-12-02",
+        "window_days": 1,
+        "stars_gained": 1,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 60,
+      "verified_at": "2026-12-03T04:21:00+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "darklife/darkriscv",
+      "url": "https://github.com/darklife/darkriscv",
+      "description": "opensouce RISC-V cpu core implemented in Verilog from scratch in one night!",
+      "topic": "semi",
+      "language": "Verilog",
+      "topics": [
+        "core",
+        "fpga",
+        "risc-v",
+        "riscv",
+        "verilog"
+      ],
+      "license": "BSD-3-Clause",
+      "stars": 2646,
+      "forks": 332,
+      "created_at": "2018-08-19T18:55:50Z",
+      "pushed_at": "2026-11-30T01:44:41Z",
+      "growth": {
+        "since": "2026-11-26",
+        "window_days": 7,
+        "stars_gained": 2,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 54,
+      "verified_at": "2026-12-03T04:21:00+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "topic": "ai",
+      "language": "HTML",
+      "topics": [],
+      "license": "MIT",
+      "stars": 916,
+      "forks": 196,
+      "created_at": "2026-12-01T11:45:03Z",
+      "pushed_at": "2026-12-02T23:35:02Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-12-03T04:21:00+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "theNetworkChuck/the-burrow",
+      "url": "https://github.com/theNetworkChuck/the-burrow",
+      "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "bun",
+        "dashboard",
+        "family-portal",
+        "home-assistant",
+        "networkchuck",
+        "react",
+        "skylight-calendar",
+        "sqlite"
+      ],
+      "license": "MIT",
+      "stars": 219,
+      "forks": 54,
+      "created_at": "2026-12-01T02:06:24Z",
+      "pushed_at": "2026-12-01T02:06:32Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 79,
+      "verified_at": "2026-12-03T04:21:00+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "joeseesun/qiaomu-ui-learn-agy",
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+      "description": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "mcp-app",
+        "qiaomu",
+        "ui-design",
+        "vibe-coding"
+      ],
+      "license": "MIT",
+      "stars": 178,
+      "forks": 15,
+      "created_at": "2026-11-30T06:12:21Z",
+      "pushed_at": "2026-11-30T13:27:21Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2026-12-03T04:21:01+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "QwenAudio/Qwen-Audio-Jev",
+      "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+      "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditioned forward pass, without autoregressive answer generation or free-text answer parsing.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "stars": 183,
+      "forks": 18,
+      "created_at": "2026-11-29T15:18:00Z",
+      "pushed_at": "2026-12-02T09:35:01Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 76,
+      "verified_at": "2026-12-03T04:21:01+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "nileshgroup1991/izotope-nectar-4",
+      "url": "https://github.com/nileshgroup1991/izotope-nectar-4",
+      "description": "iZotope Nectar 4 - vocal production plugin for AI-assisted vocal chains, pitch correction and harmony generation on Windows 10/11",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "download-izotope-nectar-4",
+        "harmony-plugin",
+        "izotope-nectar",
+        "izotope-nectar-4",
+        "izotope-nectar-4-download",
+        "izotope-nectar-4-free",
+        "izotope-nectar-4-free-download",
+        "izotope-nectar-4-free-trial",
+        "izotope-nectar-4-free-version",
+        "izotope-nectar-4-installer",
+        "izotope-nectar-4-latest",
+        "izotope-nectar-4-portable",
+        "izotope-nectar-4-setup",
+        "izotope-nectar-4-standalone",
+        "izotope-nectar-4-windows",
+        "izotope-rx",
+        "pitch-correction",
+        "vocal-assistant",
+        "vocal-plugin",
+        "vocal-production"
+      ],
+      "license": "NOASSERTION",
+      "stars": 334,
+      "forks": 0,
+      "created_at": "2026-11-28T16:10:24Z",
+      "pushed_at": "2026-11-28T17:16:59Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 75,
+      "verified_at": "2026-12-03T04:21:01+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker",
+        "notifications",
+        "push-notification",
+        "pushplus",
+        "python",
+        "self-hosted",
+        "serverchan",
+        "webhook",
+        "wechat",
+        "wechat-notify",
+        "wechat-push",
+        "wechat-work",
+        "wecom",
+        "wecom-push",
+        "wecomchan",
+        "weixin"
+      ],
+      "license": "MIT",
+      "stars": 257,
+      "forks": 37,
+      "created_at": "2026-11-30T09:07:21Z",
+      "pushed_at": "2026-12-01T11:52:53Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 74,
+      "verified_at": "2026-12-03T04:21:02+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "suki052/unspoken-heart",
+      "url": "https://github.com/suki052/unspoken-heart",
+      "description": "A lightweight emotion and desire state engine for conversational AI agents.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "",
+      "stars": 211,
+      "forks": 26,
+      "created_at": "2026-11-30T12:57:16Z",
+      "pushed_at": "2026-11-30T12:59:00Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 74,
+      "verified_at": "2026-12-03T04:21:02+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "duyunzhoudyz/CV-Tailor",
+      "url": "https://github.com/duyunzhoudyz/CV-Tailor",
+      "description": "CV-Tailor（简小匠）：免费开源 AI 简历制作与优化工作台｜一份母版按岗位 JD 零编造定制，内置六维 ATS 体检、21 套出版级 A4 模板、矢量 PDF/Word 无水印导出、中英双语翻译，免注册本地存储，自带大模型 Key（BYOK）。Local-first open-source resume builder & ATS checker.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ai-resume",
+        "ats",
+        "ats-checker",
+        "bilingual",
+        "byok",
+        "career",
+        "cv",
+        "cv-builder",
+        "docx",
+        "job-search",
+        "json-resume",
+        "local-first",
+        "pdf-export",
+        "react",
+        "resume",
+        "resume-builder",
+        "resume-optimizer",
+        "resume-template",
+        "tailwindcss",
+        "typescript"
+      ],
+      "license": "MIT",
+      "stars": 122,
+      "forks": 0,
+      "created_at": "2026-11-29T17:44:33Z",
+      "pushed_at": "2026-12-02T10:16:22Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 74,
+      "verified_at": "2026-12-03T04:21:02+00:00"
+    }
+  ]
+}

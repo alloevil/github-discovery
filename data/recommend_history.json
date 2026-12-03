@@ -100,76 +100,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "hyprwm/Hyprland": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-02T12:53:42.384239+00:00"
-    },
-    "FlashML-org/FreeToken": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-02T12:53:42.386636+00:00"
-    },
-    "kornia/kornia": {
-      "count": 1,
-      "scores": [
-        99
-      ],
-      "last_recommended": "2026-11-02T12:53:42.388785+00:00"
-    },
-    "Verlintas/NOIR": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-02T12:53:42.390940+00:00"
-    },
-    "caru-ini/stack-diagram": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-02T12:53:42.393112+00:00"
-    },
-    "elvarofficial/teardown": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-02T12:53:42.395279+00:00"
-    },
-    "AssassinCreator/steam-stash-value-report-card": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-02T12:53:42.397418+00:00"
-    },
-    "maxwilsoneng2098t9/pdf-compressor-offline": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-02T12:53:42.399522+00:00"
-    },
-    "davidlopez-x05x8/minecraft-aim-assist": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-02T12:53:42.401680+00:00"
-    },
-    "mromidev/claude-animated-shorts": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-02T12:53:42.403778+00:00"
-    },
     "vercel-labs/agent-desktop": {
       "count": 1,
       "scores": [
@@ -1262,12 +1192,13 @@
       "last_recommended": "2026-11-18T13:28:38.855203+00:00"
     },
     "cursor/plugins": {
-      "count": 2,
+      "count": 3,
       "scores": [
         94,
-        95
+        95,
+        93
       ],
-      "last_recommended": "2026-11-25T14:59:50.160122+00:00"
+      "last_recommended": "2026-12-03T04:20:59.778079+00:00"
     },
     "huggingface/pybot": {
       "count": 1,
@@ -2287,7 +2218,77 @@
         88
       ],
       "last_recommended": "2026-12-02T06:09:11.969644+00:00"
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-03T04:20:59.760858+00:00"
+    },
+    "mxhm11cr/WSM": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-03T04:20:59.762827+00:00"
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-03T04:20:59.764574+00:00"
+    },
+    "theNetworkChuck/the-burrow": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-03T04:20:59.766271+00:00"
+    },
+    "lobomfz/VIctory-xmem": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2026-12-03T04:20:59.767985+00:00"
+    },
+    "joeseesun/qiaomu-ui-learn-agy": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2026-12-03T04:20:59.769671+00:00"
+    },
+    "LumineResearch/Lumine2": {
+      "count": 1,
+      "scores": [
+        86
+      ],
+      "last_recommended": "2026-12-03T04:20:59.771345+00:00"
+    },
+    "QwenAudio/Qwen-Audio-Jev": {
+      "count": 1,
+      "scores": [
+        86
+      ],
+      "last_recommended": "2026-12-03T04:20:59.773011+00:00"
+    },
+    "flatwhiteflow/flatwhite-ha": {
+      "count": 1,
+      "scores": [
+        85
+      ],
+      "last_recommended": "2026-12-03T04:20:59.774685+00:00"
+    },
+    "syncproxybyte/crystaldiskinfo-pro": {
+      "count": 1,
+      "scores": [
+        85
+      ],
+      "last_recommended": "2026-12-03T04:20:59.776375+00:00"
     }
   },
-  "updated_at": "2026-12-02T06:09:11.969669+00:00"
+  "updated_at": "2026-12-03T04:20:59.778100+00:00"
 }
