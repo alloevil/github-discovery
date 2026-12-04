@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T05:36:00.404650",
+ "pool_size": 104,
+ "source_health": {
+  "trending": {
+   "fetched": 16,
+   "parsed": 16,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 4
+  },
+  "search": {
+   "fetched": 63,
+   "parsed": 63,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 8
+  },
+  "hn": {
+   "fetched": 11,
+   "parsed": 11,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 1
+  },
+  "rising": {
+   "fetched": 0,
+   "parsed": 0,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 35,
+   "parsed": 35,
+   "rejected": 0,
+   "deduplicated": 10,
+   "recommended": 3
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "kasonye/browser-pilot",
+   "url": "https://github.com/kasonye/browser-pilot",
+   "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+   "language": "TypeScript",
+   "stars": 160,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 160.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "matheusmongarde/zapflow",
+   "url": "https://github.com/matheusmongarde/zapflow",
+   "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+   "language": "JavaScript",
+   "stars": 327,
+   "forks": 91,
+   "age_days": 2,
+   "daily_stars": 163.5,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "luka0x12/Lyra",
+   "url": "https://github.com/luka0x12/Lyra",
+   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+   "language": "Python",
+   "stars": 793,
+   "forks": 89,
+   "age_days": 1,
+   "daily_stars": 793.0,
+   "real_daily_stars": 773.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 3,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "qubitsolana/solanaqubit",
+   "url": "https://github.com/qubitsolana/solanaqubit",
+   "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
+   "language": "TypeScript",
+   "stars": 147,
+   "forks": 30,
+   "age_days": 1,
+   "daily_stars": 147.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "seeARMS/keystone",
+   "url": "https://github.com/seeARMS/keystone",
+   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+   "language": "Python",
+   "stars": 253,
+   "forks": 40,
+   "age_days": 2,
+   "daily_stars": 126.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 5,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "nullmoth/daisy",
+   "url": "https://github.com/nullmoth/daisy",
+   "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+   "language": "C",
+   "stars": 537,
+   "forks": 30,
+   "age_days": 5,
+   "daily_stars": 107.4,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 6,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "HappyFox001/CleanJepa",
+   "url": "https://github.com/HappyFox001/CleanJepa",
+   "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+   "language": "Python",
+   "stars": 234,
+   "forks": 17,
+   "age_days": 3,
+   "daily_stars": 78.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 7,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "jasontitus/dsv41-loop-eval",
+   "url": "https://github.com/jasontitus/dsv41-loop-eval",
+   "description": "DeepSeek-V4.1 Looped Reasoning (R5-A) 1-command eval kit for M3 Ultra & DGX Sparks",
+   "language": "Python",
+   "stars": 162,
+   "forks": 16,
+   "age_days": 2,
+   "daily_stars": 81.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 8,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "dellarb/registreasy",
+   "url": "https://github.com/dellarb/registreasy",
+   "description": "Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.",
+   "language": "Python",
+   "stars": 81,
+   "forks": 4,
+   "age_days": 1,
+   "daily_stars": 81.0,
+   "watchers": 0,
+   "source": "hn",
+   "sources": [
+    "hn"
+   ],
+   "license": "AGPL-3.0",
+   "hn_title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+   "hn_score": 49,
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 9,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "zellige-ai/basinkv",
+   "url": "https://github.com/zellige-ai/basinkv",
+   "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+   "language": "Python",
+   "stars": 180,
+   "forks": 15,
+   "age_days": 3,
+   "daily_stars": 60.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 10,
+   "scores": {
+    "total": 86,
+    "acceleration": 26,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars": 75397,
+   "forks": 9988,
+   "age_days": 860,
+   "daily_stars": 87.67093023255813,
+   "real_daily_stars": 470.0,
+   "watchers": 331,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 12
+   }
+  },
+  {
+   "full_name": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars": 70676,
+   "forks": 6632,
+   "age_days": 270,
+   "daily_stars": 261.76296296296294,
+   "real_daily_stars": 595.0,
+   "watchers": 252,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "language": "HTML",
+   "stars": 78709,
+   "forks": 5485,
+   "age_days": 231,
+   "daily_stars": 340.73160173160176,
+   "real_daily_stars": 702.0,
+   "watchers": 178,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 95,
+    "acceleration": 35,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "openvinotoolkit/openvino",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "language": "C++",
+   "stars": 13772,
+   "forks": 4055,
+   "age_days": 2971,
+   "daily_stars": 4.635476270615954,
+   "real_daily_stars": 140.0,
+   "watchers": 194,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  }
+ ]
+}

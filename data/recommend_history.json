@@ -100,76 +100,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "vercel-labs/agent-desktop": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-03T12:23:07.465406+00:00"
-    },
-    "p-e-w/heretic": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-03T12:23:07.467111+00:00"
-    },
-    "anomalyco/hex": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-03T12:23:07.480179+00:00"
-    },
-    "max-sixty/worktrunk": {
-      "count": 1,
-      "scores": [
-        99
-      ],
-      "last_recommended": "2026-11-03T12:23:07.481676+00:00"
-    },
-    "JustVugg/colibri": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-03T12:23:07.483194+00:00"
-    },
-    "D4Vinci/Scrapling": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-03T12:23:07.484718+00:00"
-    },
-    "SplendorHornbill/windows-animated-wallpapers": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-03T12:23:07.486170+00:00"
-    },
-    "smarkyie/NSP-Box": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-03T12:23:07.487633+00:00"
-    },
-    "deepseek-ai/dsh-superagent-prototype": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-03T12:23:07.489084+00:00"
-    },
-    "heydamir/unslop": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-03T12:23:07.490584+00:00"
-    },
     "floci-io/floci": {
       "count": 1,
       "scores": [
@@ -1229,28 +1159,31 @@
       "last_recommended": "2026-11-18T13:28:38.861185+00:00"
     },
     "HKUDS/CLI-Anything": {
-      "count": 2,
+      "count": 3,
       "scores": [
         100,
-        98
+        98,
+        96
       ],
-      "last_recommended": "2026-11-26T14:30:16.289981+00:00"
+      "last_recommended": "2026-12-04T05:36:00.396837+00:00"
     },
     "jingyaogong/minimind": {
-      "count": 2,
+      "count": 3,
       "scores": [
+        100,
         100,
         100
       ],
-      "last_recommended": "2026-11-26T14:30:16.287869+00:00"
+      "last_recommended": "2026-12-04T05:36:00.394710+00:00"
     },
     "openvinotoolkit/openvino": {
-      "count": 2,
+      "count": 3,
       "scores": [
         97,
-        95
+        95,
+        94
       ],
-      "last_recommended": "2026-11-26T14:30:16.294171+00:00"
+      "last_recommended": "2026-12-04T05:36:00.400992+00:00"
     },
     "aryamandarda/tamserve": {
       "count": 1,
@@ -1295,12 +1228,13 @@
       "last_recommended": "2026-11-19T13:55:53.780076+00:00"
     },
     "cathrynlavery/diagram-design": {
-      "count": 2,
+      "count": 3,
       "scores": [
         88,
-        98
+        98,
+        95
       ],
-      "last_recommended": "2026-11-26T14:30:16.292065+00:00"
+      "last_recommended": "2026-12-04T05:36:00.398923+00:00"
     },
     "firecrawl/firecrawl": {
       "count": 2,
@@ -2288,7 +2222,77 @@
         85
       ],
       "last_recommended": "2026-12-03T04:20:59.776375+00:00"
+    },
+    "kasonye/browser-pilot": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-04T05:36:00.373631+00:00"
+    },
+    "matheusmongarde/zapflow": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-04T05:36:00.376021+00:00"
+    },
+    "luka0x12/Lyra": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-04T05:36:00.378170+00:00"
+    },
+    "qubitsolana/solanaqubit": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-04T05:36:00.380243+00:00"
+    },
+    "seeARMS/keystone": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-04T05:36:00.382375+00:00"
+    },
+    "nullmoth/daisy": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-04T05:36:00.384435+00:00"
+    },
+    "HappyFox001/CleanJepa": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-04T05:36:00.386483+00:00"
+    },
+    "jasontitus/dsv41-loop-eval": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-04T05:36:00.388525+00:00"
+    },
+    "dellarb/registreasy": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-04T05:36:00.390582+00:00"
+    },
+    "zellige-ai/basinkv": {
+      "count": 1,
+      "scores": [
+        86
+      ],
+      "last_recommended": "2026-12-04T05:36:00.392633+00:00"
     }
   },
-  "updated_at": "2026-12-03T04:20:59.778100+00:00"
+  "updated_at": "2026-12-04T05:36:00.401017+00:00"
 }

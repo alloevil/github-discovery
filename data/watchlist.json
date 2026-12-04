@@ -1,75 +1,5 @@
 {
  "repos": {
-  "HKUDS/CLI-Anything": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 60269,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "jingyaogong/minimind": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 66667,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "openvinotoolkit/openvino": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 11472,
-   "score_at_discovery": 97,
-   "source_at_discovery": "trending"
-  },
-  "aryamandarda/tamserve": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 221,
-   "score_at_discovery": 94,
-   "source_at_discovery": "hn"
-  },
-  "siliconjungle/shapeshift-labs-ink-studio": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 659,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "erkamyaman/rust-anything": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 4433,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "AnIT012/nihongo": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 263,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "replit/datacat": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 303,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "Apakottur/unref": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 112,
-   "score_at_discovery": 90,
-   "source_at_discovery": "hn"
-  },
-  "cathrynlavery/diagram-design": {
-   "first_seen": "2026-11-19",
-   "until": "2026-12-03",
-   "stars_at_discovery": 68396,
-   "score_at_discovery": 88,
-   "source_at_discovery": "trending"
-  },
   "firecrawl/firecrawl": {
    "first_seen": "2026-11-20",
    "until": "2026-12-04",
@@ -1056,7 +986,77 @@
    "stars_at_discovery": 337,
    "score_at_discovery": 85,
    "source_at_discovery": "search"
+  },
+  "kasonye/browser-pilot": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 160,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "matheusmongarde/zapflow": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 327,
+   "score_at_discovery": 91,
+   "source_at_discovery": "ai-trending"
+  },
+  "luka0x12/Lyra": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 793,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "qubitsolana/solanaqubit": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 147,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "seeARMS/keystone": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 253,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "nullmoth/daisy": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 537,
+   "score_at_discovery": 87,
+   "source_at_discovery": "search"
+  },
+  "HappyFox001/CleanJepa": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 234,
+   "score_at_discovery": 87,
+   "source_at_discovery": "search"
+  },
+  "jasontitus/dsv41-loop-eval": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 162,
+   "score_at_discovery": 87,
+   "source_at_discovery": "search"
+  },
+  "dellarb/registreasy": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 81,
+   "score_at_discovery": 87,
+   "source_at_discovery": "hn"
+  },
+  "zellige-ai/basinkv": {
+   "first_seen": "2026-12-04",
+   "until": "2026-12-18",
+   "stars_at_discovery": 180,
+   "score_at_discovery": 86,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-03T04:24:00.752717+00:00"
+ "updated_at": "2026-12-04T05:38:58.510820+00:00"
 }

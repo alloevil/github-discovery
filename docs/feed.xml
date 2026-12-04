@@ -3,12 +3,100 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-03T18:00:00Z</updated>
+  <updated>2026-12-04T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>kasonye/browser-pilot — Ultra-fast, high-accuracy native CDP interactive browser QA engine &amp; MCP server for AI coding agents.</title>
+    <id>https://github.com/kasonye/browser-pilot#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/kasonye/browser-pilot"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>Ultra-fast, high-accuracy native CDP interactive browser QA engine &amp; MCP server for AI coding agents.
+
+Why: +160/day · Search+AI/ML
+Score: 91/100 | Language: TypeScript | ⭐ 160 (+160.0/day) | Source: search + ai-trending</summary>
+  </entry>
+  <entry>
+    <title>matheusmongarde/zapflow — 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.</title>
+    <id>https://github.com/matheusmongarde/zapflow#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/matheusmongarde/zapflow"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
+
+Why: +164/day · AI/ML
+Score: 91/100 | Language: JavaScript | ⭐ 327 (+163.5/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.</title>
+    <id>https://github.com/luka0x12/Lyra#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/luka0x12/Lyra"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
+
+Why: +773/day · Search
+Score: 90/100 | Language: Python | ⭐ 793 (+773.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>qubitsolana/solanaqubit — Solana Qubit payment backend, protected vault programs, and client SDK.</title>
+    <id>https://github.com/qubitsolana/solanaqubit#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/qubitsolana/solanaqubit"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>Solana Qubit payment backend, protected vault programs, and client SDK.
+
+Why: +147/day · Search
+Score: 90/100 | Language: TypeScript | ⭐ 147 (+147.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>seeARMS/keystone — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.</title>
+    <id>https://github.com/seeARMS/keystone#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/seeARMS/keystone"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.
+
+Why: +126/day · Search
+Score: 89/100 | Language: Python | ⭐ 253 (+126.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>jingyaogong/minimind — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</title>
+    <id>https://github.com/jingyaogong/minimind#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/jingyaogong/minimind"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+
+Why: +470/day · Trending · 5.4x accelerating
+Score: 100/100 | Language: Python | ⭐ 75397 (+470.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>HKUDS/CLI-Anything — &quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</title>
+    <id>https://github.com/HKUDS/CLI-Anything#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/HKUDS/CLI-Anything"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/
+
+Why: +595/day · Trending · 2.3x accelerating
+Score: 96/100 | Language: Python | ⭐ 70676 (+595.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</title>
+    <id>https://github.com/cathrynlavery/diagram-design#2026-12-04</id>
+    <link rel="alternate" type="text/html" href="https://github.com/cathrynlavery/diagram-design"/>
+    <updated>2026-12-04T18:00:00Z</updated>
+    <published>2026-12-04T18:00:00Z</published>
+    <summary>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+Why: +702/day · Trending · 2.1x accelerating
+Score: 95/100 | Language: HTML | ⭐ 78709 (+702.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</title>
     <id>https://github.com/paipiange/uncensored-nsfw-ai-zh#2026-12-03</id>
@@ -921,60 +1009,5 @@ Score: 90/100 | Language: Rust | ⭐ 153 (+153.0/day) | Source: search</summary>
 
 Why: +314/day · Search
 Score: 89/100 | Language: ? | ⭐ 628 (+314.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and 550+ data providers through one API.</title>
-    <id>https://github.com/firecrawl/firecrawl#2026-11-20</id>
-    <link rel="alternate" type="text/html" href="https://github.com/firecrawl/firecrawl"/>
-    <updated>2026-11-20T18:00:00Z</updated>
-    <published>2026-11-20T18:00:00Z</published>
-    <summary>Knowledge infrastructure to make your agents smarter. Search, scrape and 550+ data providers through one API.
-
-Why: +1135/day · Trending · 5.3x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 204801 (+1135.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</title>
-    <id>https://github.com/mjmirza/app-store-compliance#2026-11-20</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mjmirza/app-store-compliance"/>
-    <updated>2026-11-20T18:00:00Z</updated>
-    <published>2026-11-20T18:00:00Z</published>
-    <summary>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
-
-Why: +844/day · Trending · 58.9x accelerating
-Score: 100/100 | Language: Shell | ⭐ 2392 (+844.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>toeverything/AFFiNE — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. </title>
-    <id>https://github.com/toeverything/AFFiNE#2026-11-20</id>
-    <link rel="alternate" type="text/html" href="https://github.com/toeverything/AFFiNE"/>
-    <updated>2026-11-20T18:00:00Z</updated>
-    <published>2026-11-20T18:00:00Z</published>
-    <summary>There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
-
-Why: +655/day · Trending · 13.6x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 75509 (+655.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>XiaoYouChR/Ghost-Downloader-3 — The only downloader you need. 下载器的集大成者。</title>
-    <id>https://github.com/XiaoYouChR/Ghost-Downloader-3#2026-11-20</id>
-    <link rel="alternate" type="text/html" href="https://github.com/XiaoYouChR/Ghost-Downloader-3"/>
-    <updated>2026-11-20T18:00:00Z</updated>
-    <published>2026-11-20T18:00:00Z</published>
-    <summary>The only downloader you need. 下载器的集大成者。
-
-Why: +1020/day · Trending · 90.9x accelerating
-Score: 100/100 | Language: Python | ⭐ 13379 (+1020.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>zhouxiaoka/autoclip — AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping &amp; content repurposing.</title>
-    <id>https://github.com/zhouxiaoka/autoclip#2026-11-20</id>
-    <link rel="alternate" type="text/html" href="https://github.com/zhouxiaoka/autoclip"/>
-    <updated>2026-11-20T18:00:00Z</updated>
-    <published>2026-11-20T18:00:00Z</published>
-    <summary>AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping &amp; content repurposing.
-
-Why: +955/day · Trending · 40.1x accelerating
-Score: 100/100 | Language: Python | ⭐ 11897 (+955.0/day) | Source: trending</summary>
   </entry>
 </feed>
