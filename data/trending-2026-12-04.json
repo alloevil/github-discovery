@@ -3,84 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "obra/superpowers",
-   "stars": 332392,
-   "language": "Shell"
-  },
-  {
-   "full_name": "firecrawl/firecrawl",
-   "stars": 216439,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "toeverything/AFFiNE",
-   "stars": 82229,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "mvanhorn/last30days-skill",
-   "stars": 80356,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "cathrynlavery/diagram-design",
-   "stars": 78709,
-   "language": "HTML"
-  },
-  {
-   "full_name": "jingyaogong/minimind",
-   "stars": 75397,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "HKUDS/CLI-Anything",
-   "stars": 70676,
-   "language": "Python"
-  },
-  {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "stars": 34683,
-   "language": "Python"
-  },
-  {
-   "full_name": "nginx/nginx",
-   "stars": 34382,
-   "language": "C"
-  },
-  {
-   "full_name": "XiaoYouChR/Ghost-Downloader-3",
-   "stars": 24417,
-   "language": "Python"
-  },
-  {
-   "full_name": "zhouxiaoka/autoclip",
-   "stars": 21736,
-   "language": "Python"
-  },
-  {
-   "full_name": "cursor/plugins",
-   "stars": 21440,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "Tracer-Cloud/opensre",
-   "stars": 18088,
-   "language": "Python"
-  },
-  {
-   "full_name": "google-labs-code/stitch-skills",
-   "stars": 16233,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "openvinotoolkit/openvino",
-   "stars": 13772,
-   "language": "C++"
-  },
-  {
-   "full_name": "mjmirza/app-store-compliance",
-   "stars": 11034,
-   "language": "Shell"
   }
  ]
 }

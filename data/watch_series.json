@@ -106730,12 +106730,12 @@
    },
    {
     "date": "2026-12-04",
-    "stars": 2659,
-    "forks": 369,
-    "open_issues": 81,
-    "commits_7d": 67,
+    "stars": 2694,
+    "forks": 374,
+    "open_issues": 85,
+    "commits_7d": 68,
     "contributors_7d": 8,
-    "pushed_at": "2026-12-03T08:07:36Z"
+    "pushed_at": "2026-12-04T14:44:00Z"
    }
   ],
   "stellarr-studio/kelvaroq": [
@@ -108939,12 +108939,12 @@
   "nvdriver/nvdriver": [
    {
     "date": "2026-12-04",
-    "stars": 6398,
-    "forks": 831,
-    "open_issues": 136,
+    "stars": 6582,
+    "forks": 855,
+    "open_issues": 152,
     "commits_7d": 100,
-    "contributors_7d": 33,
-    "pushed_at": "2026-12-04T05:34:17Z"
+    "contributors_7d": 34,
+    "pushed_at": "2026-12-04T06:35:25Z"
    }
   ],
   "dellarb/registreasy": [
@@ -109047,5 +109047,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04T05:38:58.423732+00:00"
+ "updated_at": "2026-12-04T17:26:21.962072+00:00"
 }
