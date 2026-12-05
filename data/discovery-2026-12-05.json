@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T13:47:11.384807",
+ "pool_size": 115,
+ "source_health": {
+  "trending": {
+   "fetched": 14,
+   "parsed": 14,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 4
+  },
+  "search": {
+   "fetched": 65,
+   "parsed": 65,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 8
+  },
+  "hn": {
+   "fetched": 8,
+   "parsed": 8,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 2,
+   "parsed": 2,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 1
+  },
+  "ai-trending": {
+   "fetched": 40,
+   "parsed": 40,
+   "rejected": 0,
+   "deduplicated": 7,
+   "recommended": 2
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "RX-003/g1-multiline-research",
+   "url": "https://github.com/RX-003/g1-multiline-research",
+   "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+   "language": "Python",
+   "stars": 804,
+   "forks": 390,
+   "age_days": 1,
+   "daily_stars": 804.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "rising"
+   ],
+   "license": "MIT",
+   "rising_signal": "high_fork",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 1,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "DimitriFourny/vibeOS",
+   "url": "https://github.com/DimitriFourny/vibeOS",
+   "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "language": "Rust",
+   "stars": 485,
+   "forks": 55,
+   "age_days": 1,
+   "daily_stars": 485.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 2,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "VRonGitHub/RustCord",
+   "url": "https://github.com/VRonGitHub/RustCord",
+   "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+   "language": "Rust",
+   "stars": 514,
+   "forks": 51,
+   "age_days": 2,
+   "daily_stars": 257.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 93,
+    "acceleration": 33,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "vercel-labs/tui",
+   "url": "https://github.com/vercel-labs/tui",
+   "description": "Fast terminal apps in TypeScript, compiled to native",
+   "language": "TypeScript",
+   "stars": 240,
+   "forks": 7,
+   "age_days": 1,
+   "daily_stars": 240.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+   "language": "",
+   "stars": 646,
+   "forks": 15,
+   "age_days": 1,
+   "daily_stars": 646.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "manemaidinferno/phoneport-scrcpy-gui",
+   "url": "https://github.com/manemaidinferno/phoneport-scrcpy-gui",
+   "description": "Free, open-source scrcpy GUI: mirror and control your Android phone from Windows, macOS or Linux. 35 ms latency, 120 fps, audio, wireless QR pairing, APK install, no root.",
+   "language": "Rust",
+   "stars": 162,
+   "forks": 8,
+   "age_days": 1,
+   "daily_stars": 162.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  },
+  {
+   "full_name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "stars": 51535,
+   "forks": 5913,
+   "age_days": 71,
+   "daily_stars": 725.8450704225352,
+   "watchers": 236,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 7,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "language": "Python",
+   "stars": 76929,
+   "forks": 11987,
+   "age_days": 310,
+   "daily_stars": 248.15806451612903,
+   "real_daily_stars": 349.30434782608694,
+   "watchers": 505,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "viante-ai/free-face-recognition",
+   "url": "https://github.com/viante-ai/free-face-recognition",
+   "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+   "language": "Python",
+   "stars": 409,
+   "forks": 318,
+   "age_days": 1,
+   "daily_stars": 409.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 90,
+    "acceleration": 35,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 12
+   }
+  },
+  {
+   "full_name": "nazribenla/jastxmarket",
+   "url": "https://github.com/nazribenla/jastxmarket",
+   "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+   "language": "TypeScript",
+   "stars": 140,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 140.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 10,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 19
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 340063,
+   "forks": 28806,
+   "age_days": 305,
+   "daily_stars": 1114.9606557377049,
+   "real_daily_stars": 756.1818181818181,
+   "watchers": 1717,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "language": "TypeScript",
+   "stars": 60809,
+   "forks": 4971,
+   "age_days": 450,
+   "daily_stars": 135.13111111111112,
+   "real_daily_stars": 161.57142857142858,
+   "watchers": 254,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "rank": 2,
+   "scores": {
+    "total": 76,
+    "acceleration": 26,
+    "quality": 20,
+    "antispam": 30,
+    "rank_in_pool": 22,
+    "pool_size": 115,
+    "top_pct": 19.1
+   }
+  }
+ ]
+}

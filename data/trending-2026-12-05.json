@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-05",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 340063,
+   "language": "Shell"
+  },
+  {
+   "full_name": "ggml-org/llama.cpp",
+   "stars": 137437,
+   "language": "C++"
+  },
+  {
+   "full_name": "VoltAgent/awesome-design-md",
+   "stars": 134128,
+   "language": ""
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "stars": 91192,
+   "language": "C++"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 80994,
+   "language": "Python"
+  },
+  {
+   "full_name": "Alishahryar1/free-claude-code",
+   "stars": 76929,
+   "language": "Python"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 60809,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "Niko1221/Strata",
+   "stars": 51535,
+   "language": "C++"
+  },
+  {
+   "full_name": "Infisical/infisical",
+   "stars": 31653,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "jundot/omlx",
+   "stars": 24333,
+   "language": "Python"
+  },
+  {
+   "full_name": "cursor/plugins",
+   "stars": 21787,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "stars": 17768,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "ArnasDon/wacrm",
+   "stars": 3098,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "figma/mcp-server-guide",
+   "stars": 2302,
+   "language": "Python"
+  }
+ ]
+}

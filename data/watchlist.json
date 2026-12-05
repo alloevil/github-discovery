@@ -1,75 +1,5 @@
 {
  "repos": {
-  "firecrawl/firecrawl": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 204801,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "mjmirza/app-store-compliance": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 2392,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "toeverything/AFFiNE": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 75509,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "XiaoYouChR/Ghost-Downloader-3": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 13379,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "zhouxiaoka/autoclip": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 11897,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "Tracer-Cloud/opensre": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 13382,
-   "score_at_discovery": 99,
-   "source_at_discovery": "trending"
-  },
-  "nginx/nginx": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 32475,
-   "score_at_discovery": 96,
-   "source_at_discovery": "trending"
-  },
-  "iamajmeena/neonclipping": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 970,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "Lemxy/WinRust": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 614,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "krisgfx9/Wireless-Device-Battery-Monitor": {
-   "first_seen": "2026-11-20",
-   "until": "2026-12-04",
-   "stars_at_discovery": 5013,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
   "apple-aiml-research/ml-depth-pro-2": {
    "first_seen": "2026-11-21",
    "until": "2026-12-05",
@@ -1056,7 +986,91 @@
    "stars_at_discovery": 180,
    "score_at_discovery": 86,
    "source_at_discovery": "search"
+  },
+  "RX-003/g1-multiline-research": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 804,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "DimitriFourny/vibeOS": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 485,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "VRonGitHub/RustCord": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 514,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "vercel-labs/tui": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 240,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "rinbayconra1977/mit-institute-free-ai-api": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 646,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "manemaidinferno/phoneport-scrcpy-gui": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 162,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "Niko1221/Strata": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 51535,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "Alishahryar1/free-claude-code": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 76929,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "viante-ai/free-face-recognition": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 409,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "nazribenla/jastxmarket": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 140,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "mattpocock/skills": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 340063,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "first_seen": "2026-12-05",
+   "until": "2026-12-19",
+   "stars_at_discovery": 60809,
+   "score_at_discovery": 76,
+   "source_at_discovery": "trending"
   }
  },
- "updated_at": "2026-12-04T05:38:58.510820+00:00"
+ "updated_at": "2026-12-05T13:50:18.456178+00:00"
 }

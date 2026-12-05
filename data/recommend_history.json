@@ -37,7 +37,7 @@
       "last_recommended": "2026-11-17T13:52:48.543994+00:00"
     },
     "mattpocock/skills": {
-      "count": 11,
+      "count": 12,
       "scores": [
         100,
         100,
@@ -49,9 +49,10 @@
         90,
         92,
         90,
-        93
+        93,
+        90
       ],
-      "last_recommended": "2026-11-06T12:30:20.234502+00:00"
+      "last_recommended": "2026-12-05T13:47:11.379154+00:00"
     },
     "cloudflare/security-audit-skill": {
       "count": 4,
@@ -99,146 +100,6 @@
         96
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "floci-io/floci": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-04T12:34:12.032066+00:00"
-    },
-    "govijr/terminal-mac": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-04T12:34:12.034194+00:00"
-    },
-    "Minireel/HGhub": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-04T12:34:12.036036+00:00"
-    },
-    "Chipwithinflash/watson-AI-osint-all-in-one": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-04T12:34:12.037868+00:00"
-    },
-    "andrew-babo/muse4ai": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-04T12:34:12.039707+00:00"
-    },
-    "RikiyaT/lm_understand-logs": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-04T12:34:12.041445+00:00"
-    },
-    "MagoStudio/MagoStudio": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-04T12:34:12.043200+00:00"
-    },
-    "Minglink/dsh-jailbreak-workflow": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-04T12:34:12.044926+00:00"
-    },
-    "StormSkinkGrip/game-ping-multipath-router": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-04T12:34:12.046724+00:00"
-    },
-    "DeltaProviderGuide/auto-auction-bot-wow-forever": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-04T12:34:12.048473+00:00"
-    },
-    "NVIDIA/auto-ontology": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-05T12:46:04.969290+00:00"
-    },
-    "Usagi-org/ai-goofish-monitor": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-05T12:46:04.971255+00:00"
-    },
-    "scenario-labs/skills": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-05T12:46:04.972972+00:00"
-    },
-    "JiaFeiMiao-K-Cat/DiscImageStudio": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-05T12:46:04.974637+00:00"
-    },
-    "dragonwolfshovel/youtube-uploader": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-05T12:46:04.976352+00:00"
-    },
-    "TagPhaseArcade/tiktok-uploader": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-05T12:46:04.978035+00:00"
-    },
-    "s1dashu/quiet-md": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-05T12:46:04.979718+00:00"
-    },
-    "UncensoredLabs/uncensored-ai-api": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-05T12:46:04.981409+00:00"
-    },
-    "wquguru/cicada": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-05T12:46:04.983088+00:00"
-    },
-    "AtomIllusionistDwell/watson-username-footprint-finder": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-05T12:46:04.984777+00:00"
     },
     "google/skills": {
       "count": 1,
@@ -822,11 +683,12 @@
       "last_recommended": "2026-11-14T11:47:02.881621+00:00"
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        100
+        100,
+        76
       ],
-      "last_recommended": "2026-11-14T11:47:02.883590+00:00"
+      "last_recommended": "2026-12-05T13:47:11.381188+00:00"
     },
     "backnotprop/plannotator": {
       "count": 1,
@@ -2292,7 +2154,77 @@
         86
       ],
       "last_recommended": "2026-12-04T05:36:00.392633+00:00"
+    },
+    "RX-003/g1-multiline-research": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-05T13:47:11.358376+00:00"
+    },
+    "DimitriFourny/vibeOS": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-05T13:47:11.360660+00:00"
+    },
+    "VRonGitHub/RustCord": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-05T13:47:11.362709+00:00"
+    },
+    "vercel-labs/tui": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-05T13:47:11.364740+00:00"
+    },
+    "rinbayconra1977/mit-institute-free-ai-api": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-05T13:47:11.366820+00:00"
+    },
+    "manemaidinferno/phoneport-scrcpy-gui": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-05T13:47:11.368847+00:00"
+    },
+    "Niko1221/Strata": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-05T13:47:11.370859+00:00"
+    },
+    "Alishahryar1/free-claude-code": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-05T13:47:11.372951+00:00"
+    },
+    "viante-ai/free-face-recognition": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-05T13:47:11.374966+00:00"
+    },
+    "nazribenla/jastxmarket": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-05T13:47:11.377003+00:00"
     }
   },
-  "updated_at": "2026-12-04T05:36:00.401017+00:00"
+  "updated_at": "2026-12-05T13:47:11.381214+00:00"
 }
