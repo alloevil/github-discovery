@@ -3,12 +3,89 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-04T18:00:00Z</updated>
+  <updated>2026-12-05T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</title>
+    <id>https://github.com/RX-003/g1-multiline-research#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/RX-003/g1-multiline-research"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
+
+Why: +804/day · Search+Rising
+Score: 96/100 | Language: Python | ⭐ 804 (+804.0/day) | Source: search + rising</summary>
+  </entry>
+  <entry>
+    <title>DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</title>
+    <id>https://github.com/DimitriFourny/vibeOS#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/DimitriFourny/vibeOS"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
+
+Why: +485/day · Search+AI/ML
+Score: 96/100 | Language: Rust | ⭐ 485 (+485.0/day) | Source: search + ai-trending</summary>
+  </entry>
+  <entry>
+    <title>VRonGitHub/RustCord — Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.</title>
+    <id>https://github.com/VRonGitHub/RustCord#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/VRonGitHub/RustCord"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
+
+Why: +257/day · Search
+Score: 93/100 | Language: Rust | ⭐ 514 (+257.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>vercel-labs/tui — Fast terminal apps in TypeScript, compiled to native</title>
+    <id>https://github.com/vercel-labs/tui#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/vercel-labs/tui"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Fast terminal apps in TypeScript, compiled to native
+
+Why: +240/day · Search
+Score: 92/100 | Language: TypeScript | ⭐ 240 (+240.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>rinbayconra1977/mit-institute-free-ai-api — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.</title>
+    <id>https://github.com/rinbayconra1977/mit-institute-free-ai-api#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/rinbayconra1977/mit-institute-free-ai-api"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
+
+Why: +646/day · Search+AI/ML
+Score: 91/100 | Language: ? | ⭐ 646 (+646.0/day) | Source: search + ai-trending</summary>
+  </entry>
+  <entry>
+    <title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+    <id>https://github.com/mattpocock/skills#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mattpocock/skills"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Skills for Real Engineers. Straight from my .agents directory.
+
+Why: +756/day · Trending
+Score: 90/100 | Language: Shell | ⭐ 340063 (+756.2/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>ChromeDevTools/chrome-devtools-mcp — Chrome DevTools for coding agents</title>
+    <id>https://github.com/ChromeDevTools/chrome-devtools-mcp#2026-12-05</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ChromeDevTools/chrome-devtools-mcp"/>
+    <updated>2026-12-05T18:00:00Z</updated>
+    <published>2026-12-05T18:00:00Z</published>
+    <summary>Chrome DevTools for coding agents
+
+Why: +162/day · Trending
+Score: 76/100 | Language: TypeScript | ⭐ 60809 (+161.6/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>kasonye/browser-pilot — Ultra-fast, high-accuracy native CDP interactive browser QA engine &amp; MCP server for AI coding agents.</title>
     <id>https://github.com/kasonye/browser-pilot#2026-12-04</id>
@@ -954,60 +1031,5 @@ Score: 93/100 | Language: TypeScript | ⭐ 286 (+286.0/day) | Source: search + a
 
 Why: +221/day · Search
 Score: 92/100 | Language: Rust | ⭐ 221 (+221.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>apple-aiml-research/ml-depth-pro-2 — Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth</title>
-    <id>https://github.com/apple-aiml-research/ml-depth-pro-2#2026-11-21</id>
-    <link rel="alternate" type="text/html" href="https://github.com/apple-aiml-research/ml-depth-pro-2"/>
-    <updated>2026-11-21T18:00:00Z</updated>
-    <published>2026-11-21T18:00:00Z</published>
-    <summary>Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth
-
-Why: +163/day · HF Papers · 10.8x accelerating
-Score: 95/100 | Language: Python | ⭐ 257 (+163.0/day) | Source: hf-papers</summary>
-  </entry>
-  <entry>
-    <title>danielwh2/sprite-stacking — Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.</title>
-    <id>https://github.com/danielwh2/sprite-stacking#2026-11-21</id>
-    <link rel="alternate" type="text/html" href="https://github.com/danielwh2/sprite-stacking"/>
-    <updated>2026-11-21T18:00:00Z</updated>
-    <published>2026-11-21T18:00:00Z</published>
-    <summary>Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.
-
-Why: +280/day · AI/ML
-Score: 93/100 | Language: HTML | ⭐ 280 (+280.0/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>hatsunemiku-ai/google-one-tools — No description</title>
-    <id>https://github.com/hatsunemiku-ai/google-one-tools#2026-11-21</id>
-    <link rel="alternate" type="text/html" href="https://github.com/hatsunemiku-ai/google-one-tools"/>
-    <updated>2026-11-21T18:00:00Z</updated>
-    <published>2026-11-21T18:00:00Z</published>
-    <summary>No description
-
-Why: +680/day · Search
-Score: 91/100 | Language: Python | ⭐ 680 (+680.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>nearviral-bit/distant-horizons-minecraft-visibility-workspace — A modder's workspace for expanding Minecraft visibility horizons.</title>
-    <id>https://github.com/nearviral-bit/distant-horizons-minecraft-visibility-workspace#2026-11-21</id>
-    <link rel="alternate" type="text/html" href="https://github.com/nearviral-bit/distant-horizons-minecraft-visibility-workspace"/>
-    <updated>2026-11-21T18:00:00Z</updated>
-    <published>2026-11-21T18:00:00Z</published>
-    <summary>A modder's workspace for expanding Minecraft visibility horizons.
-
-Why: +153/day · Search
-Score: 90/100 | Language: Rust | ⭐ 153 (+153.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>MSNightmare/FastUnlock — FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability</title>
-    <id>https://github.com/MSNightmare/FastUnlock#2026-11-21</id>
-    <link rel="alternate" type="text/html" href="https://github.com/MSNightmare/FastUnlock"/>
-    <updated>2026-11-21T18:00:00Z</updated>
-    <published>2026-11-21T18:00:00Z</published>
-    <summary>FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability
-
-Why: +314/day · Search
-Score: 89/100 | Language: ? | ⭐ 628 (+314.0/day) | Source: search</summary>
   </entry>
 </feed>
