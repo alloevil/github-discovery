@@ -107180,10 +107180,10 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 2792,
+    "stars": 2830,
     "forks": 379,
     "open_issues": 87,
-    "commits_7d": 66,
+    "commits_7d": 56,
     "contributors_7d": 8,
     "pushed_at": "2026-12-04T14:44:00Z"
    }
@@ -109731,12 +109731,12 @@
    },
    {
     "date": "2026-12-05",
-    "stars": 6833,
-    "forks": 891,
-    "open_issues": 121,
+    "stars": 6900,
+    "forks": 896,
+    "open_issues": 113,
     "commits_7d": 100,
-    "contributors_7d": 47,
-    "pushed_at": "2026-12-05T12:20:23Z"
+    "contributors_7d": 50,
+    "pushed_at": "2026-12-05T17:22:41Z"
    }
   ],
   "dellarb/registreasy": [
@@ -110010,8 +110010,8 @@
   "viante-ai/free-face-recognition": [
    {
     "date": "2026-12-05",
-    "stars": 410,
-    "forks": 320,
+    "stars": 456,
+    "forks": 355,
     "open_issues": 0,
     "commits_7d": 19,
     "contributors_7d": 1,
@@ -110019,5 +110019,5 @@
    }
   ]
  },
- "updated_at": "2026-12-05T13:50:18.369029+00:00"
+ "updated_at": "2026-12-05T17:30:35.299102+00:00"
 }
