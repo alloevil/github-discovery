@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T13:58:35+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "topic": "semi",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "license": "MIT",
+      "stars": 4592,
+      "forks": 424,
+      "created_at": "2026-11-23T11:06:07Z",
+      "pushed_at": "2026-12-06T12:57:28Z",
+      "growth": {
+        "since": "2026-11-29",
+        "window_days": 7,
+        "stars_gained": 2483,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 70,
+      "verified_at": "2026-12-06T13:58:32+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "h5i-dev/h5i",
+      "url": "https://github.com/h5i-dev/h5i",
+      "description": "A Rust framework for building and formally verifying applications across servers, embedded devices, and GPUs, powered by Lean 4, with integrated security testing and Axum-based web development.",
+      "topic": "semi",
+      "language": "Rust",
+      "topics": [
+        "ai-safety",
+        "ai-security",
+        "cuda-kernels",
+        "cybersecurity",
+        "embedded",
+        "embedded-systems",
+        "ethical-hacking",
+        "firmware",
+        "formal-verification",
+        "gpu-acceleration",
+        "hacking",
+        "lean4",
+        "model-checking",
+        "penetration-testing",
+        "red-team",
+        "theorem-proving",
+        "verification",
+        "web-framework",
+        "web-security",
+        "webapps"
+      ],
+      "license": "Apache-2.0",
+      "stars": 1053,
+      "forks": 85,
+      "created_at": "2026-03-11T04:30:52Z",
+      "pushed_at": "2026-12-05T18:14:53Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 58,
+      "verified_at": "2026-12-06T13:58:32+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "license": "NOASSERTION",
+      "stars": 32322,
+      "forks": 2745,
+      "created_at": "2022-08-05T13:50:00Z",
+      "pushed_at": "2026-12-06T12:36:18Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 669,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-06T13:58:32+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "license": "Apache-2.0",
+      "stars": 81471,
+      "forks": 7691,
+      "created_at": "2023-11-29T16:50:09Z",
+      "pushed_at": "2026-12-06T13:53:59Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 477,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-06T13:58:33+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "license": "MIT",
+      "stars": 18815,
+      "forks": 1368,
+      "created_at": "2024-12-02T10:40:06Z",
+      "pushed_at": "2026-12-06T13:56:42Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 1047,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-06T13:58:33+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase",
+        "team-inbox",
+        "typescript",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-cloud-api",
+        "whatsapp-crm"
+      ],
+      "license": "MIT",
+      "stars": 3431,
+      "forks": 7395,
+      "created_at": "2026-04-16T14:04:40Z",
+      "pushed_at": "2026-12-04T13:25:11Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 333,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 88,
+      "verified_at": "2026-12-06T13:58:33+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "license": "Apache-2.0",
+      "stars": 24625,
+      "forks": 2372,
+      "created_at": "2026-02-13T14:13:27Z",
+      "pushed_at": "2026-12-06T10:12:10Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 292,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 87,
+      "verified_at": "2026-12-06T13:58:34+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "weavon/weavon",
+      "url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html",
+        "latex",
+        "llm",
+        "lua",
+        "markdown",
+        "pandoc",
+        "pandoc-alternative",
+        "pandoc-replacement",
+        "pdf",
+        "rag",
+        "rust",
+        "weavon",
+        "webassembly"
+      ],
+      "license": "Apache-2.0",
+      "stars": 755,
+      "forks": 16,
+      "created_at": "2026-11-09T20:51:25Z",
+      "pushed_at": "2026-12-06T01:43:49Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 239,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "hn"
+        ],
+        "hn_title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "hn_score": 348,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-12-06T13:58:34+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 2261,
+      "forks": 120,
+      "created_at": "2026-12-01T22:52:12Z",
+      "pushed_at": "2026-12-01T22:52:24Z",
+      "growth": {
+        "since": "2026-12-05",
+        "window_days": 1,
+        "stars_gained": 1545,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 84,
+      "verified_at": "2026-12-06T13:58:34+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "license": "AGPL-3.0",
+      "stars": 123940,
+      "forks": 13900,
+      "created_at": "2026-04-09T21:40:26Z",
+      "pushed_at": "2026-12-06T13:54:48Z",
+      "growth": {
+        "since": "2026-11-09",
+        "window_days": 27,
+        "stars_gained": 18306,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 82,
+      "verified_at": "2026-12-06T13:58:35+00:00"
+    }
+  ]
+}

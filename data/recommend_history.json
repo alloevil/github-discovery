@@ -54,16 +54,6 @@
       ],
       "last_recommended": "2026-12-05T13:47:11.379154+00:00"
     },
-    "cloudflare/security-audit-skill": {
-      "count": 4,
-      "scores": [
-        100,
-        92,
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-06T12:30:20.232442+00:00"
-    },
     "chenwei810/Semiconductor_Manufacturing_Introduction": {
       "count": 5,
       "scores": [
@@ -100,76 +90,6 @@
         96
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "google/skills": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-06T12:30:20.211414+00:00"
-    },
-    "lz4/lz4": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-11-06T12:30:20.213656+00:00"
-    },
-    "WoYun520/pixel-gif-sticker-pack": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-06T12:30:20.215770+00:00"
-    },
-    "livliv-dev/player": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-06T12:30:20.217826+00:00"
-    },
-    "HerdBuilderEstimate/roblox-studio-mcp": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-06T12:30:20.219919+00:00"
-    },
-    "PulverizeLink/roblox-performance-tool": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-06T12:30:20.222082+00:00"
-    },
-    "Lowbetweentrim/crypto-portfolio-tracker": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-06T12:30:20.224166+00:00"
-    },
-    "zortos293/Lichii": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-06T12:30:20.226250+00:00"
-    },
-    "majorminorlabs/hermes-voice": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-06T12:30:20.228317+00:00"
-    },
-    "zeekk0/OpenAmika": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-06T12:30:20.230382+00:00"
     },
     "zed-industries/zed": {
       "count": 1,
@@ -1771,11 +1691,12 @@
       "last_recommended": "2026-11-29T13:48:21.363525+00:00"
     },
     "DeadInternetStudios/100x-engineer-skill": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        90
+        90,
+        70
       ],
-      "last_recommended": "2026-11-29T13:48:21.364691+00:00"
+      "last_recommended": "2026-12-06T13:58:31.894210+00:00"
     },
     "kitlangton/effect-institute": {
       "count": 1,
@@ -2224,7 +2145,77 @@
         90
       ],
       "last_recommended": "2026-12-05T13:47:11.377003+00:00"
+    },
+    "Infisical/infisical": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-06T13:58:31.873897+00:00"
+    },
+    "unslothai/unsloth": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-06T13:58:31.876104+00:00"
+    },
+    "thesysdev/openui": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-06T13:58:31.878198+00:00"
+    },
+    "ibelick/skills": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-06T13:58:31.880181+00:00"
+    },
+    "ArnasDon/wacrm": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2026-12-06T13:58:31.882149+00:00"
+    },
+    "bitcoin/bitcoin": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-06T13:58:31.884217+00:00"
+    },
+    "jundot/omlx": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-06T13:58:31.886211+00:00"
+    },
+    "weavon/weavon": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-06T13:58:31.888206+00:00"
+    },
+    "openai/mcpfs": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-06T13:58:31.890221+00:00"
+    },
+    "BilibiliSponsorBlock/plugin": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-06T13:58:31.892205+00:00"
     }
   },
-  "updated_at": "2026-12-05T13:47:11.381214+00:00"
+  "updated_at": "2026-12-06T13:58:31.894235+00:00"
 }
