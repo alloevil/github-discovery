@@ -3,59 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "debpalash/VoiceStudio",
-   "stars": 123939,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "bitcoin/bitcoin",
-   "stars": 91468,
-   "language": "C++"
-  },
-  {
-   "full_name": "unslothai/unsloth",
-   "stars": 81471,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 61198,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "Niko1221/Strata",
-   "stars": 52853,
-   "language": "C++"
-  },
-  {
-   "full_name": "Infisical/infisical",
-   "stars": 32322,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "jundot/omlx",
-   "stars": 24625,
-   "language": "Python"
-  },
-  {
-   "full_name": "andrewyng/openworker",
-   "stars": 21098,
-   "language": "Python"
-  },
-  {
-   "full_name": "thesysdev/openui",
-   "stars": 18814,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "RinDig/icm-architect",
-   "stars": 6732,
-   "language": "Python"
-  },
-  {
-   "full_name": "ArnasDon/wacrm",
-   "stars": 3430,
-   "language": "TypeScript"
   }
  ]
 }
