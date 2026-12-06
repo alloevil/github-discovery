@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-05T18:00:00Z</updated>
+  <updated>2026-12-06T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</title>
+    <id>https://github.com/Infisical/infisical#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Infisical/infisical"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+Why: +669/day · Trending · 32.8x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 32322 (+669.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>unslothai/unsloth — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</title>
+    <id>https://github.com/unslothai/unsloth#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+
+Why: +477/day · Trending · 6.5x accelerating
+Score: 100/100 | Language: Python | ⭐ 81471 (+477.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>thesysdev/openui — The Open Standard for Generative UI</title>
+    <id>https://github.com/thesysdev/openui#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/thesysdev/openui"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>The Open Standard for Generative UI
+
+Why: +1046/day · Trending · 40.8x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 18815 (+1046.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>ibelick/skills — Making things with agents.</title>
+    <id>https://github.com/ibelick/skills#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ibelick/skills"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>Making things with agents.
+
+Why: +502/day · Search · 2.7x accelerating
+Score: 99/100 | Language: Markdown | ⭐ 1108 (+502.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>ArnasDon/wacrm — Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</title>
+    <id>https://github.com/ArnasDon/wacrm#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ArnasDon/wacrm"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+
+Why: +332/day · Trending · 22.5x accelerating
+Score: 98/100 | Language: TypeScript | ⭐ 3431 (+332.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>DeadInternetStudios/100x-engineer-skill — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</title>
+    <id>https://github.com/DeadInternetStudios/100x-engineer-skill#2026-12-06</id>
+    <link rel="alternate" type="text/html" href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
+    <updated>2026-12-06T18:00:00Z</updated>
+    <published>2026-12-06T18:00:00Z</published>
+    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+
+Why: +184/day · AI/ML
+Score: 70/100 | Language: JavaScript | ⭐ 4592 (+184.0/day) | Source: ai-trending</summary>
+  </entry>
   <entry>
     <title>RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</title>
     <id>https://github.com/RX-003/g1-multiline-research#2026-12-05</id>
@@ -976,60 +1042,5 @@ Score: 92/100 | Language: Rust | ⭐ 426 (+213.0/day) | Source: search</summary>
 
 Why: +224/day · Search
 Score: 92/100 | Language: Rust | ⭐ 224 (+224.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>diggerhq/opencomputer — An open-source, faster Devin alternative</title>
-    <id>https://github.com/diggerhq/opencomputer#2026-11-22</id>
-    <link rel="alternate" type="text/html" href="https://github.com/diggerhq/opencomputer"/>
-    <updated>2026-11-22T18:00:00Z</updated>
-    <published>2026-11-22T18:00:00Z</published>
-    <summary>An open-source, faster Devin alternative
-
-Why: +574/day · HN · 141.5x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 1408 (+574.0/day) | Source: hn</summary>
-  </entry>
-  <entry>
-    <title>EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.</title>
-    <id>https://github.com/EL4CTEO/fast-anything#2026-11-22</id>
-    <link rel="alternate" type="text/html" href="https://github.com/EL4CTEO/fast-anything"/>
-    <updated>2026-11-22T18:00:00Z</updated>
-    <published>2026-11-22T18:00:00Z</published>
-    <summary>Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.
-
-Why: +763/day · Search
-Score: 96/100 | Language: Rust | ⭐ 763 (+763.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>sybil-solutions/skill-distill — Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task</title>
-    <id>https://github.com/sybil-solutions/skill-distill#2026-11-22</id>
-    <link rel="alternate" type="text/html" href="https://github.com/sybil-solutions/skill-distill"/>
-    <updated>2026-11-22T18:00:00Z</updated>
-    <published>2026-11-22T18:00:00Z</published>
-    <summary>Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task
-
-Why: +428/day · Search
-Score: 95/100 | Language: Python | ⭐ 428 (+428.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>w01fb0ss/PiBot — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.</title>
-    <id>https://github.com/w01fb0ss/PiBot#2026-11-22</id>
-    <link rel="alternate" type="text/html" href="https://github.com/w01fb0ss/PiBot"/>
-    <updated>2026-11-22T18:00:00Z</updated>
-    <published>2026-11-22T18:00:00Z</published>
-    <summary>Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
-
-Why: +286/day · Search+AI/ML
-Score: 93/100 | Language: TypeScript | ⭐ 286 (+286.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>sohzm/winedroid — run android apps on web, linux, macOS and windows</title>
-    <id>https://github.com/sohzm/winedroid#2026-11-22</id>
-    <link rel="alternate" type="text/html" href="https://github.com/sohzm/winedroid"/>
-    <updated>2026-11-22T18:00:00Z</updated>
-    <published>2026-11-22T18:00:00Z</published>
-    <summary>run android apps on web, linux, macOS and windows
-
-Why: +221/day · Search
-Score: 92/100 | Language: Rust | ⭐ 221 (+221.0/day) | Source: search</summary>
   </entry>
 </feed>
