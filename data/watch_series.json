@@ -107873,12 +107873,12 @@
    },
    {
     "date": "2026-12-07",
-    "stars": 3076,
+    "stars": 3082,
     "forks": 394,
     "open_issues": 80,
-    "commits_7d": 64,
+    "commits_7d": 63,
     "contributors_7d": 10,
-    "pushed_at": "2026-12-07T08:34:14Z"
+    "pushed_at": "2026-12-07T16:35:26Z"
    }
   ],
   "stellarr-studio/kelvaroq": [
@@ -111099,12 +111099,12 @@
    },
    {
     "date": "2026-12-07",
-    "stars": 7507,
-    "forks": 957,
-    "open_issues": 154,
+    "stars": 7560,
+    "forks": 965,
+    "open_issues": 169,
     "commits_7d": 100,
-    "contributors_7d": 62,
-    "pushed_at": "2026-12-07T13:26:21Z"
+    "contributors_7d": 64,
+    "pushed_at": "2026-12-07T21:38:58Z"
    }
   ],
   "dellarb/registreasy": [
@@ -112012,5 +112012,5 @@
    }
   ]
  },
- "updated_at": "2026-12-07T16:23:32.589352+00:00"
+ "updated_at": "2026-12-07T22:08:06.260000+00:00"
 }
