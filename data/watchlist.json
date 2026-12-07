@@ -1,75 +1,5 @@
 {
  "repos": {
-  "diggerhq/opencomputer": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 1408,
-   "score_at_discovery": 100,
-   "source_at_discovery": "hn"
-  },
-  "EL4CTEO/fast-anything": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 763,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "sybil-solutions/skill-distill": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 428,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "w01fb0ss/PiBot": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 286,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "sohzm/winedroid": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 221,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "leanprover-community/riemann-hypothesis": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 520,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "m1guelpf/Exo": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 172,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "dev-bad/arc-raiders-norvena": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 151,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "Moyaking/rust-norvella": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 151,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "veddeshmukh09-boop/skyrim-community-shaders-visual-workbench": {
-   "first_seen": "2026-11-22",
-   "until": "2026-12-06",
-   "stars_at_discovery": 151,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
   "AFK-surf/xnulinux": {
    "first_seen": "2026-11-23",
    "until": "2026-12-07",
@@ -1070,7 +1000,77 @@
    "stars_at_discovery": 351,
    "score_at_discovery": 94,
    "source_at_discovery": "search"
+  },
+  "RinDig/icm-architect": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 8256,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "xikhar/pixelcore": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 1367,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "google-deepmind/formal-papers": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 1205,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "atomsprout/vphone-windows": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 829,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "nvdriver/nvdriver-windows": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 623,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "wrong-nebula/sculta": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 12392,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "d3xvn/pawn": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 260,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "sakuraoxo-clio/weiyu-vibevideo-skills": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 274,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "sai2fast/zword": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 221,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "suyash-singh101/fast-dpdfnet": {
+   "first_seen": "2026-12-07",
+   "until": "2026-12-21",
+   "stars_at_discovery": 334,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-06T14:01:22.663124+00:00"
+ "updated_at": "2026-12-07T16:23:32.683179+00:00"
 }

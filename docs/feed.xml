@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-06T18:00:00Z</updated>
+  <updated>2026-12-07T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</title>
+    <id>https://github.com/RinDig/icm-architect#2026-12-07</id>
+    <link rel="alternate" type="text/html" href="https://github.com/RinDig/icm-architect"/>
+    <updated>2026-12-07T18:00:00Z</updated>
+    <published>2026-12-07T18:00:00Z</published>
+    <summary>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+
+Why: +1524/day · Trending · 26.2x accelerating
+Score: 100/100 | Language: Python | ⭐ 8256 (+1524.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>xikhar/pixelcore — An Agent Skill for making pixel art games and animations</title>
+    <id>https://github.com/xikhar/pixelcore#2026-12-07</id>
+    <link rel="alternate" type="text/html" href="https://github.com/xikhar/pixelcore"/>
+    <updated>2026-12-07T18:00:00Z</updated>
+    <published>2026-12-07T18:00:00Z</published>
+    <summary>An Agent Skill for making pixel art games and animations
+
+Why: +456/day · Search
+Score: 96/100 | Language: JavaScript | ⭐ 1367 (+455.7/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</title>
+    <id>https://github.com/google-deepmind/formal-papers#2026-12-07</id>
+    <link rel="alternate" type="text/html" href="https://github.com/google-deepmind/formal-papers"/>
+    <updated>2026-12-07T18:00:00Z</updated>
+    <published>2026-12-07T18:00:00Z</published>
+    <summary>Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+
+Why: +602/day · Search
+Score: 96/100 | Language: Lean | ⭐ 1205 (+602.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</title>
+    <id>https://github.com/atomsprout/vphone-windows#2026-12-07</id>
+    <link rel="alternate" type="text/html" href="https://github.com/atomsprout/vphone-windows"/>
+    <updated>2026-12-07T18:00:00Z</updated>
+    <published>2026-12-07T18:00:00Z</published>
+    <summary>Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+
+Why: +829/day · Search
+Score: 96/100 | Language: PowerShell | ⭐ 829 (+829.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver</title>
+    <id>https://github.com/nvdriver/nvdriver-windows#2026-12-07</id>
+    <link rel="alternate" type="text/html" href="https://github.com/nvdriver/nvdriver-windows"/>
+    <updated>2026-12-07T18:00:00Z</updated>
+    <published>2026-12-07T18:00:00Z</published>
+    <summary>The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver
+
+Why: +367/day · Search · 2.4x accelerating
+Score: 95/100 | Language: Rust | ⭐ 623 (+367.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>Infisical/infisical — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</title>
     <id>https://github.com/Infisical/infisical#2026-12-06</id>
@@ -987,60 +1042,5 @@ Score: 99/100 | Language: Python | ⭐ 73907 (+686.0/day) | Source: trending</su
 
 Why: +390/day · Trending · 9.7x accelerating
 Score: 99/100 | Language: TypeScript | ⭐ 12541 (+390.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>AFK-surf/xnulinux — XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)</title>
-    <id>https://github.com/AFK-surf/xnulinux#2026-11-23</id>
-    <link rel="alternate" type="text/html" href="https://github.com/AFK-surf/xnulinux"/>
-    <updated>2026-11-23T18:00:00Z</updated>
-    <published>2026-11-23T18:00:00Z</published>
-    <summary>XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
-
-Why: +411/day · Search
-Score: 95/100 | Language: Objective-C++ | ⭐ 1234 (+411.3/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/safe-anything — Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.</title>
-    <id>https://github.com/erkamyaman/safe-anything#2026-11-23</id>
-    <link rel="alternate" type="text/html" href="https://github.com/erkamyaman/safe-anything"/>
-    <updated>2026-11-23T18:00:00Z</updated>
-    <published>2026-11-23T18:00:00Z</published>
-    <summary>Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.
-
-Why: +343/day · Search
-Score: 94/100 | Language: Rust | ⭐ 343 (+343.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>qianyiai/kurocat — Transparent desktop typing &amp; mouse companion (6 cats + BigFish whale-girl, password privacy guard, MCP AI skin studio) for Windows 11/10/7, macOS 10.15+, and Linux/KylinOS</title>
-    <id>https://github.com/qianyiai/kurocat#2026-11-23</id>
-    <link rel="alternate" type="text/html" href="https://github.com/qianyiai/kurocat"/>
-    <updated>2026-11-23T18:00:00Z</updated>
-    <published>2026-11-23T18:00:00Z</published>
-    <summary>Transparent desktop typing &amp; mouse companion (6 cats + BigFish whale-girl, password privacy guard, MCP AI skin studio) for Windows 11/10/7, macOS 10.15+, and Linux/KylinOS
-
-Why: +291/day · Search
-Score: 93/100 | Language: Rust | ⭐ 291 (+291.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>ivall/xcl — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL</title>
-    <id>https://github.com/ivall/xcl#2026-11-23</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ivall/xcl"/>
-    <updated>2026-11-23T18:00:00Z</updated>
-    <published>2026-11-23T18:00:00Z</published>
-    <summary>Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
-
-Why: +213/day · Search
-Score: 92/100 | Language: Rust | ⭐ 426 (+213.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Avaneesh-Inamdar/Stream-Tube-Desktop — Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in</title>
-    <id>https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop#2026-11-23</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"/>
-    <updated>2026-11-23T18:00:00Z</updated>
-    <published>2026-11-23T18:00:00Z</published>
-    <summary>Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
-
-Why: +224/day · Search
-Score: 92/100 | Language: Rust | ⭐ 224 (+224.0/day) | Source: search</summary>
   </entry>
 </feed>

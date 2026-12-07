@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-07",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "avelino/awesome-go",
+   "stars": 198069,
+   "language": "Go"
+  },
+  {
+   "full_name": "tt-a1i/archify",
+   "stars": 105090,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "bitcoin/bitcoin",
+   "stars": 92000,
+   "language": "C++"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 81985,
+   "language": "Python"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 61664,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "Niko1221/Strata",
+   "stars": 55759,
+   "language": "C++"
+  },
+  {
+   "full_name": "lukasz-madon/awesome-remote-job",
+   "stars": 53853,
+   "language": ""
+  },
+  {
+   "full_name": "Infisical/infisical",
+   "stars": 32928,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "jackwener/OpenCLI",
+   "stars": 32043,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "jundot/omlx",
+   "stars": 24958,
+   "language": "Python"
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "stars": 20255,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "stars": 11375,
+   "language": "Rust"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 8339,
+   "language": "Python"
+  },
+  {
+   "full_name": "RinDig/icm-architect",
+   "stars": 8256,
+   "language": "Python"
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "stars": 3882,
+   "language": "C++"
+  },
+  {
+   "full_name": "flectar/mail",
+   "stars": 2699,
+   "language": "Rust"
+  }
+ ]
+}

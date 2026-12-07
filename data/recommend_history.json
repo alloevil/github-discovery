@@ -75,14 +75,6 @@
       ],
       "last_recommended": "2026-11-29T13:48:21.370444+00:00"
     },
-    "milind-soni/OpenMausBot": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-07T11:21:15.607802+00:00"
-    },
     "CopilotKit/OpenBot": {
       "count": 2,
       "scores": [
@@ -90,76 +82,6 @@
         96
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "zed-industries/zed": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-07T11:21:15.590491+00:00"
-    },
-    "astral-sh/ruff": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-11-07T11:21:15.592454+00:00"
-    },
-    "prometheus/prometheus": {
-      "count": 1,
-      "scores": [
-        97
-      ],
-      "last_recommended": "2026-11-07T11:21:15.594143+00:00"
-    },
-    "vercel-labs/agent-browser": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-07T11:21:15.595841+00:00"
-    },
-    "NotRexed/Hookshot": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-07T11:21:15.597598+00:00"
-    },
-    "voyager-so/vork": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-07T11:21:15.599320+00:00"
-    },
-    "phaseboulderfetter/discord-quest-completer": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-07T11:21:15.601001+00:00"
-    },
-    "imraywang/ray-sticker-shop": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-07T11:21:15.602686+00:00"
-    },
-    "WoYun520/gif-factory": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-07T11:21:15.604400+00:00"
-    },
-    "PackArtisanMold/phone-to-webcam": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-07T11:21:15.606066+00:00"
     },
     "meta/astryx": {
       "count": 1,
@@ -2215,7 +2137,77 @@
         94
       ],
       "last_recommended": "2026-12-06T13:58:31.892205+00:00"
+    },
+    "RinDig/icm-architect": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-07T16:20:10.512210+00:00"
+    },
+    "xikhar/pixelcore": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-07T16:20:10.514549+00:00"
+    },
+    "google-deepmind/formal-papers": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-07T16:20:10.516563+00:00"
+    },
+    "atomsprout/vphone-windows": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-07T16:20:10.518580+00:00"
+    },
+    "nvdriver/nvdriver-windows": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-07T16:20:10.520579+00:00"
+    },
+    "wrong-nebula/sculta": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-07T16:20:10.522645+00:00"
+    },
+    "d3xvn/pawn": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-07T16:20:10.524673+00:00"
+    },
+    "sakuraoxo-clio/weiyu-vibevideo-skills": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-07T16:20:10.526667+00:00"
+    },
+    "sai2fast/zword": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-07T16:20:10.528703+00:00"
+    },
+    "suyash-singh101/fast-dpdfnet": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-07T16:20:10.530723+00:00"
     }
   },
-  "updated_at": "2026-12-06T13:58:31.894235+00:00"
+  "updated_at": "2026-12-07T16:20:10.530749+00:00"
 }
