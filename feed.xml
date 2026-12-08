@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-07T18:00:00Z</updated>
+  <updated>2026-12-08T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>magnitudedev/magnitude — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</title>
+    <id>https://github.com/magnitudedev/magnitude#2026-12-08</id>
+    <link rel="alternate" type="text/html" href="https://github.com/magnitudedev/magnitude"/>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <published>2026-12-08T18:00:00Z</published>
+    <summary>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+Why: +1311/day · Trending · 18.5x accelerating
+Score: 100/100 | Language: Rust | ⭐ 12686 (+1311.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team</title>
+    <id>https://github.com/BitterSecurity/Decepticon#2026-12-08</id>
+    <link rel="alternate" type="text/html" href="https://github.com/BitterSecurity/Decepticon"/>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <published>2026-12-08T18:00:00Z</published>
+    <summary>Autonomous Hacking Agent for Red Team
+
+Why: +680/day · Trending · 41.5x accelerating
+Score: 100/100 | Language: Python | ⭐ 9019 (+680.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell</title>
+    <id>https://github.com/jesdga95/basalt#2026-12-08</id>
+    <link rel="alternate" type="text/html" href="https://github.com/jesdga95/basalt"/>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <published>2026-12-08T18:00:00Z</published>
+    <summary>Local inference engine optimized for NVIDIA Blackwell
+
+Why: +573/day · Trending · 8.0x accelerating
+Score: 100/100 | Language: C++ | ⭐ 4455 (+573.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>jackwener/OpenCLI — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</title>
+    <id>https://github.com/jackwener/OpenCLI#2026-12-08</id>
+    <link rel="alternate" type="text/html" href="https://github.com/jackwener/OpenCLI"/>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <published>2026-12-08T18:00:00Z</published>
+    <summary>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+
+Why: +588/day · Trending · 4.8x accelerating
+Score: 100/100 | Language: JavaScript | ⭐ 32631 (+588.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.</title>
+    <id>https://github.com/shengshu-ai/Vidu-S3#2026-12-08</id>
+    <link rel="alternate" type="text/html" href="https://github.com/shengshu-ai/Vidu-S3"/>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <published>2026-12-08T18:00:00Z</published>
+    <summary>The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
+
+Why: +746/day · Search
+Score: 96/100 | Language: Python | ⭐ 746 (+746.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</title>
     <id>https://github.com/RinDig/icm-architect#2026-12-07</id>
@@ -954,93 +1009,5 @@ Score: 91/100 | Language: Python | ⭐ 186 (+186.0/day) | Source: search</summar
 
 Why: +377/day · Trending · 5.9x accelerating
 Score: 95/100 | Language: TypeScript | ⭐ 19449 (+377.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>LeonidaReforge/Leonida — Community-driven continuation of the Leonida project</title>
-    <id>https://github.com/LeonidaReforge/Leonida#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/LeonidaReforge/Leonida"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>Community-driven continuation of the Leonida project
-
-Why: +392/day · Search
-Score: 95/100 | Language: Python | ⭐ 392 (+392.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Ahmet-Dedeler/awesome-gta6-reverse-engineering — Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture &amp; ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.</title>
-    <id>https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture &amp; ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.
-
-Why: +331/day · Search
-Score: 94/100 | Language: HTML | ⭐ 662 (+331.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>ProjectLeonidaL/leonida — Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.</title>
-    <id>https://github.com/ProjectLeonidaL/leonida#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.
-
-Why: +264/day · Search
-Score: 93/100 | Language: Python | ⭐ 264 (+264.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>R44VC0RP/dashsplat — Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.</title>
-    <id>https://github.com/R44VC0RP/dashsplat#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/R44VC0RP/dashsplat"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.
-
-Why: +246/day · Search+AI/ML
-Score: 93/100 | Language: Python | ⭐ 246 (+246.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>deterministic-machines/deslop-please — Bring (back) sanity to your code</title>
-    <id>https://github.com/deterministic-machines/deslop-please#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/deterministic-machines/deslop-please"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>Bring (back) sanity to your code
-
-Why: +276/day · Search
-Score: 93/100 | Language: Rust | ⭐ 551 (+275.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</title>
-    <id>https://github.com/elementalsouls/Claude-BugHunter#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/elementalsouls/Claude-BugHunter"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-
-Why: +1779/day · Trending · 17.3x accelerating
-Score: 100/100 | Language: Python | ⭐ 20899 (+1779.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary</title>
-    <id>https://github.com/mvanhorn/last30days-skill#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mvanhorn/last30days-skill"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-
-Why: +686/day · Trending · 2.8x accelerating
-Score: 99/100 | Language: Python | ⭐ 73907 (+686.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>google-labs-code/stitch-skills — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</title>
-    <id>https://github.com/google-labs-code/stitch-skills#2026-11-24</id>
-    <link rel="alternate" type="text/html" href="https://github.com/google-labs-code/stitch-skills"/>
-    <updated>2026-11-24T18:00:00Z</updated>
-    <published>2026-11-24T18:00:00Z</published>
-    <summary>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-
-Why: +390/day · Trending · 9.7x accelerating
-Score: 99/100 | Language: TypeScript | ⭐ 12541 (+390.0/day) | Source: trending</summary>
   </entry>
 </feed>
