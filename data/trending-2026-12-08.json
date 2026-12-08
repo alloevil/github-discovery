@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-08",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "nodejs/node",
+   "stars": 123695,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "ruvnet/ruflo",
+   "stars": 83266,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 82421,
+   "language": "Python"
+  },
+  {
+   "full_name": "rohitg00/ai-engineering-from-scratch",
+   "stars": 82249,
+   "language": "Python"
+  },
+  {
+   "full_name": "elastic/elasticsearch",
+   "stars": 79037,
+   "language": "Java"
+  },
+  {
+   "full_name": "prometheus/prometheus",
+   "stars": 68344,
+   "language": "Go"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 62089,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "prettier/prettier",
+   "stars": 52578,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "jackwener/OpenCLI",
+   "stars": 32631,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "helm/helm",
+   "stars": 30678,
+   "language": "Go"
+  },
+  {
+   "full_name": "goharbor/harbor",
+   "stars": 29944,
+   "language": "Go"
+  },
+  {
+   "full_name": "grafana/loki",
+   "stars": 29449,
+   "language": "Go"
+  },
+  {
+   "full_name": "rancher/rancher",
+   "stars": 26168,
+   "language": "Go"
+  },
+  {
+   "full_name": "andrewyng/openworker",
+   "stars": 22066,
+   "language": "Python"
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "stars": 21300,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "stars": 12686,
+   "language": "Rust"
+  },
+  {
+   "full_name": "RinDig/icm-architect",
+   "stars": 9757,
+   "language": "Python"
+  },
+  {
+   "full_name": "zeux/meshoptimizer",
+   "stars": 9250,
+   "language": "C++"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 9019,
+   "language": "Python"
+  },
+  {
+   "full_name": "fluxcd/flux2",
+   "stars": 8632,
+   "language": "Go"
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "stars": 4455,
+   "language": "C++"
+  }
+ ]
+}

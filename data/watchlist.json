@@ -1,75 +1,5 @@
 {
  "repos": {
-  "AFK-surf/xnulinux": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 1234,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "erkamyaman/safe-anything": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 343,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "qianyiai/kurocat": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 291,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "ivall/xcl": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 426,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "Avaneesh-Inamdar/Stream-Tube-Desktop": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 224,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "indigo-832/steam-library-artwork-manager": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 189,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "younggeelyfmichael-dev/claude-ai-prompt-utility": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 335,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "omonkeyz/xbox-emulator": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 1529,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "ThreatDefence/agentic-attack-detections": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 524,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "shnfatih-hash/devlet-arsivleri-soykutugu": {
-   "first_seen": "2026-11-23",
-   "until": "2026-12-07",
-   "stars_at_discovery": 138,
-   "score_at_discovery": 90,
-   "source_at_discovery": "ai-trending"
-  },
   "LeonidaReforge/Leonida": {
    "first_seen": "2026-11-24",
    "until": "2026-12-08",
@@ -1070,7 +1000,77 @@
    "stars_at_discovery": 334,
    "score_at_discovery": 91,
    "source_at_discovery": "search"
+  },
+  "magnitudedev/magnitude": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 12686,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "BitterSecurity/Decepticon": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 9019,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "jesdga95/basalt": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 4455,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "jackwener/OpenCLI": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 32631,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "shengshu-ai/Vidu-S3": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 746,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "andrewyng/openworker": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 22066,
+   "score_at_discovery": 95,
+   "source_at_discovery": "trending"
+  },
+  "VoiceStudio-Labs/VoiceStudio": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 401,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "DominikScholz/walzer": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 298,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "QwinkleTee/fastsh": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 672,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "chengqing198-lang/paper-ai-detector": {
+   "first_seen": "2026-12-08",
+   "until": "2026-12-22",
+   "stars_at_discovery": 258,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-07T16:23:32.683179+00:00"
+ "updated_at": "2026-12-08T16:01:53.520060+00:00"
 }

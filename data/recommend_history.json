@@ -83,76 +83,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "meta/astryx": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-08T11:32:28.357640+00:00"
-    },
-    "tailwindlabs/tailwindcss": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-08T11:32:28.359978+00:00"
-    },
-    "sarpstar/cinecode": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-08T11:32:28.362113+00:00"
-    },
-    "ranxianglei/billion-context": {
-      "count": 1,
-      "scores": [
-        99
-      ],
-      "last_recommended": "2026-11-08T11:32:28.364242+00:00"
-    },
-    "dsx-ai-factory/nvke": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-11-08T11:32:28.366438+00:00"
-    },
-    "mbillow/localthings": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-08T11:32:28.368597+00:00"
-    },
-    "sostenesfreitas/ocarina-recomp": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-08T11:32:28.370765+00:00"
-    },
-    "Th0rgal/satmux": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-08T11:32:28.372968+00:00"
-    },
-    "MuseumCassowaryCarve/twitch-drops-miner": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-08T11:32:28.375111+00:00"
-    },
-    "Poltergeistlunagrid/Steam-Idler": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-08T11:32:28.377240+00:00"
-    },
     "shanselman/gputaskman": {
       "count": 1,
       "scores": [
@@ -2207,7 +2137,77 @@
         91
       ],
       "last_recommended": "2026-12-07T16:20:10.530723+00:00"
+    },
+    "magnitudedev/magnitude": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-08T15:58:28.967369+00:00"
+    },
+    "BitterSecurity/Decepticon": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-08T15:58:28.969001+00:00"
+    },
+    "jesdga95/basalt": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-08T15:58:28.970219+00:00"
+    },
+    "jackwener/OpenCLI": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-08T15:58:28.971413+00:00"
+    },
+    "shengshu-ai/Vidu-S3": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-08T15:58:28.972604+00:00"
+    },
+    "andrewyng/openworker": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-08T15:58:28.973850+00:00"
+    },
+    "VoiceStudio-Labs/VoiceStudio": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-08T15:58:28.975120+00:00"
+    },
+    "DominikScholz/walzer": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-08T15:58:28.976341+00:00"
+    },
+    "QwinkleTee/fastsh": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-08T15:58:28.977516+00:00"
+    },
+    "chengqing198-lang/paper-ai-detector": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-08T15:58:28.978674+00:00"
     }
   },
-  "updated_at": "2026-12-07T16:20:10.530749+00:00"
+  "updated_at": "2026-12-08T15:58:28.978685+00:00"
 }
