@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-08T18:00:00Z</updated>
+  <updated>2026-12-09T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>ruvnet/ruflo — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</title>
+    <id>https://github.com/ruvnet/ruflo#2026-12-09</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ruvnet/ruflo"/>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <published>2026-12-09T18:00:00Z</published>
+    <summary>🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+
+Why: +466/day · Trending · 3.1x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 83732 (+466.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js &amp; cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.</title>
+    <id>https://github.com/bunnymarcus/nano-banana-3-api#2026-12-09</id>
+    <link rel="alternate" type="text/html" href="https://github.com/bunnymarcus/nano-banana-3-api"/>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <published>2026-12-09T18:00:00Z</published>
+    <summary>🍌👉 Nano Banana 3 API — Python, Node.js &amp; cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.
+
+Why: +800/day · Search
+Score: 96/100 | Language: Python | ⭐ 800 (+800.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/sleepytoken — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</title>
+    <id>https://github.com/erkamyaman/sleepytoken#2026-12-09</id>
+    <link rel="alternate" type="text/html" href="https://github.com/erkamyaman/sleepytoken"/>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <published>2026-12-09T18:00:00Z</published>
+    <summary>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+
+Why: +469/day · Search
+Score: 96/100 | Language: Rust | ⭐ 469 (+469.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>rancher/rancher — Complete container management platform</title>
+    <id>https://github.com/rancher/rancher#2026-12-09</id>
+    <link rel="alternate" type="text/html" href="https://github.com/rancher/rancher"/>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <published>2026-12-09T18:00:00Z</published>
+    <summary>Complete container management platform
+
+Why: +176/day · Trending · 29.5x accelerating
+Score: 95/100 | Language: Go | ⭐ 26344 (+176.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>weightspacelabs/theta — Theta - a foundation model of neural networks</title>
+    <id>https://github.com/weightspacelabs/theta#2026-12-09</id>
+    <link rel="alternate" type="text/html" href="https://github.com/weightspacelabs/theta"/>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <published>2026-12-09T18:00:00Z</published>
+    <summary>Theta - a foundation model of neural networks
+
+Why: +388/day · Search
+Score: 95/100 | Language: Python | ⭐ 388 (+388.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>magnitudedev/magnitude — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</title>
     <id>https://github.com/magnitudedev/magnitude#2026-12-08</id>
@@ -943,71 +998,5 @@ Score: 98/100 | Language: Python | ⭐ 66114 (+674.0/day) | Source: trending</su
 
 Why: +889/day · Trending · 2.7x accelerating
 Score: 98/100 | Language: HTML | ⭐ 73568 (+889.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>sous-labs/songe — A training engine for your local model, using your idle compute</title>
-    <id>https://github.com/sous-labs/songe#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/sous-labs/songe"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>A training engine for your local model, using your idle compute
-
-Why: +447/day · Search+AI/ML · 2.7x accelerating
-Score: 98/100 | Language: Python | ⭐ 821 (+447.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>xcl-dev/xcl — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL</title>
-    <id>https://github.com/xcl-dev/xcl#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/xcl-dev/xcl"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
-
-Why: +2040/day · Search
-Score: 94/100 | Language: Rust | ⭐ 8161 (+2040.2/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>ZigZagBoi1/ScarlettPort — Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.</title>
-    <id>https://github.com/ZigZagBoi1/ScarlettPort#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.
-
-Why: +331/day · Search
-Score: 94/100 | Language: Rust | ⭐ 331 (+331.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>EL4CTEO/shrink-anything — Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.</title>
-    <id>https://github.com/EL4CTEO/shrink-anything#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/EL4CTEO/shrink-anything"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.
-
-Why: +259/day · Search
-Score: 93/100 | Language: Rust | ⭐ 259 (+259.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Norao01/solana-pump-fun-jito-bundler-sniper — Jito MEV Bot &amp; Solana Pump.fun gRPC Sniper Bundler [2026] — Sub-Millisecond ShredStream Arbitrage &amp; Tip Optimizer</title>
-    <id>https://github.com/Norao01/solana-pump-fun-jito-bundler-sniper#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Norao01/solana-pump-fun-jito-bundler-sniper"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>Jito MEV Bot &amp; Solana Pump.fun gRPC Sniper Bundler [2026] — Sub-Millisecond ShredStream Arbitrage &amp; Tip Optimizer
-
-Why: +186/day · Search
-Score: 91/100 | Language: Python | ⭐ 186 (+186.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>cursor/plugins — Cursor plugin specification and official plugins</title>
-    <id>https://github.com/cursor/plugins#2026-11-25</id>
-    <link rel="alternate" type="text/html" href="https://github.com/cursor/plugins"/>
-    <updated>2026-11-25T18:00:00Z</updated>
-    <published>2026-11-25T18:00:00Z</published>
-    <summary>Cursor plugin specification and official plugins
-
-Why: +377/day · Trending · 5.9x accelerating
-Score: 95/100 | Language: TypeScript | ⭐ 19449 (+377.0/day) | Source: trending</summary>
   </entry>
 </feed>
