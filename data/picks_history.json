@@ -719,7 +719,47 @@
     "debpalash/VoiceStudio": {
       "first_picked": "2026-12-06",
       "source": "github-discovery"
+    },
+    "clash-lang/clash-compiler": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "fastmachinelearning/hls4ml": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "ruvnet/ruflo": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "bunnymarcus/nano-banana-3-api": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "erkamyaman/sleepytoken": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "weightspacelabs/theta": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "NVlabs/nanolize": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "Misakago/langcore-live2d-studio": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "HKUDS/Game-Anything": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
+    },
+    "hindsightai/hindsight": {
+      "first_picked": "2026-12-09",
+      "source": "github-discovery"
     }
   },
-  "updated_at": "2026-12-06T13:58:35.155377+00:00"
+  "updated_at": "2026-12-09T18:29:29.513137+00:00"
 }

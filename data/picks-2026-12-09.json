@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T18:29:29+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "clash-lang/clash-compiler",
+      "url": "https://github.com/clash-lang/clash-compiler",
+      "description": "Haskell to VHDL/Verilog/SystemVerilog compiler",
+      "topic": "semi",
+      "language": "Haskell",
+      "topics": [
+        "asic",
+        "fpga",
+        "hardware-description-language",
+        "haskell",
+        "systemverilog",
+        "verilog",
+        "vhdl"
+      ],
+      "license": "NOASSERTION",
+      "stars": 1644,
+      "forks": 175,
+      "created_at": "2013-07-04T09:29:15Z",
+      "pushed_at": "2026-12-09T15:54:31Z",
+      "growth": {
+        "since": "2026-11-27",
+        "window_days": 12,
+        "stars_gained": 8,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 63,
+      "verified_at": "2026-12-09T18:29:26+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "fastmachinelearning/hls4ml",
+      "url": "https://github.com/fastmachinelearning/hls4ml",
+      "description": "Machine learning on FPGAs using HLS",
+      "topic": "semi",
+      "language": "Python",
+      "topics": [
+        "fpga",
+        "hls",
+        "intel-hls",
+        "keras",
+        "machine-learning",
+        "neural-network",
+        "onnx",
+        "python",
+        "pytorch",
+        "vivado",
+        "vivado-hls"
+      ],
+      "license": "Apache-2.0",
+      "stars": 2239,
+      "forks": 626,
+      "created_at": "2017-10-25T21:43:56Z",
+      "pushed_at": "2026-12-09T14:47:52Z",
+      "growth": {
+        "since": "2026-12-03",
+        "window_days": 6,
+        "stars_gained": 8,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 59,
+      "verified_at": "2026-12-09T18:29:26+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "hnsw",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "multi-agent-systems",
+        "plugins",
+        "rvf",
+        "swarm",
+        "swarm-intelligence",
+        "typescript",
+        "vector-search"
+      ],
+      "license": "MIT",
+      "stars": 83732,
+      "forks": 9881,
+      "created_at": "2025-06-02T21:24:20Z",
+      "pushed_at": "2026-12-09T17:06:00Z",
+      "growth": {
+        "since": "2026-12-08",
+        "window_days": 1,
+        "stars_gained": 466,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-09T18:29:27+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "bunnymarcus/nano-banana-3-api",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "stars": 800,
+      "forks": 133,
+      "created_at": "2026-12-08T20:33:54Z",
+      "pushed_at": "2026-12-08T20:34:47Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-12-09T18:29:27+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "license": "MIT",
+      "stars": 469,
+      "forks": 44,
+      "created_at": "2026-12-08T11:07:44Z",
+      "pushed_at": "2026-12-09T16:20:43Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-12-09T18:29:27+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "weightspacelabs/theta",
+      "url": "https://github.com/weightspacelabs/theta",
+      "description": "Theta - a foundation model of neural networks",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "hugginface",
+        "latent-space",
+        "transformers",
+        "weight-space-learning",
+        "weight-space-programming"
+      ],
+      "license": "MIT",
+      "stars": 388,
+      "forks": 40,
+      "created_at": "2026-12-08T11:59:52Z",
+      "pushed_at": "2026-12-09T14:03:07Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 85,
+      "verified_at": "2026-12-09T18:29:28+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "license": "Apache-2.0",
+      "stars": 672,
+      "forks": 38,
+      "created_at": "2026-12-04T16:03:58Z",
+      "pushed_at": "2026-12-08T17:49:59Z",
+      "growth": {
+        "since": "2026-12-08",
+        "window_days": 1,
+        "stars_gained": 307,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 84,
+      "verified_at": "2026-12-09T18:29:28+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "license": "NOASSERTION",
+      "stars": 169,
+      "forks": 12,
+      "created_at": "2026-12-09T12:17:22Z",
+      "pushed_at": "2026-12-09T17:13:19Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 81,
+      "verified_at": "2026-12-09T18:29:28+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "license": "MIT",
+      "stars": 4438,
+      "forks": 442,
+      "created_at": "2026-12-06T05:12:35Z",
+      "pushed_at": "2026-12-09T06:41:24Z",
+      "growth": {
+        "since": "2026-12-08",
+        "window_days": 1,
+        "stars_gained": 1045,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-09T18:29:29+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "license": "MIT",
+      "stars": 68204,
+      "forks": 8204,
+      "created_at": "2025-10-30T11:49:48Z",
+      "pushed_at": "2026-12-09T17:23:52Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 75,
+      "verified_at": "2026-12-09T18:29:29+00:00"
+    }
+  ]
+}

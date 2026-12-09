@@ -1,75 +1,5 @@
 {
  "repos": {
-  "LeonidaReforge/Leonida": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 392,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 662,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "ProjectLeonidaL/leonida": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 264,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "R44VC0RP/dashsplat": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 246,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "deterministic-machines/deslop-please": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 551,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "Developing-Gamer/agent-sim": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 432,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "duwqijlk/browser-capture": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 188,
-   "score_at_discovery": 91,
-   "source_at_discovery": "rising"
-  },
-  "os6/nospeaker": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 1667,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "R0Y00/Xbox2Windows": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 1827,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "luizwidmer/palmetto": {
-   "first_seen": "2026-11-24",
-   "until": "2026-12-08",
-   "stars_at_discovery": 122,
-   "score_at_discovery": 89,
-   "source_at_discovery": "rising"
-  },
   "sous-labs/songe": {
    "first_seen": "2026-11-25",
    "until": "2026-12-09",
@@ -1070,7 +1000,77 @@
    "stars_at_discovery": 258,
    "score_at_discovery": 93,
    "source_at_discovery": "search"
+  },
+  "ruvnet/ruflo": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 83732,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "bunnymarcus/nano-banana-3-api": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 800,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "erkamyaman/sleepytoken": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 469,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "rancher/rancher": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 26344,
+   "score_at_discovery": 95,
+   "source_at_discovery": "trending"
+  },
+  "weightspacelabs/theta": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 388,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "Covex-Code/covex-neuron": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 2377,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "elastic/elasticsearch": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 79176,
+   "score_at_discovery": 94,
+   "source_at_discovery": "trending"
+  },
+  "NVlabs/nanolize": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 672,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "tiann/iDroid": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 906,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "Misakago/langcore-live2d-studio": {
+   "first_seen": "2026-12-09",
+   "until": "2026-12-23",
+   "stars_at_discovery": 169,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-08T16:01:53.520060+00:00"
+ "updated_at": "2026-12-09T18:32:29.635623+00:00"
 }

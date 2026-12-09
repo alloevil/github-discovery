@@ -83,76 +83,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "shanselman/gputaskman": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-09T13:23:40.185056+00:00"
-    },
-    "huamidev/GestaltX": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-09T13:23:40.187583+00:00"
-    },
-    "tangerineturtle1/NX2navi": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-09T13:23:40.189500+00:00"
-    },
-    "IainKay/ram-altman": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-09T13:23:40.195395+00:00"
-    },
-    "lxe/phoneuse": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-09T13:23:40.197362+00:00"
-    },
-    "ridgecobblerslide/windows-animated-wallpapers": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-09T13:23:40.199262+00:00"
-    },
-    "ServantSieve/Roblox-Account-Manager-Multi-Account-Tool": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-09T13:23:40.201194+00:00"
-    },
-    "Nanoutrolley/roblox-studio-mcp": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-09T13:23:40.203128+00:00"
-    },
-    "anthropics/skills": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-09T13:23:40.204990+00:00"
-    },
-    "DIYgod/pinky": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-09T13:23:40.206913+00:00"
-    },
     "anthropics/claude-quickstarts": {
       "count": 1,
       "scores": [
@@ -2207,7 +2137,77 @@
         93
       ],
       "last_recommended": "2026-12-08T15:58:28.978674+00:00"
+    },
+    "ruvnet/ruflo": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-09T18:29:25.903390+00:00"
+    },
+    "bunnymarcus/nano-banana-3-api": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-09T18:29:25.904837+00:00"
+    },
+    "erkamyaman/sleepytoken": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-09T18:29:25.906183+00:00"
+    },
+    "rancher/rancher": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-09T18:29:25.907476+00:00"
+    },
+    "weightspacelabs/theta": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-09T18:29:25.908772+00:00"
+    },
+    "Covex-Code/covex-neuron": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-09T18:29:25.910130+00:00"
+    },
+    "elastic/elasticsearch": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-09T18:29:25.911558+00:00"
+    },
+    "NVlabs/nanolize": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-09T18:29:25.912847+00:00"
+    },
+    "tiann/iDroid": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-09T18:29:25.914214+00:00"
+    },
+    "Misakago/langcore-live2d-studio": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-09T18:29:25.915488+00:00"
     }
   },
-  "updated_at": "2026-12-08T15:58:28.978685+00:00"
+  "updated_at": "2026-12-09T18:29:25.915504+00:00"
 }

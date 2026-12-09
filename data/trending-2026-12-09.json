@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-09",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "ruvnet/ruflo",
+   "stars": 83732,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 82788,
+   "language": "Python"
+  },
+  {
+   "full_name": "elastic/elasticsearch",
+   "stars": 79176,
+   "language": "Java"
+  },
+  {
+   "full_name": "hindsightai/hindsight",
+   "stars": 68204,
+   "language": "Python"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 62858,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "stars": 35310,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "rancher/rancher",
+   "stars": 26344,
+   "language": "Go"
+  },
+  {
+   "full_name": "langbot-app/LangBot",
+   "stars": 20476,
+   "language": "Python"
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "stars": 14486,
+   "language": "Rust"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 9726,
+   "language": "Python"
+  },
+  {
+   "full_name": "ethanplusai/sellbird",
+   "stars": 9603,
+   "language": "Python"
+  },
+  {
+   "full_name": "XiaomingX/ai-money-maker-handbook",
+   "stars": 9567,
+   "language": "CSS"
+  },
+  {
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "stars": 6101,
+   "language": "TypeScript"
+  }
+ ]
+}
