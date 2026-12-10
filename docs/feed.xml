@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-09T18:00:00Z</updated>
+  <updated>2026-12-10T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>langbot-app/LangBot — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</title>
+    <id>https://github.com/langbot-app/LangBot#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://github.com/langbot-app/LangBot"/>
+    <updated>2026-12-10T18:00:00Z</updated>
+    <published>2026-12-10T18:00:00Z</published>
+    <summary>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+Why: +1108/day · Trending · 75.2x accelerating
+Score: 100/100 | Language: Python | ⭐ 21584 (+1108.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>mksglu/context-mode — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</title>
+    <id>https://github.com/mksglu/context-mode#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mksglu/context-mode"/>
+    <updated>2026-12-10T18:00:00Z</updated>
+    <published>2026-12-10T18:00:00Z</published>
+    <summary>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+
+Why: +489/day · Trending · 4.0x accelerating
+Score: 100/100 | Language: JavaScript | ⭐ 35799 (+489.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>hindsightai/hindsight — Hindsight: Agent Memory That Learns</title>
+    <id>https://github.com/hindsightai/hindsight#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://github.com/hindsightai/hindsight"/>
+    <updated>2026-12-10T18:00:00Z</updated>
+    <published>2026-12-10T18:00:00Z</published>
+    <summary>Hindsight: Agent Memory That Learns
+
+Why: +1360/day · Trending · 7.9x accelerating
+Score: 100/100 | Language: Python | ⭐ 69564 (+1360.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>PurpleDoubleD/locally-uncensored — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</title>
+    <id>https://github.com/PurpleDoubleD/locally-uncensored#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://github.com/PurpleDoubleD/locally-uncensored"/>
+    <updated>2026-12-10T18:00:00Z</updated>
+    <published>2026-12-10T18:00:00Z</published>
+    <summary>The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+
+Why: +1058/day · Trending · 38.4x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 7159 (+1058.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>maobao-ai/banana3-25d-parallax — Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</title>
+    <id>https://github.com/maobao-ai/banana3-25d-parallax#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://github.com/maobao-ai/banana3-25d-parallax"/>
+    <updated>2026-12-10T18:00:00Z</updated>
+    <published>2026-12-10T18:00:00Z</published>
+    <summary>Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
+
+Why: +480/day · Search+AI/ML
+Score: 96/100 | Language: Python | ⭐ 480 (+480.0/day) | Source: search + ai-trending</summary>
+  </entry>
   <entry>
     <title>ruvnet/ruflo — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</title>
     <id>https://github.com/ruvnet/ruflo#2026-12-09</id>
@@ -910,93 +965,5 @@ Score: 100/100 | Language: Shell | ⭐ 7380 (+547.0/day) | Source: trending</sum
 
 Why: +781/day · Trending · 47.7x accelerating
 Score: 100/100 | Language: Python | ⭐ 19627 (+781.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>DoubleGhosty/cool_fox — Unmodified mirror of the original codec-d/cool_fox (GPL-3.0, commit f4b48ad)</title>
-    <id>https://github.com/DoubleGhosty/cool_fox#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/DoubleGhosty/cool_fox"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>Unmodified mirror of the original codec-d/cool_fox (GPL-3.0, commit f4b48ad)
-
-Why: +419/day · Search
-Score: 95/100 | Language: Rust | ⭐ 419 (+419.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>nexu-io/opengame — The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.</title>
-    <id>https://github.com/nexu-io/opengame#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/nexu-io/opengame"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-
-Why: +356/day · Search
-Score: 94/100 | Language: TypeScript | ⭐ 356 (+356.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>AI-FanGe/A-MicroRobot-that-can-Rollerskate — A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！</title>
-    <id>https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！
-
-Why: +159/day · Search
-Score: 90/100 | Language: Python | ⭐ 159 (+159.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>unvalley/ascii-sky — A painted blue sky in ASCII on a canvas</title>
-    <id>https://github.com/unvalley/ascii-sky#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/unvalley/ascii-sky"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>A painted blue sky in ASCII on a canvas
-
-Why: +111/day · Search
-Score: 89/100 | Language: TypeScript | ⭐ 111 (+111.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>click6067-ship-it/token-tv — Turn a ~$5 AliExpress clock into pixel pets for Claude Code and Codex. They react to your agents and keep your usage limits in sight. No firmware flashing.</title>
-    <id>https://github.com/click6067-ship-it/token-tv#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/click6067-ship-it/token-tv"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>Turn a ~$5 AliExpress clock into pixel pets for Claude Code and Codex. They react to your agents and keep your usage limits in sight. No firmware flashing.
-
-Why: +42/day · HN · 15.8x accelerating
-Score: 88/100 | Language: Python | ⭐ 146 (+42.0/day) | Source: hn</summary>
-  </entry>
-  <entry>
-    <title>jingyaogong/minimind — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</title>
-    <id>https://github.com/jingyaogong/minimind#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/jingyaogong/minimind"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-Why: +656/day · Trending · 7.8x accelerating
-Score: 100/100 | Language: Python | ⭐ 71468 (+656.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>HKUDS/CLI-Anything — &quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</title>
-    <id>https://github.com/HKUDS/CLI-Anything#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/HKUDS/CLI-Anything"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/
-
-Why: +674/day · Trending · 2.7x accelerating
-Score: 98/100 | Language: Python | ⭐ 66114 (+674.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</title>
-    <id>https://github.com/cathrynlavery/diagram-design#2026-11-26</id>
-    <link rel="alternate" type="text/html" href="https://github.com/cathrynlavery/diagram-design"/>
-    <updated>2026-11-26T18:00:00Z</updated>
-    <published>2026-11-26T18:00:00Z</published>
-    <summary>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-
-Why: +889/day · Trending · 2.7x accelerating
-Score: 98/100 | Language: HTML | ⭐ 73568 (+889.0/day) | Source: trending</summary>
   </entry>
 </feed>

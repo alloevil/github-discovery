@@ -83,76 +83,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "anthropics/claude-quickstarts": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-10T13:00:43.744369+00:00"
-    },
-    "homeassistant-ai/ha-mcp": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-10T13:00:43.746088+00:00"
-    },
-    "google-deepmind/mujoco": {
-      "count": 1,
-      "scores": [
-        99
-      ],
-      "last_recommended": "2026-11-10T13:00:43.747450+00:00"
-    },
-    "Kianuni/Erosion-CN": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-10T13:00:43.748740+00:00"
-    },
-    "OmniJev/Flide": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-10T13:00:43.750050+00:00"
-    },
-    "Sectionsereclaim/discord-auto-quest": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-10T13:00:43.751345+00:00"
-    },
-    "TameCarpenterEstate/Roblox-FPS-Optimizer": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-10T13:00:43.752616+00:00"
-    },
-    "Dodaios/ste80-humanizer": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-10T13:00:43.753908+00:00"
-    },
-    "Paulinho182/hitfilm-desktop-installer": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-10T13:00:43.755174+00:00"
-    },
-    "ebtsamalhakmy-sketch/desktop-backup-suite": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-10T13:00:43.756465+00:00"
-    },
     "we-promise/sure": {
       "count": 1,
       "scores": [
@@ -2207,7 +2137,77 @@
         91
       ],
       "last_recommended": "2026-12-09T18:29:25.915488+00:00"
+    },
+    "langbot-app/LangBot": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-10T20:16:02.137979+00:00"
+    },
+    "mksglu/context-mode": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-10T20:16:02.139589+00:00"
+    },
+    "hindsightai/hindsight": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-10T20:16:02.140817+00:00"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-10T20:16:02.142020+00:00"
+    },
+    "maobao-ai/banana3-25d-parallax": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-10T20:16:02.143204+00:00"
+    },
+    "XiaomingX/ai-money-maker-handbook": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-10T20:16:02.144478+00:00"
+    },
+    "AabyssZG/NemesIIS-CVE-2026-142748": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-10T20:16:02.145696+00:00"
+    },
+    "NousResearch/hermes-agent": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-10T20:16:02.146883+00:00"
+    },
+    "larpcity/larp": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-10T20:16:02.148067+00:00"
+    },
+    "HKUDS/Game-Anything": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-10T20:16:02.149280+00:00"
     }
   },
-  "updated_at": "2026-12-09T18:29:25.915504+00:00"
+  "updated_at": "2026-12-10T20:16:02.149294+00:00"
 }

@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-10",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "stars": 270133,
+   "language": "Python"
+  },
+  {
+   "full_name": "koala73/worldmonitor",
+   "stars": 92186,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "elastic/elasticsearch",
+   "stars": 79393,
+   "language": "Java"
+  },
+  {
+   "full_name": "hindsightai/hindsight",
+   "stars": 69564,
+   "language": "Python"
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "stars": 35799,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "langbot-app/LangBot",
+   "stars": 21584,
+   "language": "Python"
+  },
+  {
+   "full_name": "magnitudedev/magnitude",
+   "stars": 16215,
+   "language": "Rust"
+  },
+  {
+   "full_name": "XiaomingX/ai-money-maker-handbook",
+   "stars": 10860,
+   "language": "CSS"
+  },
+  {
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "stars": 7159,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "zed-industries/gpui",
+   "stars": 4409,
+   "language": "Rust"
+  },
+  {
+   "full_name": "MiniMax-AI/minimax-code",
+   "stars": 2931,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "forcedotcom/sf-skills",
+   "stars": 1310,
+   "language": "Python"
+  }
+ ]
+}
