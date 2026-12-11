@@ -3,12 +3,89 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-10T18:00:00Z</updated>
+  <updated>2026-12-11T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</title>
+    <id>https://github.com/zed-industries/gpui#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/zed-industries/gpui"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+Why: +183/day · Trending · 65.1x accelerating
+Score: 95/100 | Language: Rust | ⭐ 4592 (+183.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</title>
+    <id>https://github.com/MiniMax-AI/minimax-code#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/MiniMax-AI/minimax-code"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+
+Why: +88/day · Trending · 5.6x accelerating
+Score: 92/100 | Language: TypeScript | ⭐ 3019 (+88.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</title>
+    <id>https://github.com/skuza-oss/vodka#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/skuza-oss/vodka"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+
+Why: +321/day · Search
+Score: 92/100 | Language: HLSL | ⭐ 1283 (+320.8/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>dinosn/CVE-2026-142748 — PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:&lt;hostname&gt;. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only.</title>
+    <id>https://github.com/dinosn/CVE-2026-142748#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/dinosn/CVE-2026-142748"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:&lt;hostname&gt;. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only.
+
+Why: +179/day · Rising
+Score: 91/100 | Language: Python | ⭐ 179 (+179.0/day) | Source: rising</summary>
+  </entry>
+  <entry>
+    <title>forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</title>
+    <id>https://github.com/forcedotcom/sf-skills#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/forcedotcom/sf-skills"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+
+Why: +51/day · Trending · 14.9x accelerating
+Score: 89/100 | Language: Python | ⭐ 1361 (+51.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>mytechnotalent/Reverse-Engineering — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.</title>
+    <id>https://github.com/mytechnotalent/Reverse-Engineering#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mytechnotalent/Reverse-Engineering"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
+
+Why: +5.5/day · AI/ML
+Score: 59/100 | Language: Assembly | ⭐ 15352 (+5.5/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>chenwei810/Semiconductor_Manufacturing_Introduction — Introduction to Semiconductor Manufacturing</title>
+    <id>https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction#2026-12-11</id>
+    <link rel="alternate" type="text/html" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction"/>
+    <updated>2026-12-11T18:00:00Z</updated>
+    <published>2026-12-11T18:00:00Z</published>
+    <summary>Introduction to Semiconductor Manufacturing
+
+Why: +0.0/day · AI/ML
+Score: 50/100 | Language: Python | ⭐ 1457 (+0.0/day) | Source: ai-trending</summary>
+  </entry>
   <entry>
     <title>langbot-app/LangBot — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</title>
     <id>https://github.com/langbot-app/LangBot#2026-12-10</id>
@@ -877,93 +954,5 @@ Score: 97/100 | Language: Python | ⭐ 16273 (+263.0/day) | Source: trending</su
 
 Why: +103/day · Trending · 12.8x accelerating
 Score: 92/100 | Language: C | ⭐ 33718 (+103.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>gary23w/f-ck_data_brokers — fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</title>
-    <id>https://github.com/gary23w/f-ck_data_brokers#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/gary23w/f-ck_data_brokers"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-
-Why: +511/day · Search+HN
-Score: 96/100 | Language: Python | ⭐ 511 (+511.0/day) | Source: search + hn</summary>
-  </entry>
-  <entry>
-    <title>trustno1-coder/VIctory-NVIDIA — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.</title>
-    <id>https://github.com/trustno1-coder/VIctory-NVIDIA#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/trustno1-coder/VIctory-NVIDIA"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
-
-Why: +535/day · Search+Rising
-Score: 96/100 | Language: Rust | ⭐ 535 (+535.0/day) | Source: search + rising</summary>
-  </entry>
-  <entry>
-    <title>Robbyant/lingbot-map-v2 — LingBot-Map 2.0: Geometric Streaming Base Model</title>
-    <id>https://github.com/Robbyant/lingbot-map-v2#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Robbyant/lingbot-map-v2"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>LingBot-Map 2.0: Geometric Streaming Base Model
-
-Why: +255/day · Search
-Score: 93/100 | Language: Python | ⭐ 255 (+255.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>TaynanGT/Vice-Tay — VIctory tuned and fixed for an RTX 4090: runs the Xbox Series title from your own files. Built on Marvisak/VIctory and its forks; everyone is credited in the README and docs/credits.md.</title>
-    <id>https://github.com/TaynanGT/Vice-Tay#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/TaynanGT/Vice-Tay"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>VIctory tuned and fixed for an RTX 4090: runs the Xbox Series title from your own files. Built on Marvisak/VIctory and its forks; everyone is credited in the README and docs/credits.md.
-
-Why: +277/day · Rising
-Score: 93/100 | Language: Rust | ⭐ 277 (+277.0/day) | Source: rising</summary>
-  </entry>
-  <entry>
-    <title>Moh4696/inkworks-skill — Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.</title>
-    <id>https://github.com/Moh4696/inkworks-skill#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Moh4696/inkworks-skill"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
-
-Why: +258/day · AI/ML
-Score: 93/100 | Language: JavaScript | ⭐ 515 (+257.5/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.</title>
-    <id>https://github.com/firecrawl/firecrawl#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/firecrawl/firecrawl"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-
-Why: +780/day · Trending · 3.5x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 211384 (+780.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</title>
-    <id>https://github.com/mjmirza/app-store-compliance#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mjmirza/app-store-compliance"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
-
-Why: +547/day · Trending · 12.9x accelerating
-Score: 100/100 | Language: Shell | ⭐ 7380 (+547.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>XiaoYouChR/Ghost-Downloader-3 — The only downloader you need. 下载器的集大成者。</title>
-    <id>https://github.com/XiaoYouChR/Ghost-Downloader-3#2026-11-27</id>
-    <link rel="alternate" type="text/html" href="https://github.com/XiaoYouChR/Ghost-Downloader-3"/>
-    <updated>2026-11-27T18:00:00Z</updated>
-    <published>2026-11-27T18:00:00Z</published>
-    <summary>The only downloader you need. 下载器的集大成者。
-
-Why: +781/day · Trending · 47.7x accelerating
-Score: 100/100 | Language: Python | ⭐ 19627 (+781.0/day) | Source: trending</summary>
   </entry>
 </feed>
