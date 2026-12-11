@@ -113133,12 +113133,12 @@
    },
    {
     "date": "2026-12-11",
-    "stars": 7953,
-    "forks": 1007,
-    "open_issues": 275,
+    "stars": 8020,
+    "forks": 1013,
+    "open_issues": 277,
     "commits_7d": 100,
-    "contributors_7d": 77,
-    "pushed_at": "2026-12-11T01:19:50Z"
+    "contributors_7d": 78,
+    "pushed_at": "2026-12-11T18:17:57Z"
    }
   ],
   "dellarb/registreasy": [
@@ -114342,7 +114342,7 @@
     "stars": 455,
     "forks": 353,
     "open_issues": 0,
-    "commits_7d": 24,
+    "commits_7d": 18,
     "contributors_7d": 1,
     "pushed_at": "2026-12-10T14:49:20Z"
    }
@@ -116271,5 +116271,5 @@
    }
   ]
  },
- "updated_at": "2026-12-11T02:03:48.603777+00:00"
+ "updated_at": "2026-12-11T21:25:55.890149+00:00"
 }
