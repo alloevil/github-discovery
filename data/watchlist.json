@@ -1,75 +1,5 @@
 {
  "repos": {
-  "DoubleGhosty/cool_fox": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 419,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "nexu-io/opengame": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 356,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "AI-FanGe/A-MicroRobot-that-can-Rollerskate": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 159,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "unvalley/ascii-sky": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 111,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "click6067-ship-it/token-tv": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 146,
-   "score_at_discovery": 88,
-   "source_at_discovery": "hn"
-  },
-  "tensorfish/squid5090": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 258,
-   "score_at_discovery": 88,
-   "source_at_discovery": "ai-trending"
-  },
-  "avivetech/Leonida": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 167,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "Allencake/mit-trader-skill": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 147,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "4lwayz/portwatch-vi": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 5074,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "calmchiefvice/WinRust-Enhanced": {
-   "first_seen": "2026-11-26",
-   "until": "2026-12-10",
-   "stars_at_discovery": 173,
-   "score_at_discovery": 86,
-   "source_at_discovery": "rising"
-  },
   "gary23w/f-ck_data_brokers": {
    "first_seen": "2026-11-27",
    "until": "2026-12-11",
@@ -1070,7 +1000,84 @@
    "stars_at_discovery": 5724,
    "score_at_discovery": 90,
    "source_at_discovery": "search"
+  },
+  "zed-industries/gpui": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 4592,
+   "score_at_discovery": 95,
+   "source_at_discovery": "trending"
+  },
+  "MiniMax-AI/minimax-code": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 3019,
+   "score_at_discovery": 92,
+   "source_at_discovery": "trending"
+  },
+  "skuza-oss/vodka": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 1283,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "dinosn/CVE-2026-142748": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 179,
+   "score_at_discovery": 91,
+   "source_at_discovery": "rising"
+  },
+  "forcedotcom/sf-skills": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 1361,
+   "score_at_discovery": 89,
+   "source_at_discovery": "trending"
+  },
+  "sahib453/WinMac": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 125,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "Silverclihunt35/tarkov-raid-overlay": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 121,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "sonbeat/kleaner": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 120,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "BadgeFlamingo/tarkov-fps-fix": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 117,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "vovanphuc/HarmoChrono": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 261,
+   "score_at_discovery": 88,
+   "source_at_discovery": "search"
+  },
+  "mytechnotalent/Reverse-Engineering": {
+   "first_seen": "2026-12-11",
+   "until": "2026-12-25",
+   "stars_at_discovery": 15352,
+   "score_at_discovery": 59,
+   "source_at_discovery": "ai-trending"
   }
  },
- "updated_at": "2026-12-10T20:19:26.447040+00:00"
+ "updated_at": "2026-12-11T02:03:48.695447+00:00"
 }

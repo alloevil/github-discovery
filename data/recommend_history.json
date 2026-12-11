@@ -55,25 +55,27 @@
       "last_recommended": "2026-12-05T13:47:11.379154+00:00"
     },
     "chenwei810/Semiconductor_Manufacturing_Introduction": {
-      "count": 5,
+      "count": 6,
       "scores": [
         94,
         58,
         58,
         55,
-        57
+        57,
+        50
       ],
-      "last_recommended": "2026-11-29T13:48:21.371618+00:00"
+      "last_recommended": "2026-12-11T02:01:09.713658+00:00"
     },
     "mytechnotalent/Reverse-Engineering": {
-      "count": 4,
+      "count": 5,
       "scores": [
         86,
         65,
         60,
+        59,
         59
       ],
-      "last_recommended": "2026-11-29T13:48:21.370444+00:00"
+      "last_recommended": "2026-12-11T02:01:09.711585+00:00"
     },
     "CopilotKit/OpenBot": {
       "count": 2,
@@ -2207,7 +2209,77 @@
         90
       ],
       "last_recommended": "2026-12-10T20:16:02.149280+00:00"
+    },
+    "zed-industries/gpui": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-11T02:01:09.691009+00:00"
+    },
+    "MiniMax-AI/minimax-code": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-11T02:01:09.693348+00:00"
+    },
+    "skuza-oss/vodka": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-11T02:01:09.695385+00:00"
+    },
+    "dinosn/CVE-2026-142748": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-11T02:01:09.697384+00:00"
+    },
+    "forcedotcom/sf-skills": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-11T02:01:09.699420+00:00"
+    },
+    "sahib453/WinMac": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-11T02:01:09.701432+00:00"
+    },
+    "Silverclihunt35/tarkov-raid-overlay": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-11T02:01:09.703444+00:00"
+    },
+    "sonbeat/kleaner": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-11T02:01:09.705481+00:00"
+    },
+    "BadgeFlamingo/tarkov-fps-fix": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-11T02:01:09.707515+00:00"
+    },
+    "vovanphuc/HarmoChrono": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2026-12-11T02:01:09.709540+00:00"
     }
   },
-  "updated_at": "2026-12-10T20:16:02.149294+00:00"
+  "updated_at": "2026-12-11T02:01:09.713682+00:00"
 }
