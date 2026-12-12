@@ -113493,12 +113493,12 @@
    },
    {
     "date": "2026-12-12",
-    "stars": 8062,
-    "forks": 1021,
-    "open_issues": 276,
+    "stars": 8259,
+    "forks": 1043,
+    "open_issues": 309,
     "commits_7d": 100,
     "contributors_7d": 78,
-    "pushed_at": "2026-12-12T01:40:20Z"
+    "pushed_at": "2026-12-12T12:41:19Z"
    }
   ],
   "dellarb/registreasy": [
@@ -114855,7 +114855,7 @@
     "stars": 455,
     "forks": 353,
     "open_issues": 0,
-    "commits_7d": 18,
+    "commits_7d": 5,
     "contributors_7d": 1,
     "pushed_at": "2026-12-10T14:49:20Z"
    }
@@ -117321,10 +117321,10 @@
   "HSgod/ViceTuner": [
    {
     "date": "2026-12-12",
-    "stars": 811,
+    "stars": 816,
     "forks": 46,
-    "open_issues": 2,
-    "commits_7d": 24,
+    "open_issues": 4,
+    "commits_7d": 20,
     "contributors_7d": 8,
     "pushed_at": "2026-12-11T17:30:43Z"
    }
@@ -117407,5 +117407,5 @@
    }
   ]
  },
- "updated_at": "2026-12-12T01:58:59.457322+00:00"
+ "updated_at": "2026-12-12T20:07:50.283815+00:00"
 }
