@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-12",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "DietrichGebert/ponytail",
+   "stars": 209451,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "koala73/worldmonitor",
+   "stars": 92963,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "cloudflare/security-audit-skill",
+   "stars": 85282,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "hindsightai/hindsight",
+   "stars": 70845,
+   "language": "Python"
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "stars": 36876,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "KKKKhazix/khazix-skills",
+   "stars": 23472,
+   "language": "Python"
+  },
+  {
+   "full_name": "langbot-app/LangBot",
+   "stars": 23084,
+   "language": "Python"
+  },
+  {
+   "full_name": "xtool-org/xtool",
+   "stars": 17502,
+   "language": "Swift"
+  },
+  {
+   "full_name": "XiaomingX/ai-money-maker-handbook",
+   "stars": 12151,
+   "language": "CSS"
+  },
+  {
+   "full_name": "MervinPraison/PraisonAI",
+   "stars": 10050,
+   "language": "Python"
+  },
+  {
+   "full_name": "weave-os/router",
+   "stars": 6040,
+   "language": "Go"
+  },
+  {
+   "full_name": "zed-industries/gpui",
+   "stars": 5430,
+   "language": "Rust"
+  },
+  {
+   "full_name": "MiniMax-AI/minimax-code",
+   "stars": 3342,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "stars": 2102,
+   "language": "Lua"
+  },
+  {
+   "full_name": "forcedotcom/sf-skills",
+   "stars": 1520,
+   "language": "Python"
+  }
+ ]
+}

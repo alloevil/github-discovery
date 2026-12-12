@@ -85,76 +85,6 @@
       ],
       "last_recommended": "2026-11-12T13:17:09.591720+00:00"
     },
-    "we-promise/sure": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-11T12:11:59.604518+00:00"
-    },
-    "ZhuLinsen/daily_stock_analysis": {
-      "count": 1,
-      "scores": [
-        99
-      ],
-      "last_recommended": "2026-11-11T12:11:59.606898+00:00"
-    },
-    "HybridRobotics/supermimic": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-11T12:11:59.609017+00:00"
-    },
-    "addyosmani/agent-skills": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-11T12:11:59.611089+00:00"
-    },
-    "JDhruv14/line-art-animation": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-11T12:11:59.613222+00:00"
-    },
-    "Goblinmine/homelab-diagram": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-11T12:11:59.615289+00:00"
-    },
-    "aronhy/pibrowse": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-11T12:11:59.617380+00:00"
-    },
-    "alexeyw/lot-map": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-11T12:11:59.619420+00:00"
-    },
-    "bea4dev/shoji-bar-4": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-11T12:11:59.621460+00:00"
-    },
-    "thiagoaureliomartins-programador/chief-architect-premier": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-11T12:11:59.623483+00:00"
-    },
     "openai/codex-security": {
       "count": 1,
       "scores": [
@@ -2279,7 +2209,77 @@
         88
       ],
       "last_recommended": "2026-12-11T02:01:09.709540+00:00"
+    },
+    "koala73/worldmonitor": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-12T01:55:34.371487+00:00"
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-12T01:55:34.373906+00:00"
+    },
+    "Jonnyhlkw/muse-xkit": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-12T01:55:34.375866+00:00"
+    },
+    "Jaksenc/icon-design": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-12T01:55:34.377813+00:00"
+    },
+    "AdityaKodez/winkfold": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-12T01:55:34.379690+00:00"
+    },
+    "anshpay/simbox": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-12T01:55:34.381590+00:00"
+    },
+    "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-12T01:55:34.383430+00:00"
+    },
+    "ProtonLumo/lumo-code": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-12T01:55:34.385331+00:00"
+    },
+    "cloudflare/security-audit-skill": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-12T01:55:34.387281+00:00"
+    },
+    "seg6/underlay": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-12T01:55:34.389143+00:00"
     }
   },
-  "updated_at": "2026-12-11T02:01:09.713682+00:00"
+  "updated_at": "2026-12-12T01:55:34.389163+00:00"
 }

@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T01:55:38.579637",
+ "pool_size": 91,
+ "source_health": {
+  "trending": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 2
+  },
+  "search": {
+   "fetched": 61,
+   "parsed": 61,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 8
+  },
+  "hn": {
+   "fetched": 6,
+   "parsed": 6,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 2,
+   "parsed": 2,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 28,
+   "parsed": 28,
+   "rejected": 0,
+   "deduplicated": 5,
+   "recommended": 1
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "language": "TypeScript",
+   "stars": 92963,
+   "forks": 14597,
+   "age_days": 337,
+   "daily_stars": 275.85459940652817,
+   "real_daily_stars": 644.0,
+   "watchers": 522,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "AGPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 97,
+    "acceleration": 37,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "stars": 331,
+   "forks": 17,
+   "age_days": 1,
+   "daily_stars": 328.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "Jonnyhlkw/muse-xkit",
+   "url": "https://github.com/Jonnyhlkw/muse-xkit",
+   "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "language": "Python",
+   "stars": 268,
+   "forks": 17,
+   "age_days": 1,
+   "daily_stars": 268.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 3,
+   "scores": {
+    "total": 93,
+    "acceleration": 33,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "language": "Python",
+   "stars": 432,
+   "forks": 30,
+   "age_days": 2,
+   "daily_stars": 216.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 17
+   }
+  },
+  {
+   "full_name": "AdityaKodez/winkfold",
+   "url": "https://github.com/AdityaKodez/winkfold",
+   "description": "Winkfold avatar studio and SVG avatar library",
+   "language": "TypeScript",
+   "stars": 288,
+   "forks": 11,
+   "age_days": 5,
+   "daily_stars": 57.6,
+   "real_daily_stars": 149.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 5,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "language": "Python",
+   "stars": 2029,
+   "forks": 177,
+   "age_days": 3,
+   "daily_stars": 676.3333333333334,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 25,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": "HTML",
+   "stars": 961,
+   "forks": 0,
+   "age_days": 1,
+   "daily_stars": 961.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 12
+   }
+  },
+  {
+   "full_name": "ProtonLumo/lumo-code",
+   "url": "https://github.com/ProtonLumo/lumo-code",
+   "description": "Lumo Code | Your Private Coding Environment",
+   "language": "Rust",
+   "stars": 149,
+   "forks": 9,
+   "age_days": 1,
+   "daily_stars": 149.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 8,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "language": "JavaScript",
+   "stars": 85282,
+   "forks": 5880,
+   "age_days": 176,
+   "daily_stars": 484.5568181818182,
+   "real_daily_stars": 417.95454545454544,
+   "watchers": 295,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 9,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "seg6/underlay",
+   "url": "https://github.com/seg6/underlay",
+   "description": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+   "language": "Rust",
+   "stars": 124,
+   "forks": 8,
+   "age_days": 1,
+   "daily_stars": 124.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 10,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  }
+ ],
+ "repeat": []
+}

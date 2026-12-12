@@ -1,75 +1,5 @@
 {
  "repos": {
-  "gary23w/f-ck_data_brokers": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 511,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "trustno1-coder/VIctory-NVIDIA": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 535,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "Robbyant/lingbot-map-v2": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 255,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "TaynanGT/Vice-Tay": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 277,
-   "score_at_discovery": 93,
-   "source_at_discovery": "rising"
-  },
-  "Moh4696/inkworks-skill": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 515,
-   "score_at_discovery": 93,
-   "source_at_discovery": "ai-trending"
-  },
-  "qianyiai/KuroCat": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 1719,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "stellarr-studio/kelvaroq": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 459,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "es-ine/mcp": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 187,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "Arekejoker/sprite-turntable": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 170,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "linjiejim/ohmwork": {
-   "first_seen": "2026-11-27",
-   "until": "2026-12-11",
-   "stars_at_discovery": 487,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
   "dazacode/vilauncher": {
    "first_seen": "2026-11-28",
    "until": "2026-12-12",
@@ -1077,7 +1007,77 @@
    "stars_at_discovery": 15352,
    "score_at_discovery": 59,
    "source_at_discovery": "ai-trending"
+  },
+  "koala73/worldmonitor": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 92963,
+   "score_at_discovery": 97,
+   "source_at_discovery": "trending"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 328,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "Jonnyhlkw/muse-xkit": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 268,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "Jaksenc/icon-design": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 432,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "AdityaKodez/winkfold": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 288,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "anshpay/simbox": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 2029,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 961,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "ProtonLumo/lumo-code": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 149,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "cloudflare/security-audit-skill": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 85282,
+   "score_at_discovery": 89,
+   "source_at_discovery": "trending"
+  },
+  "seg6/underlay": {
+   "first_seen": "2026-12-12",
+   "until": "2026-12-26",
+   "stars_at_discovery": 124,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-11T02:03:48.695447+00:00"
+ "updated_at": "2026-12-12T01:58:59.569855+00:00"
 }

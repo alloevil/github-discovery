@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:55:38+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "topic": "semi",
+      "language": "Lean",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification"
+      ],
+      "license": "Apache-2.0",
+      "stars": 4380,
+      "forks": 137,
+      "created_at": "2026-11-24T18:24:40Z",
+      "pushed_at": "2026-12-12T01:55:03Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-12T01:55:34+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "nocompiler-dev/h5i",
+      "url": "https://github.com/nocompiler-dev/h5i",
+      "description": "A Rust framework for building and formally verifying applications with Lean 4. Compatible with Axum for web applications and Embassy for embedded firmware.",
+      "topic": "semi",
+      "language": "Lean",
+      "topics": [
+        "ai-security",
+        "cuda-kernels",
+        "cybersecurity",
+        "embedded",
+        "embedded-systems",
+        "ethical-hacking",
+        "firmware",
+        "firmware-security",
+        "formal-verification",
+        "gpu-acceleration",
+        "hacking",
+        "lean4",
+        "model-checking",
+        "penetration-testing",
+        "red-team",
+        "theorem-proving",
+        "verification",
+        "web-framework",
+        "web-security",
+        "webapps"
+      ],
+      "license": "Apache-2.0",
+      "stars": 1064,
+      "forks": 84,
+      "created_at": "2026-03-11T04:30:52Z",
+      "pushed_at": "2026-12-11T18:07:21Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 58,
+      "verified_at": "2026-12-12T01:55:35+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "license": "AGPL-3.0",
+      "stars": 92963,
+      "forks": 14597,
+      "created_at": "2026-01-08T17:26:06Z",
+      "pushed_at": "2026-12-11T20:41:57Z",
+      "growth": {
+        "since": "2026-12-11",
+        "window_days": 1,
+        "stars_gained": 644,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 87,
+      "verified_at": "2026-12-12T01:55:35+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "license": "Apache-2.0",
+      "stars": 331,
+      "forks": 17,
+      "created_at": "2026-12-11T04:21:45Z",
+      "pushed_at": "2026-12-11T20:56:00Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 84,
+      "verified_at": "2026-12-12T01:55:36+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "claude",
+        "cli",
+        "mit",
+        "nitter",
+        "python",
+        "searxng",
+        "twitter",
+        "web-scraping",
+        "x"
+      ],
+      "license": "MIT",
+      "stars": 268,
+      "forks": 17,
+      "created_at": "2026-12-10T06:37:54Z",
+      "pushed_at": "2026-12-11T18:19:37Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search",
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 83,
+      "verified_at": "2026-12-12T01:55:36+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code-plugin",
+        "codex-plugin",
+        "cursor-plugin",
+        "design-systems",
+        "icon-design",
+        "svg"
+      ],
+      "license": "MIT",
+      "stars": 432,
+      "forks": 30,
+      "created_at": "2026-12-09T23:07:50Z",
+      "pushed_at": "2026-12-09T23:07:57Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 82,
+      "verified_at": "2026-12-12T01:55:36+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "onehouseinc/SpurDB",
+      "url": "https://github.com/onehouseinc/SpurDB",
+      "description": "SpurDB: An open-source database on object storage for AI agents",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 88,
+      "forks": 14,
+      "created_at": "2026-12-10T06:47:11Z",
+      "pushed_at": "2026-12-10T14:40:11Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2026-12-12T01:55:37+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "topic": "ai",
+      "language": "",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-first",
+        "local-first-ai",
+        "local-llms",
+        "mistral-ai",
+        "offline-ai",
+        "open-source",
+        "portable-ai"
+      ],
+      "license": "MIT",
+      "stars": 223,
+      "forks": 50,
+      "created_at": "2026-12-11T19:20:08Z",
+      "pushed_at": "2026-12-11T21:11:49Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-12T01:55:37+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "license": "MIT",
+      "stars": 209451,
+      "forks": 12217,
+      "created_at": "2026-06-12T00:52:37Z",
+      "pushed_at": "2026-12-11T23:24:13Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 75,
+      "verified_at": "2026-12-12T01:55:38+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "Justin-sky/experience-engine-skill",
+      "url": "https://github.com/Justin-sky/experience-engine-skill",
+      "description": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
+      "topic": "ai",
+      "language": "PowerShell",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "designing-games",
+        "game-design",
+        "gemini-cli"
+      ],
+      "license": "MIT",
+      "stars": 211,
+      "forks": 22,
+      "created_at": "2026-12-07T02:05:16Z",
+      "pushed_at": "2026-12-09T01:11:36Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 73,
+      "verified_at": "2026-12-12T01:55:38+00:00"
+    }
+  ]
+}
