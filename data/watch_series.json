@@ -113799,12 +113799,12 @@
    },
    {
     "date": "2026-12-13",
-    "stars": 8316,
-    "forks": 1051,
-    "open_issues": 326,
+    "stars": 8557,
+    "forks": 1069,
+    "open_issues": 384,
     "commits_7d": 100,
     "contributors_7d": 78,
-    "pushed_at": "2026-12-12T12:41:19Z"
+    "pushed_at": "2026-12-13T19:04:05Z"
    }
   ],
   "dellarb/registreasy": [
@@ -118320,12 +118320,12 @@
    },
    {
     "date": "2026-12-13",
-    "stars": 815,
+    "stars": 817,
     "forks": 46,
-    "open_issues": 6,
-    "commits_7d": 16,
+    "open_issues": 1,
+    "commits_7d": 13,
     "contributors_7d": 8,
-    "pushed_at": "2026-12-11T17:30:43Z"
+    "pushed_at": "2026-12-13T18:22:11Z"
    }
   ],
   "Jaksenc/icon-design": [
@@ -118570,5 +118570,5 @@
    }
   ]
  },
- "updated_at": "2026-12-13T00:37:24.333020+00:00"
+ "updated_at": "2026-12-13T19:31:22.157347+00:00"
 }
