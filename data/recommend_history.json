@@ -77,84 +77,6 @@
       ],
       "last_recommended": "2026-12-11T02:01:09.711585+00:00"
     },
-    "CopilotKit/OpenBot": {
-      "count": 2,
-      "scores": [
-        100,
-        96
-      ],
-      "last_recommended": "2026-11-12T13:17:09.591720+00:00"
-    },
-    "openai/codex-security": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-12T13:17:09.574609+00:00"
-    },
-    "GoogleChrome/modern-web-guidance-src": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-12T13:17:09.576580+00:00"
-    },
-    "FrigadeHQ/yogurt": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-12T13:17:09.578248+00:00"
-    },
-    "agentes-chat/agentes-chat": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-12T13:17:09.579900+00:00"
-    },
-    "tigerogijzooav/Hyperliquid-Trade-Bot": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-12T13:17:09.581624+00:00"
-    },
-    "adrbn/bo2-mac": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-12T13:17:09.583299+00:00"
-    },
-    "GoogleChrome/modern-web-guidance": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-12T13:17:09.584975+00:00"
-    },
-    "rdeepak-wq121/quicken-deluxe-installer": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-12T13:17:09.586675+00:00"
-    },
-    "hembramneeraj3-create/aida-64-extreme": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-12T13:17:09.588345+00:00"
-    },
-    "abdulmannanmalik13-wq/adobe-substance-3d-studio": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-12T13:17:09.590032+00:00"
-    },
     "AIRzZ90/study-materials-fork": {
       "count": 1,
       "scores": [
@@ -2279,7 +2201,77 @@
         89
       ],
       "last_recommended": "2026-12-12T01:55:34.389143+00:00"
+    },
+    "weave-os/router": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-13T00:34:43.982852+00:00"
+    },
+    "hejingzhouai/geminidock": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-13T00:34:43.984843+00:00"
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-13T00:34:43.986546+00:00"
+    },
+    "portable-markdown/pmd-rs": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-13T00:34:43.988232+00:00"
+    },
+    "BaaRai/ARTEX": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-13T00:34:43.989917+00:00"
+    },
+    "VGLALALA/vodka-rdna": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-13T00:34:43.991604+00:00"
+    },
+    "warpdotdev/open-factory-spec": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-13T00:34:43.993711+00:00"
+    },
+    "erick-hj010/vpngate-auto-sub": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-13T00:34:43.995421+00:00"
+    },
+    "KrakenMonitor/Ai-illustrator-2026": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-13T00:34:43.997106+00:00"
+    },
+    "papapitufo/atlas": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2026-12-13T00:34:43.998799+00:00"
     }
   },
-  "updated_at": "2026-12-12T01:55:34.389163+00:00"
+  "updated_at": "2026-12-13T00:34:43.998822+00:00"
 }

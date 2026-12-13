@@ -1,75 +1,5 @@
 {
  "repos": {
-  "dazacode/vilauncher": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 542,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "ProjectLeonida/mandy": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 3128,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "sol1560/Captae": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 294,
-   "score_at_discovery": 93,
-   "source_at_discovery": "ai-trending"
-  },
-  "peak85-sketch/stardew-valley-mod-manager": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 1413,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "viante-ai/face-recognition-sdk": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 216,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "titisseptian-SS/omniroute-explorer": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 186,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "CabreraDTM/repdix-telegram-database-bot": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 185,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "thebodytheory01-commits/final-round-ai-desktop": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 185,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "idjqhs/gemini-pro-engine": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 184,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "Marvisak/VIctory": {
-   "first_seen": "2026-11-28",
-   "until": "2026-12-12",
-   "stars_at_discovery": 14002,
-   "score_at_discovery": 88,
-   "source_at_discovery": "search"
-  },
   "beautifulrem/tdl-next": {
    "first_seen": "2026-11-29",
    "until": "2026-12-13",
@@ -1077,7 +1007,77 @@
    "stars_at_discovery": 124,
    "score_at_discovery": 89,
    "source_at_discovery": "search"
+  },
+  "weave-os/router": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 6296,
+   "score_at_discovery": 97,
+   "source_at_discovery": "trending"
+  },
+  "hejingzhouai/geminidock": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 432,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 2194,
+   "score_at_discovery": 92,
+   "source_at_discovery": "trending"
+  },
+  "portable-markdown/pmd-rs": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 167,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "BaaRai/ARTEX": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 39210,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "VGLALALA/vodka-rdna": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 159,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "warpdotdev/open-factory-spec": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 1067,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "erick-hj010/vpngate-auto-sub": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 387,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "KrakenMonitor/Ai-illustrator-2026": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 106,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "papapitufo/atlas": {
+   "first_seen": "2026-12-13",
+   "until": "2026-12-27",
+   "stars_at_discovery": 692,
+   "score_at_discovery": 88,
+   "source_at_discovery": "ai-trending"
   }
  },
- "updated_at": "2026-12-12T01:58:59.569855+00:00"
+ "updated_at": "2026-12-13T00:37:24.417517+00:00"
 }
