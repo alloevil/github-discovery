@@ -3,64 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "NousResearch/hermes-agent",
-   "stars": 271654,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "DietrichGebert/ponytail",
-   "stars": 211922,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "koala73/worldmonitor",
-   "stars": 94141,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "cloudflare/security-audit-skill",
-   "stars": 87017,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "KeygraphHQ/shannon",
-   "stars": 53386,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "shiyu-coder/Kronos",
-   "stars": 49058,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "AlexsJones/llmfit",
-   "stars": 40173,
-   "language": "Rust"
-  },
-  {
-   "full_name": "mksglu/context-mode",
-   "stars": 39033,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "twobirdsfly/Hentai-Park",
-   "stars": 11590,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "antoniaci/blackbird",
-   "stars": 10846,
-   "language": "Python"
-  },
-  {
-   "full_name": "MervinPraison/PraisonAI",
-   "stars": 10279,
-   "language": "Python"
-  },
-  {
-   "full_name": "abhinavxd/libredesk",
-   "stars": 4179,
-   "language": "Go"
   }
  ]
 }
