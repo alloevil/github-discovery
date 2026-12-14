@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-13T18:00:00Z</updated>
+  <updated>2026-12-14T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</title>
+    <id>https://github.com/twobirdsfly/Hentai-Park#2026-12-14</id>
+    <link rel="alternate" type="text/html" href="https://github.com/twobirdsfly/Hentai-Park"/>
+    <updated>2026-12-14T18:00:00Z</updated>
+    <published>2026-12-14T18:00:00Z</published>
+    <summary>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+
+Why: +1775/day · Trending · 9.6x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 11590 (+1775.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.</title>
+    <id>https://github.com/petergpt/cpp-3d-styles#2026-12-14</id>
+    <link rel="alternate" type="text/html" href="https://github.com/petergpt/cpp-3d-styles"/>
+    <updated>2026-12-14T18:00:00Z</updated>
+    <published>2026-12-14T18:00:00Z</published>
+    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+
+Why: +629/day · Search
+Score: 96/100 | Language: C++ | ⭐ 1258 (+629.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>ShintoKosei/Opusetta — LSPosed (API 102) Device Region &amp; Environment Guard Module for Android</title>
+    <id>https://github.com/ShintoKosei/Opusetta#2026-12-14</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShintoKosei/Opusetta"/>
+    <updated>2026-12-14T18:00:00Z</updated>
+    <published>2026-12-14T18:00:00Z</published>
+    <summary>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android
+
+Why: +398/day · Search
+Score: 95/100 | Language: Kotlin | ⭐ 795 (+397.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</title>
+    <id>https://github.com/zhenbai123/GPT-code-video-skills#2026-12-14</id>
+    <link rel="alternate" type="text/html" href="https://github.com/zhenbai123/GPT-code-video-skills"/>
+    <updated>2026-12-14T18:00:00Z</updated>
+    <published>2026-12-14T18:00:00Z</published>
+    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+
+Why: +435/day · Search
+Score: 95/100 | Language: Python | ⭐ 435 (+435.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>Exploit-Garbage/Plumb — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.</title>
+    <id>https://github.com/Exploit-Garbage/Plumb#2026-12-14</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Exploit-Garbage/Plumb"/>
+    <updated>2026-12-14T18:00:00Z</updated>
+    <published>2026-12-14T18:00:00Z</published>
+    <summary>Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+
+Why: +398/day · Search+Rising
+Score: 95/100 | Language: Python | ⭐ 398 (+398.0/day) | Source: search + rising</summary>
+  </entry>
   <entry>
     <title>weave-os/router — Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.</title>
     <id>https://github.com/weave-os/router#2026-12-13</id>
@@ -855,60 +910,5 @@ Score: 100/100 | Language: Python | ⭐ 78905 (+906.0/day) | Source: trending</s
 
 Why: +516/day · Trending · 10.8x accelerating
 Score: 100/100 | Language: TypeScript | ⭐ 15256 (+516.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>leaf7684/windows-modern-media-player — Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.</title>
-    <id>https://github.com/leaf7684/windows-modern-media-player#2026-11-30</id>
-    <link rel="alternate" type="text/html" href="https://github.com/leaf7684/windows-modern-media-player"/>
-    <updated>2026-11-30T18:00:00Z</updated>
-    <published>2026-11-30T18:00:00Z</published>
-    <summary>Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.
-
-Why: +463/day · Search
-Score: 96/100 | Language: C# | ⭐ 1388 (+462.7/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>oatraven/pro-tools-audio-x64 — Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).</title>
-    <id>https://github.com/oatraven/pro-tools-audio-x64#2026-11-30</id>
-    <link rel="alternate" type="text/html" href="https://github.com/oatraven/pro-tools-audio-x64"/>
-    <updated>2026-11-30T18:00:00Z</updated>
-    <published>2026-11-30T18:00:00Z</published>
-    <summary>Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).
-
-Why: +786/day · Search
-Score: 96/100 | Language: Python | ⭐ 786 (+786.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>syscall879/nsp-box-emulator-x64 — NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).</title>
-    <id>https://github.com/syscall879/nsp-box-emulator-x64#2026-11-30</id>
-    <link rel="alternate" type="text/html" href="https://github.com/syscall879/nsp-box-emulator-x64"/>
-    <updated>2026-11-30T18:00:00Z</updated>
-    <published>2026-11-30T18:00:00Z</published>
-    <summary>NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).
-
-Why: +759/day · Search
-Score: 96/100 | Language: Python | ⭐ 759 (+759.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>chunkbuffer/gemma-3-local-ai-win64 — Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).</title>
-    <id>https://github.com/chunkbuffer/gemma-3-local-ai-win64#2026-11-30</id>
-    <link rel="alternate" type="text/html" href="https://github.com/chunkbuffer/gemma-3-local-ai-win64"/>
-    <updated>2026-11-30T18:00:00Z</updated>
-    <published>2026-11-30T18:00:00Z</published>
-    <summary>Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).
-
-Why: +741/day · Search
-Score: 96/100 | Language: Python | ⭐ 741 (+741.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>sparktart87/localsend-pro — LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).</title>
-    <id>https://github.com/sparktart87/localsend-pro#2026-11-30</id>
-    <link rel="alternate" type="text/html" href="https://github.com/sparktart87/localsend-pro"/>
-    <updated>2026-11-30T18:00:00Z</updated>
-    <published>2026-11-30T18:00:00Z</published>
-    <summary>LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).
-
-Why: +677/day · Search
-Score: 96/100 | Language: Python | ⭐ 677 (+677.0/day) | Source: search</summary>
   </entry>
 </feed>
