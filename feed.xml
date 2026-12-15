@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-14T18:00:00Z</updated>
+  <updated>2026-12-15T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>abhinavxd/libredesk — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</title>
+    <id>https://github.com/abhinavxd/libredesk#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/abhinavxd/libredesk"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+
+Why: +934/day · Trending · 172.8x accelerating
+Score: 100/100 | Language: Go | ⭐ 5114 (+934.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
+    <id>https://github.com/AlexsJones/llmfit#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/AlexsJones/llmfit"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>Hundreds of models &amp; providers. One command to find what runs on your hardware.
+
+Why: +695/day · Trending · 5.1x accelerating
+Score: 100/100 | Language: Rust | ⭐ 40868 (+695.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</title>
+    <id>https://github.com/KeygraphHQ/shannon#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/KeygraphHQ/shannon"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+Why: +819/day · Trending · 6.7x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 54206 (+819.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</title>
+    <id>https://github.com/future-agi/omega#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/future-agi/omega"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
+
+Why: +285/day · Search · 2.8x accelerating
+Score: 96/100 | Language: TypeScript | ⭐ 414 (+285.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>xsser/agx — 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.</title>
+    <id>https://github.com/xsser/agx#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/xsser/agx"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.
+
+Why: +276/day · Search
+Score: 93/100 | Language: Python | ⭐ 551 (+275.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</title>
+    <id>https://github.com/Alishahryar1/free-claude-code#2026-12-15</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Alishahryar1/free-claude-code"/>
+    <updated>2026-12-15T18:00:00Z</updated>
+    <published>2026-12-15T18:00:00Z</published>
+    <summary>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+
+Why: +675/day · Trending · 2.7x accelerating
+Score: 98/100 | Language: Python | ⭐ 80167 (+675.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</title>
     <id>https://github.com/twobirdsfly/Hentai-Park#2026-12-14</id>
@@ -822,93 +888,5 @@ Score: 90/100 | Language: Python | ⭐ 388 (+388.0/day) | Source: search</summar
 
 Why: +120/day · Search
 Score: 89/100 | Language: TypeScript | ⭐ 241 (+120.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>readmet3xt-lab/foxhound — A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.</title>
-    <id>https://github.com/readmet3xt-lab/foxhound#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/readmet3xt-lab/foxhound"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.
-
-Why: +1837/day · Search · 3.3x accelerating
-Score: 100/100 | Language: Rust | ⭐ 2756 (+1837.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Nwflower/Reims-Go — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机</title>
-    <id>https://github.com/Nwflower/Reims-Go#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Nwflower/Reims-Go"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-
-Why: +474/day · Search
-Score: 96/100 | Language: Go | ⭐ 1423 (+474.3/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>uplandmiller/claude-code-cli-studio-x64 — Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli</title>
-    <id>https://github.com/uplandmiller/claude-code-cli-studio-x64#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/uplandmiller/claude-code-cli-studio-x64"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli
-
-Why: +507/day · Search
-Score: 96/100 | Language: Python | ⭐ 507 (+507.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>antfu/img-auto-parallax — An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.</title>
-    <id>https://github.com/antfu/img-auto-parallax#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/antfu/img-auto-parallax"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
-
-Why: +560/day · Search
-Score: 96/100 | Language: TypeScript | ⭐ 560 (+560.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>QuixiAI/nvdriver — No description</title>
-    <id>https://github.com/QuixiAI/nvdriver#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/QuixiAI/nvdriver"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>No description
-
-Why: +3302/day · Search · 3.3x accelerating
-Score: 95/100 | Language: Rust | ⭐ 3988 (+3302.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</title>
-    <id>https://github.com/elementalsouls/Claude-BugHunter#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/elementalsouls/Claude-BugHunter"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-
-Why: +1975/day · Trending · 13.1x accelerating
-Score: 100/100 | Language: Python | ⭐ 31667 (+1975.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary</title>
-    <id>https://github.com/mvanhorn/last30days-skill#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mvanhorn/last30days-skill"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-
-Why: +906/day · Trending · 3.6x accelerating
-Score: 100/100 | Language: Python | ⭐ 78905 (+906.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>google-labs-code/stitch-skills — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</title>
-    <id>https://github.com/google-labs-code/stitch-skills#2026-12-01</id>
-    <link rel="alternate" type="text/html" href="https://github.com/google-labs-code/stitch-skills"/>
-    <updated>2026-12-01T18:00:00Z</updated>
-    <published>2026-12-01T18:00:00Z</published>
-    <summary>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-
-Why: +516/day · Trending · 10.8x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 15256 (+516.0/day) | Source: trending</summary>
   </entry>
 </feed>
