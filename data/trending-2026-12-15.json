@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-15",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "stars": 272416,
+   "language": "Python"
+  },
+  {
+   "full_name": "Genymobile/scrcpy",
+   "stars": 157960,
+   "language": "C"
+  },
+  {
+   "full_name": "heygen-com/hyperframes",
+   "stars": 104902,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "Alishahryar1/free-claude-code",
+   "stars": 80165,
+   "language": "Python"
+  },
+  {
+   "full_name": "openai/openai-cookbook",
+   "stars": 78225,
+   "language": "Jupyter Notebook"
+  },
+  {
+   "full_name": "KeygraphHQ/shannon",
+   "stars": 54205,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "qbittorrent/qBittorrent",
+   "stars": 42678,
+   "language": "C++"
+  },
+  {
+   "full_name": "AlexsJones/llmfit",
+   "stars": 40868,
+   "language": "Rust"
+  },
+  {
+   "full_name": "mksglu/context-mode",
+   "stars": 40536,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "openai/skills",
+   "stars": 29983,
+   "language": "Python"
+  },
+  {
+   "full_name": "twobirdsfly/Hentai-Park",
+   "stars": 15659,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "horizon-rust/horizon",
+   "stars": 13182,
+   "language": "Rust"
+  },
+  {
+   "full_name": "abhinavxd/libredesk",
+   "stars": 5113,
+   "language": "Go"
+  }
+ ]
+}

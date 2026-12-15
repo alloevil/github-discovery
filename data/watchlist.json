@@ -1,75 +1,5 @@
 {
  "repos": {
-  "leaf7684/windows-modern-media-player": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 1388,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "oatraven/pro-tools-audio-x64": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 786,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "syscall879/nsp-box-emulator-x64": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 759,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "chunkbuffer/gemma-3-local-ai-win64": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 741,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "sparktart87/localsend-pro": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 677,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "tantivyassembly/american-truck-simulator-companion-x64": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 673,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "statorwander4815/reaper-daw": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 664,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "Graysons504/liveportrait-webui": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 612,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "BjornLester82/code-blocks-session-manager-x64": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 524,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "catherinehosseini/trellis-3d-cuda": {
-   "first_seen": "2026-11-30",
-   "until": "2026-12-14",
-   "stars_at_discovery": 506,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
   "readmet3xt-lab/foxhound": {
    "first_seen": "2026-12-01",
    "until": "2026-12-15",
@@ -1070,7 +1000,77 @@
    "stars_at_discovery": 242,
    "score_at_discovery": 89,
    "source_at_discovery": "hn"
+  },
+  "abhinavxd/libredesk": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 5113,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "AlexsJones/llmfit": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 40868,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "KeygraphHQ/shannon": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 54205,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "future-agi/omega": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 412,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "xsser/agx": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 551,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "soflomart/proof-of-humanity": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 234,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "huami1314/Facet": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 919,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "heygen-com/hyperframes": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 104902,
+   "score_at_discovery": 89,
+   "source_at_discovery": "trending"
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 686,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "vanwayplus/open_solved_jepa": {
+   "first_seen": "2026-12-15",
+   "until": "2026-12-29",
+   "stars_at_discovery": 306,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-14T00:12:52.925856+00:00"
+ "updated_at": "2026-12-15T05:45:16.021744+00:00"
 }
