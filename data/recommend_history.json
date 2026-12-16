@@ -1,7 +1,7 @@
 {
   "repos": {
     "obra/superpowers": {
-      "count": 14,
+      "count": 15,
       "scores": [
         100,
         100,
@@ -16,9 +16,10 @@
         92,
         90,
         91,
-        67
+        67,
+        90
       ],
-      "last_recommended": "2026-12-01T23:12:49.751877+00:00"
+      "last_recommended": "2026-12-16T00:46:51.945104+00:00"
     },
     "affaan-m/ECC": {
       "count": 10,
@@ -37,7 +38,7 @@
       "last_recommended": "2026-11-17T13:52:48.543994+00:00"
     },
     "mattpocock/skills": {
-      "count": 12,
+      "count": 13,
       "scores": [
         100,
         100,
@@ -50,9 +51,10 @@
         92,
         90,
         93,
+        90,
         90
       ],
-      "last_recommended": "2026-12-05T13:47:11.379154+00:00"
+      "last_recommended": "2026-12-16T00:46:51.947066+00:00"
     },
     "chenwei810/Semiconductor_Manufacturing_Introduction": {
       "count": 6,
@@ -84,76 +86,6 @@
         76
       ],
       "last_recommended": "2026-12-05T13:47:11.381188+00:00"
-    },
-    "QwenLM/qwen-code": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-11-15T12:17:24.091054+00:00"
-    },
-    "TowerStalker/IPTV_Player_2.0": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-15T12:17:24.093376+00:00"
-    },
-    "Tornadovonmodify/IPTV_Player_2.0": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-15T12:17:24.095602+00:00"
-    },
-    "TorrentArrow/IPTV_Player_2.0": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-15T12:17:24.097660+00:00"
-    },
-    "tremorbuffalospire/IPTV_Player_2.0": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-15T12:17:24.099813+00:00"
-    },
-    "TurquoiseFarmer/IPTV_Player_2.0": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-15T12:17:24.101870+00:00"
-    },
-    "ashhart/TensorFold": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-15T12:17:24.103903+00:00"
-    },
-    "Noniv/abyssal-garden": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-15T12:17:24.105949+00:00"
-    },
-    "haziqahmedqasmi/PeakCut": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-15T12:17:24.108015+00:00"
-    },
-    "mit-han-lab/pear": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-15T12:17:24.110046+00:00"
     },
     "ag-ui-protocol/ag-ui": {
       "count": 1,
@@ -1728,11 +1660,12 @@
       "last_recommended": "2026-12-08T15:58:28.967369+00:00"
     },
     "BitterSecurity/Decepticon": {
-      "count": 1,
+      "count": 2,
       "scores": [
+        100,
         100
       ],
-      "last_recommended": "2026-12-08T15:58:28.969001+00:00"
+      "last_recommended": "2026-12-16T00:46:51.943107+00:00"
     },
     "jesdga95/basalt": {
       "count": 1,
@@ -2279,7 +2212,77 @@
         89
       ],
       "last_recommended": "2026-12-15T05:41:58.927547+00:00"
+    },
+    "horizon-rust/horizon": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-16T00:46:51.922558+00:00"
+    },
+    "Gradiated/grad": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-16T00:46:51.925170+00:00"
+    },
+    "saadkamal/opensky": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-16T00:46:51.927253+00:00"
+    },
+    "ds-kimi/keytremor": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-16T00:46:51.929326+00:00"
+    },
+    "lovisdotio/cloud-lab": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-16T00:46:51.931338+00:00"
+    },
+    "shiyu-coder/Kronos": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-16T00:46:51.933257+00:00"
+    },
+    "A7s-AI/a7s-builder": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-16T00:46:51.935228+00:00"
+    },
+    "felixpy/tailfin": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-16T00:46:51.937195+00:00"
+    },
+    "openwaka/openwaka": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2026-12-16T00:46:51.939203+00:00"
+    },
+    "lostfnm/hotd0g": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-16T00:46:51.941127+00:00"
     }
   },
-  "updated_at": "2026-12-15T05:41:58.929634+00:00"
+  "updated_at": "2026-12-16T00:46:51.947088+00:00"
 }

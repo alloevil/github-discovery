@@ -3,12 +3,100 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-15T18:00:00Z</updated>
+  <updated>2026-12-16T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>horizon-rust/horizon — Minecraft 26.3 rewritten in Rust.</title>
+    <id>https://github.com/horizon-rust/horizon#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/horizon-rust/horizon"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Minecraft 26.3 rewritten in Rust.
+
+Why: +813/day · Trending · 4.2x accelerating
+Score: 100/100 | Language: Rust | ⭐ 13995 (+813.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad — Open-source post-training stack for developers. Train, evaluate and ship task-specific models.</title>
+    <id>https://github.com/Gradiated/grad#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Gradiated/grad"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
+
+Why: +394/day · HN · 7.2x accelerating
+Score: 99/100 | Language: Python | ⭐ 1036 (+394.0/day) | Source: hn</summary>
+  </entry>
+  <entry>
+    <title>saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.</title>
+    <id>https://github.com/saadkamal/opensky#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/saadkamal/opensky"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.
+
+Why: +872/day · Search
+Score: 96/100 | Language: JavaScript | ⭐ 872 (+872.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>ds-kimi/keytremor — Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.</title>
+    <id>https://github.com/ds-kimi/keytremor#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ds-kimi/keytremor"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.
+
+Why: +504/day · Search
+Score: 96/100 | Language: Python | ⭐ 504 (+504.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>lovisdotio/cloud-lab — Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.</title>
+    <id>https://github.com/lovisdotio/cloud-lab#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/lovisdotio/cloud-lab"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
+
+Why: +241/day · Search
+Score: 92/100 | Language: JavaScript | ⭐ 724 (+241.3/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team</title>
+    <id>https://github.com/BitterSecurity/Decepticon#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/BitterSecurity/Decepticon"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Autonomous Hacking Agent for Red Team
+
+Why: +1826/day · Trending · 63.4x accelerating
+Score: 100/100 | Language: Python | ⭐ 16047 (+1826.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>obra/superpowers — An agentic skills framework &amp; software development methodology that works.</title>
+    <id>https://github.com/obra/superpowers#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/obra/superpowers"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>An agentic skills framework &amp; software development methodology that works.
+
+Why: +510/day · Trending
+Score: 90/100 | Language: Shell | ⭐ 338513 (+510.1/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+    <id>https://github.com/mattpocock/skills#2026-12-16</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mattpocock/skills"/>
+    <updated>2026-12-16T18:00:00Z</updated>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Skills for Real Engineers. Straight from my .agents directory.
+
+Why: +878/day · Trending
+Score: 90/100 | Language: Shell | ⭐ 348286 (+878.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>abhinavxd/libredesk — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</title>
     <id>https://github.com/abhinavxd/libredesk#2026-12-15</id>
@@ -833,60 +921,5 @@ Score: 88/100 | Language: Rust | ⭐ 1579 (+525.0/day) | Source: search</summary
 
 Why: +246/day · Trending · 3.7x accelerating
 Score: 93/100 | Language: TypeScript | ⭐ 21157 (+246.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>hedgerowriverbed/rustdesk-pro — Rustdesk, Rustdesk Windows, Rustdesk, RustDesk</title>
-    <id>https://github.com/hedgerowriverbed/rustdesk-pro#2026-12-02</id>
-    <link rel="alternate" type="text/html" href="https://github.com/hedgerowriverbed/rustdesk-pro"/>
-    <updated>2026-12-02T18:00:00Z</updated>
-    <published>2026-12-02T18:00:00Z</published>
-    <summary>Rustdesk, Rustdesk Windows, Rustdesk, RustDesk
-
-Why: +177/day · Search
-Score: 91/100 | Language: Python | ⭐ 354 (+177.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>forth288/code-blocks-session-manager — Code::Blocks — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.8.5).</title>
-    <id>https://github.com/forth288/code-blocks-session-manager#2026-12-02</id>
-    <link rel="alternate" type="text/html" href="https://github.com/forth288/code-blocks-session-manager"/>
-    <updated>2026-12-02T18:00:00Z</updated>
-    <published>2026-12-02T18:00:00Z</published>
-    <summary>Code::Blocks — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.8.5).
-
-Why: +167/day · AI/ML
-Score: 91/100 | Language: Python | ⭐ 334 (+167.0/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>arashpalmer875/sd-xl-offset-example-lora-1-portable-x64 — sd xl offset example-lora 1.0.safetensors Sd Xl Offset Example Lora 1 Portable, Sd Xl Offset Example Lora 1 Portable, sd xl offset example-lora 1.0.safeten</title>
-    <id>https://github.com/arashpalmer875/sd-xl-offset-example-lora-1-portable-x64#2026-12-02</id>
-    <link rel="alternate" type="text/html" href="https://github.com/arashpalmer875/sd-xl-offset-example-lora-1-portable-x64"/>
-    <updated>2026-12-02T18:00:00Z</updated>
-    <published>2026-12-02T18:00:00Z</published>
-    <summary>sd xl offset example-lora 1.0.safetensors Sd Xl Offset Example Lora 1 Portable, Sd Xl Offset Example Lora 1 Portable, sd xl offset example-lora 1.0.safeten
-
-Why: +169/day · AI/ML
-Score: 91/100 | Language: Python | ⭐ 169 (+169.0/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>phillip3275/parallels-desktop-setup — Parallels Desktop, Parallels Desktop Windows, Parallels Desktop, Parallels Desktop</title>
-    <id>https://github.com/phillip3275/parallels-desktop-setup#2026-12-02</id>
-    <link rel="alternate" type="text/html" href="https://github.com/phillip3275/parallels-desktop-setup"/>
-    <updated>2026-12-02T18:00:00Z</updated>
-    <published>2026-12-02T18:00:00Z</published>
-    <summary>Parallels Desktop, Parallels Desktop Windows, Parallels Desktop, Parallels Desktop
-
-Why: +388/day · Search
-Score: 90/100 | Language: Python | ⭐ 388 (+388.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>lantern665/meteora-dlmm-bot-cli — Meteora DLMM Bot, Meteora DLMM Bot Download Free Windows x64, Meteora DLMM Bot Pro Portable Setup Studio Edition, Meteora Dlmm Bot Cli</title>
-    <id>https://github.com/lantern665/meteora-dlmm-bot-cli#2026-12-02</id>
-    <link rel="alternate" type="text/html" href="https://github.com/lantern665/meteora-dlmm-bot-cli"/>
-    <updated>2026-12-02T18:00:00Z</updated>
-    <published>2026-12-02T18:00:00Z</published>
-    <summary>Meteora DLMM Bot, Meteora DLMM Bot Download Free Windows x64, Meteora DLMM Bot Pro Portable Setup Studio Edition, Meteora Dlmm Bot Cli
-
-Why: +120/day · Search
-Score: 89/100 | Language: TypeScript | ⭐ 241 (+120.5/day) | Source: search</summary>
   </entry>
 </feed>

@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T00:46:51.950544",
+ "pool_size": 103,
+ "source_health": {
+  "trending": {
+   "fetched": 11,
+   "parsed": 11,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 5
+  },
+  "search": {
+   "fetched": 63,
+   "parsed": 63,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 7
+  },
+  "hn": {
+   "fetched": 14,
+   "parsed": 14,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 1
+  },
+  "rising": {
+   "fetched": 4,
+   "parsed": 4,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 1
+  },
+  "ai-trending": {
+   "fetched": 30,
+   "parsed": 30,
+   "rejected": 0,
+   "deduplicated": 9,
+   "recommended": 0
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "description": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "stars": 13995,
+   "forks": 2553,
+   "age_days": 73,
+   "daily_stars": 191.7123287671233,
+   "real_daily_stars": 813.0,
+   "watchers": 69,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "Gradiated/grad",
+   "url": "https://github.com/Gradiated/grad",
+   "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+   "language": "Python",
+   "stars": 1036,
+   "forks": 54,
+   "age_days": 19,
+   "daily_stars": 54.526315789473685,
+   "real_daily_stars": 394.0,
+   "watchers": 2,
+   "source": "hn",
+   "sources": [
+    "hn"
+   ],
+   "license": "MIT",
+   "hn_title": "Show HN: Grad – open-source post-training stack for developers",
+   "hn_score": 221,
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 99,
+    "acceleration": 39,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+   "language": "JavaScript",
+   "stars": 872,
+   "forks": 155,
+   "age_days": 1,
+   "daily_stars": 872.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "ds-kimi/keytremor",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+   "language": "Python",
+   "stars": 504,
+   "forks": 43,
+   "age_days": 1,
+   "daily_stars": 504.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "lovisdotio/cloud-lab",
+   "url": "https://github.com/lovisdotio/cloud-lab",
+   "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+   "language": "JavaScript",
+   "stars": 724,
+   "forks": 79,
+   "age_days": 3,
+   "daily_stars": 241.33333333333334,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 5,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "language": "Python",
+   "stars": 49452,
+   "forks": 8278,
+   "age_days": 532,
+   "daily_stars": 92.95488721804512,
+   "real_daily_stars": 197.0,
+   "watchers": 430,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 6,
+   "scores": {
+    "total": 91,
+    "acceleration": 31,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 9
+   }
+  },
+  {
+   "full_name": "A7s-AI/a7s-builder",
+   "url": "https://github.com/A7s-AI/a7s-builder",
+   "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+   "language": "TypeScript",
+   "stars": 136,
+   "forks": 63,
+   "age_days": 1,
+   "daily_stars": 136.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search",
+    "rising"
+   ],
+   "license": "MIT",
+   "rising_signal": "high_fork",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 7,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "felixpy/tailfin",
+   "url": "https://github.com/felixpy/tailfin",
+   "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+   "language": "TypeScript",
+   "stars": 218,
+   "forks": 30,
+   "age_days": 2,
+   "daily_stars": 109.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 89,
+    "acceleration": 29,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "openwaka/openwaka",
+   "url": "https://github.com/openwaka/openwaka",
+   "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+   "language": "TypeScript",
+   "stars": 104,
+   "forks": 4,
+   "age_days": 1,
+   "daily_stars": 104.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 9,
+   "scores": {
+    "total": 88,
+    "acceleration": 28,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "lostfnm/hotd0g",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "description": "",
+   "language": "Objective-C",
+   "stars": 1208,
+   "forks": 263,
+   "age_days": 4,
+   "daily_stars": 302.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 87,
+    "acceleration": 32,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 12
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 16047,
+   "forks": 2872,
+   "age_days": 557,
+   "daily_stars": 28.809694793536803,
+   "real_daily_stars": 1826.0,
+   "watchers": 91,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "stars": 338513,
+   "forks": 30206,
+   "age_days": 432,
+   "daily_stars": 783.5949074074074,
+   "real_daily_stars": 510.0833333333333,
+   "watchers": 1204,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 348286,
+   "forks": 29582,
+   "age_days": 315,
+   "daily_stars": 1105.6698412698413,
+   "real_daily_stars": 878.0,
+   "watchers": 1743,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  }
+ ]
+}

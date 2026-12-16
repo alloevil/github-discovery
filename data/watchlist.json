@@ -1,75 +1,5 @@
 {
  "repos": {
-  "readmet3xt-lab/foxhound": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 2756,
-   "score_at_discovery": 100,
-   "source_at_discovery": "search"
-  },
-  "Nwflower/Reims-Go": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 1423,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "uplandmiller/claude-code-cli-studio-x64": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 507,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "antfu/img-auto-parallax": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 560,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "QuixiAI/nvdriver": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 3988,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "plug650/geoserver-pro-x64": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 415,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "quiccheese/code-blocks-session-manager": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 409,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "finiteloop/truss": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 431,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "vktory6/VKtory": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 355,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "morainefailover5640/rabby-wallet-bot-cli": {
-   "first_seen": "2026-12-01",
-   "until": "2026-12-15",
-   "stars_at_discovery": 282,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
   "hedgerowriverbed/rustdesk-pro": {
    "first_seen": "2026-12-02",
    "until": "2026-12-16",
@@ -1070,7 +1000,84 @@
    "stars_at_discovery": 306,
    "score_at_discovery": 89,
    "source_at_discovery": "search"
+  },
+  "horizon-rust/horizon": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 13995,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "Gradiated/grad": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 1036,
+   "score_at_discovery": 99,
+   "source_at_discovery": "hn"
+  },
+  "saadkamal/opensky": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 872,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "ds-kimi/keytremor": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 504,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "lovisdotio/cloud-lab": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 724,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "shiyu-coder/Kronos": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 49452,
+   "score_at_discovery": 91,
+   "source_at_discovery": "trending"
+  },
+  "A7s-AI/a7s-builder": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 136,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "felixpy/tailfin": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 218,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "openwaka/openwaka": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 104,
+   "score_at_discovery": 88,
+   "source_at_discovery": "search"
+  },
+  "lostfnm/hotd0g": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 1208,
+   "score_at_discovery": 87,
+   "source_at_discovery": "search"
+  },
+  "obra/superpowers": {
+   "first_seen": "2026-12-16",
+   "until": "2026-12-30",
+   "stars_at_discovery": 338513,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
   }
  },
- "updated_at": "2026-12-15T05:45:16.021744+00:00"
+ "updated_at": "2026-12-16T00:50:41.127695+00:00"
 }
