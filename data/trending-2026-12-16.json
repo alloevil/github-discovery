@@ -3,59 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "mattpocock/skills",
-   "stars": 348286,
-   "language": "Shell"
-  },
-  {
-   "full_name": "obra/superpowers",
-   "stars": 338513,
-   "language": "Shell"
-  },
-  {
-   "full_name": "NousResearch/hermes-agent",
-   "stars": 273025,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "heygen-com/hyperframes",
-   "stars": 106741,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "shiyu-coder/Kronos",
-   "stars": 49452,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "mksglu/context-mode",
-   "stars": 41184,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "twobirdsfly/Hentai-Park",
-   "stars": 17297,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "BitterSecurity/Decepticon",
-   "stars": 16047,
-   "language": "Python"
-  },
-  {
-   "full_name": "horizon-rust/horizon",
-   "stars": 13995,
-   "language": "Rust"
-  },
-  {
-   "full_name": "openai/plugins",
-   "stars": 9202,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "danieldaeschle/rusty-teams",
-   "stars": 1869,
-   "language": "Rust"
   }
  ]
 }
