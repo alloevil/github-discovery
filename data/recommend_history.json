@@ -87,76 +87,6 @@
       ],
       "last_recommended": "2026-12-05T13:47:11.381188+00:00"
     },
-    "ag-ui-protocol/ag-ui": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-16T13:10:37.024146+00:00"
-    },
-    "dream-num/univer": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-16T13:10:37.026150+00:00"
-    },
-    "yetanotherbrowser/yab": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.027827+00:00"
-    },
-    "n4ze3m/tiny-voca": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.029532+00:00"
-    },
-    "YellowLaborerMarket/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.031256+00:00"
-    },
-    "Visionbeyondtrack/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.032984+00:00"
-    },
-    "WinnerSpecialist/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.034694+00:00"
-    },
-    "VortexHostFeel/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.036382+00:00"
-    },
-    "TurtleReside/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.129781+00:00"
-    },
-    "WingDataVacuum/Gemini-Config-Checker-": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-16T13:10:37.131730+00:00"
-    },
     "elementalsouls/Claude-BugHunter": {
       "count": 3,
       "scores": [
@@ -2282,7 +2212,77 @@
         87
       ],
       "last_recommended": "2026-12-16T00:46:51.941127+00:00"
+    },
+    "danieldaeschle/rusty-teams": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-17T11:17:09.176095+00:00"
+    },
+    "naklecha/caramel-2": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-17T11:17:09.178552+00:00"
+    },
+    "lymvista/DeskDive": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-17T11:17:09.180627+00:00"
+    },
+    "nexu-io/opentv": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-17T11:17:09.182643+00:00"
+    },
+    "TiElixir/blender-anything": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-17T11:17:09.184722+00:00"
+    },
+    "xzx34/PaperDraw": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-17T11:17:09.186767+00:00"
+    },
+    "cleett/amda": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-17T11:17:09.188828+00:00"
+    },
+    "wesbos/freshbos": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-17T11:17:09.190930+00:00"
+    },
+    "openai/plugins": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-17T11:17:09.192962+00:00"
+    },
+    "geohot0199/JEPA": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-17T11:17:09.195066+00:00"
     }
   },
-  "updated_at": "2026-12-16T00:46:51.947088+00:00"
+  "updated_at": "2026-12-17T11:17:09.195093+00:00"
 }

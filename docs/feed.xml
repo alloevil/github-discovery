@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-16T18:00:00Z</updated>
+  <updated>2026-12-17T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>danieldaeschle/rusty-teams — A fast, native Microsoft Teams chat client.</title>
+    <id>https://github.com/danieldaeschle/rusty-teams#2026-12-17</id>
+    <link rel="alternate" type="text/html" href="https://github.com/danieldaeschle/rusty-teams"/>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <published>2026-12-17T18:00:00Z</published>
+    <summary>A fast, native Microsoft Teams chat client.
+
+Why: +1003/day · Trending · 24.4x accelerating
+Score: 100/100 | Language: Rust | ⭐ 2872 (+1003.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>naklecha/caramel-2 — Caramel-2, a voice model that runs on your MacBook</title>
+    <id>https://github.com/naklecha/caramel-2#2026-12-17</id>
+    <link rel="alternate" type="text/html" href="https://github.com/naklecha/caramel-2"/>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <published>2026-12-17T18:00:00Z</published>
+    <summary>Caramel-2, a voice model that runs on your MacBook
+
+Why: +552/day · Search
+Score: 96/100 | Language: Python | ⭐ 552 (+552.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>lymvista/DeskDive — Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</title>
+    <id>https://github.com/lymvista/DeskDive#2026-12-17</id>
+    <link rel="alternate" type="text/html" href="https://github.com/lymvista/DeskDive"/>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <published>2026-12-17T18:00:00Z</published>
+    <summary>Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+Why: +1683/day · Search+HN · 1.9x accelerating
+Score: 95/100 | Language: Rust | ⭐ 1758 (+1683.0/day) | Source: search + hn</summary>
+  </entry>
+  <entry>
+    <title>nexu-io/opentv — 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.</title>
+    <id>https://github.com/nexu-io/opentv#2026-12-17</id>
+    <link rel="alternate" type="text/html" href="https://github.com/nexu-io/opentv"/>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <published>2026-12-17T18:00:00Z</published>
+    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.
+
+Why: +397/day · Search
+Score: 95/100 | Language: TypeScript | ⭐ 794 (+397.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</title>
+    <id>https://github.com/TiElixir/blender-anything#2026-12-17</id>
+    <link rel="alternate" type="text/html" href="https://github.com/TiElixir/blender-anything"/>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <published>2026-12-17T18:00:00Z</published>
+    <summary>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+
+Why: +417/day · Search
+Score: 95/100 | Language: Python | ⭐ 417 (+417.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>horizon-rust/horizon — Minecraft 26.3 rewritten in Rust.</title>
     <id>https://github.com/horizon-rust/horizon#2026-12-16</id>
@@ -855,71 +910,5 @@ Score: 96/100 | Language: Python | ⭐ 70676 (+595.0/day) | Source: trending</su
 
 Why: +702/day · Trending · 2.1x accelerating
 Score: 95/100 | Language: HTML | ⭐ 78709 (+702.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</title>
-    <id>https://github.com/paipiange/uncensored-nsfw-ai-zh#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/paipiange/uncensored-nsfw-ai-zh"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-
-Why: +916/day · Search
-Score: 96/100 | Language: HTML | ⭐ 916 (+916.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.</title>
-    <id>https://github.com/mxhm11cr/WSM#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mxhm11cr/WSM"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-
-Why: +953/day · Search
-Score: 91/100 | Language: C++ | ⭐ 953 (+953.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Futureppo/fuck_baidunetdisk — 去你妈的限速，百度网盘不限速下载！</title>
-    <id>https://github.com/Futureppo/fuck_baidunetdisk#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Futureppo/fuck_baidunetdisk"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>去你妈的限速，百度网盘不限速下载！
-
-Why: +260/day · Search
-Score: 91/100 | Language: Go | ⭐ 519 (+259.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>theNetworkChuck/the-burrow — A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.</title>
-    <id>https://github.com/theNetworkChuck/the-burrow#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/theNetworkChuck/the-burrow"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.
-
-Why: +110/day · Search
-Score: 89/100 | Language: TypeScript | ⭐ 219 (+109.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>lobomfz/VIctory-xmem — No description</title>
-    <id>https://github.com/lobomfz/VIctory-xmem#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/lobomfz/VIctory-xmem"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>No description
-
-Why: +525/day · Search · 1.7x accelerating
-Score: 88/100 | Language: Rust | ⭐ 1579 (+525.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>cursor/plugins — Cursor plugin specification and official plugins</title>
-    <id>https://github.com/cursor/plugins#2026-12-03</id>
-    <link rel="alternate" type="text/html" href="https://github.com/cursor/plugins"/>
-    <updated>2026-12-03T18:00:00Z</updated>
-    <published>2026-12-03T18:00:00Z</published>
-    <summary>Cursor plugin specification and official plugins
-
-Why: +246/day · Trending · 3.7x accelerating
-Score: 93/100 | Language: TypeScript | ⭐ 21157 (+246.0/day) | Source: trending</summary>
   </entry>
 </feed>

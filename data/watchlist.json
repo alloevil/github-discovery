@@ -1,75 +1,5 @@
 {
  "repos": {
-  "hedgerowriverbed/rustdesk-pro": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 354,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "forth288/code-blocks-session-manager": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 334,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "arashpalmer875/sd-xl-offset-example-lora-1-portable-x64": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 169,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "phillip3275/parallels-desktop-setup": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 388,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "lantern665/meteora-dlmm-bot-cli": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 241,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "prairiesshd93/jito-mev-shredstream-bot-trading": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 237,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "gaborhood/ldsr-portable": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 215,
-   "score_at_discovery": 89,
-   "source_at_discovery": "ai-trending"
-  },
-  "HSgod/ps5-fpsunlocker-gta6": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 663,
-   "score_at_discovery": 88,
-   "source_at_discovery": "search"
-  },
-  "shashanks44/play-ht-pro-2026": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 274,
-   "score_at_discovery": 88,
-   "source_at_discovery": "ai-trending"
-  },
-  "volkannowak/matlab-r2024b": {
-   "first_seen": "2026-12-02",
-   "until": "2026-12-16",
-   "stars_at_discovery": 265,
-   "score_at_discovery": 88,
-   "source_at_discovery": "ai-trending"
-  },
   "paipiange/uncensored-nsfw-ai-zh": {
    "first_seen": "2026-12-03",
    "until": "2026-12-17",
@@ -1077,7 +1007,77 @@
    "stars_at_discovery": 338513,
    "score_at_discovery": 90,
    "source_at_discovery": "trending"
+  },
+  "danieldaeschle/rusty-teams": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 2872,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "naklecha/caramel-2": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 552,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "lymvista/DeskDive": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 1758,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "nexu-io/opentv": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 794,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "TiElixir/blender-anything": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 417,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "xzx34/PaperDraw": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 360,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "cleett/amda": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 202,
+   "score_at_discovery": 94,
+   "source_at_discovery": "hn"
+  },
+  "wesbos/freshbos": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 206,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "openai/plugins": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 10667,
+   "score_at_discovery": 92,
+   "source_at_discovery": "trending"
+  },
+  "geohot0199/JEPA": {
+   "first_seen": "2026-12-17",
+   "until": "2026-12-31",
+   "stars_at_discovery": 466,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-16T00:50:41.127695+00:00"
+ "updated_at": "2026-12-17T11:20:37.563863+00:00"
 }
