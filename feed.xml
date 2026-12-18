@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-17T18:00:00Z</updated>
+  <updated>2026-12-18T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>shanraisshan/claude-code-best-practice — from vibe coding to agentic engineering - practice makes claude perfect</title>
+    <id>https://github.com/shanraisshan/claude-code-best-practice#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/shanraisshan/claude-code-best-practice"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>from vibe coding to agentic engineering - practice makes claude perfect
+
+Why: +1141/day · Trending · 6.4x accelerating
+Score: 100/100 | Language: HTML | ⭐ 73028 (+1141.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions</title>
+    <id>https://github.com/google-gemini/gemini-skills#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/gemini-skills"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>Skills for the Gemini API, SDK and model/agent interactions
+
+Why: +696/day · Trending · 34.8x accelerating
+Score: 100/100 | Language: Python | ⭐ 6304 (+696.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>commaai/openpilot — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</title>
+    <id>https://github.com/commaai/openpilot#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/commaai/openpilot"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+
+Why: +698/day · Trending · 39.1x accelerating
+Score: 100/100 | Language: Python | ⭐ 65607 (+698.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>aquasecurity/trivy — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</title>
+    <id>https://github.com/aquasecurity/trivy#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/aquasecurity/trivy"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+Why: +312/day · Trending · 21.4x accelerating
+Score: 98/100 | Language: Go | ⭐ 40965 (+312.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>gofiber/fiber — ⚡️ Express inspired web framework written in Go</title>
+    <id>https://github.com/gofiber/fiber#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/gofiber/fiber"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>⚡️ Express inspired web framework written in Go
+
+Why: +245/day · Trending · 15.1x accelerating
+Score: 97/100 | Language: Go | ⭐ 41079 (+245.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>DeadInternetStudios/100x-engineer-skill — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</title>
+    <id>https://github.com/DeadInternetStudios/100x-engineer-skill#2026-12-18</id>
+    <link rel="alternate" type="text/html" href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
+    <updated>2026-12-18T18:00:00Z</updated>
+    <published>2026-12-18T18:00:00Z</published>
+    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+
+Why: +242/day · AI/ML
+Score: 72/100 | Language: JavaScript | ⭐ 7756 (+241.8/day) | Source: ai-trending</summary>
+  </entry>
   <entry>
     <title>danieldaeschle/rusty-teams — A fast, native Microsoft Teams chat client.</title>
     <id>https://github.com/danieldaeschle/rusty-teams#2026-12-17</id>
@@ -822,93 +888,5 @@ Score: 90/100 | Language: Shell | ⭐ 340063 (+756.2/day) | Source: trending</su
 
 Why: +162/day · Trending
 Score: 76/100 | Language: TypeScript | ⭐ 60809 (+161.6/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>kasonye/browser-pilot — Ultra-fast, high-accuracy native CDP interactive browser QA engine &amp; MCP server for AI coding agents.</title>
-    <id>https://github.com/kasonye/browser-pilot#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/kasonye/browser-pilot"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>Ultra-fast, high-accuracy native CDP interactive browser QA engine &amp; MCP server for AI coding agents.
-
-Why: +160/day · Search+AI/ML
-Score: 91/100 | Language: TypeScript | ⭐ 160 (+160.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>matheusmongarde/zapflow — 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.</title>
-    <id>https://github.com/matheusmongarde/zapflow#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/matheusmongarde/zapflow"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
-
-Why: +164/day · AI/ML
-Score: 91/100 | Language: JavaScript | ⭐ 327 (+163.5/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.</title>
-    <id>https://github.com/luka0x12/Lyra#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/luka0x12/Lyra"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
-
-Why: +773/day · Search
-Score: 90/100 | Language: Python | ⭐ 793 (+773.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>qubitsolana/solanaqubit — Solana Qubit payment backend, protected vault programs, and client SDK.</title>
-    <id>https://github.com/qubitsolana/solanaqubit#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/qubitsolana/solanaqubit"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>Solana Qubit payment backend, protected vault programs, and client SDK.
-
-Why: +147/day · Search
-Score: 90/100 | Language: TypeScript | ⭐ 147 (+147.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>seeARMS/keystone — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.</title>
-    <id>https://github.com/seeARMS/keystone#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/seeARMS/keystone"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.
-
-Why: +126/day · Search
-Score: 89/100 | Language: Python | ⭐ 253 (+126.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>jingyaogong/minimind — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</title>
-    <id>https://github.com/jingyaogong/minimind#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/jingyaogong/minimind"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-Why: +470/day · Trending · 5.4x accelerating
-Score: 100/100 | Language: Python | ⭐ 75397 (+470.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>HKUDS/CLI-Anything — &quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</title>
-    <id>https://github.com/HKUDS/CLI-Anything#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/HKUDS/CLI-Anything"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/
-
-Why: +595/day · Trending · 2.3x accelerating
-Score: 96/100 | Language: Python | ⭐ 70676 (+595.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</title>
-    <id>https://github.com/cathrynlavery/diagram-design#2026-12-04</id>
-    <link rel="alternate" type="text/html" href="https://github.com/cathrynlavery/diagram-design"/>
-    <updated>2026-12-04T18:00:00Z</updated>
-    <published>2026-12-04T18:00:00Z</published>
-    <summary>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-
-Why: +702/day · Trending · 2.1x accelerating
-Score: 95/100 | Language: HTML | ⭐ 78709 (+702.0/day) | Source: trending</summary>
   </entry>
 </feed>
