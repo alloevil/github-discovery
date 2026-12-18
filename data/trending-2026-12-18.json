@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-18",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 351395,
+   "language": "Shell"
+  },
+  {
+   "full_name": "obra/superpowers",
+   "stars": 340089,
+   "language": "Shell"
+  },
+  {
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "stars": 73028,
+   "language": "HTML"
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "stars": 65607,
+   "language": "Python"
+  },
+  {
+   "full_name": "gofiber/fiber",
+   "stars": 41079,
+   "language": "Go"
+  },
+  {
+   "full_name": "aquasecurity/trivy",
+   "stars": 40965,
+   "language": "Go"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 19607,
+   "language": "Python"
+  },
+  {
+   "full_name": "openai/plugins",
+   "stars": 11760,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "stars": 6304,
+   "language": "Python"
+  },
+  {
+   "full_name": "danieldaeschle/rusty-teams",
+   "stars": 3183,
+   "language": "Rust"
+  },
+  {
+   "full_name": "Zaneris/passenger",
+   "stars": 2274,
+   "language": "C#"
+  }
+ ]
+}

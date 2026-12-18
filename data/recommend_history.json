@@ -21,22 +21,6 @@
       ],
       "last_recommended": "2026-12-16T00:46:51.945104+00:00"
     },
-    "affaan-m/ECC": {
-      "count": 10,
-      "scores": [
-        100,
-        100,
-        90,
-        88,
-        91,
-        90,
-        90,
-        90,
-        90,
-        90
-      ],
-      "last_recommended": "2026-11-17T13:52:48.543994+00:00"
-    },
     "mattpocock/skills": {
       "count": 13,
       "scores": [
@@ -105,34 +89,6 @@
       ],
       "last_recommended": "2026-12-01T23:12:49.749247+00:00"
     },
-    "Tencent/LoopForge": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-17T13:52:48.525549+00:00"
-    },
-    "getarcaneapp/arcane": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-17T13:52:48.527605+00:00"
-    },
-    "sveltejs/svelte": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-17T13:52:48.529696+00:00"
-    },
-    "google-research/paper-orchestra": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-17T13:52:48.531726+00:00"
-    },
     "google-labs-code/stitch-skills": {
       "count": 3,
       "scores": [
@@ -141,27 +97,6 @@
         100
       ],
       "last_recommended": "2026-12-01T23:12:49.750567+00:00"
-    },
-    "joshpuckett/allo": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-17T13:52:48.535808+00:00"
-    },
-    "sybil-solutions/inference-optimisation-skill": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-17T13:52:48.537831+00:00"
-    },
-    "boringmarketer/boring-marketing-skills": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-17T13:52:48.539863+00:00"
     },
     "NVIDIA/SkillEvaluator": {
       "count": 1,
@@ -986,12 +921,13 @@
       "last_recommended": "2026-11-29T13:48:21.363525+00:00"
     },
     "DeadInternetStudios/100x-engineer-skill": {
-      "count": 2,
+      "count": 3,
       "scores": [
         90,
-        70
+        70,
+        72
       ],
-      "last_recommended": "2026-12-06T13:58:31.894210+00:00"
+      "last_recommended": "2026-12-18T10:49:50.971118+00:00"
     },
     "kitlangton/effect-institute": {
       "count": 1,
@@ -2282,7 +2218,77 @@
         91
       ],
       "last_recommended": "2026-12-17T11:17:09.195066+00:00"
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-18T10:49:50.957155+00:00"
+    },
+    "google-gemini/gemini-skills": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-18T10:49:50.958665+00:00"
+    },
+    "commaai/openpilot": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-18T10:49:50.960083+00:00"
+    },
+    "aquasecurity/trivy": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2026-12-18T10:49:50.961433+00:00"
+    },
+    "gofiber/fiber": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-18T10:49:50.962774+00:00"
+    },
+    "Zaneris/passenger": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-18T10:49:50.964307+00:00"
+    },
+    "arkanapatrick/AI-Waifu-Generator": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-18T10:49:50.965629+00:00"
+    },
+    "erlansandi76/AI-Futa-Manhwa-Generator": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-18T10:49:50.966989+00:00"
+    },
+    "yushu-ing/MacOverseas": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-18T10:49:50.968278+00:00"
+    },
+    "julianpatrick73/Anime-AI-Image-Video-Generator": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-18T10:49:50.969608+00:00"
     }
   },
-  "updated_at": "2026-12-17T11:17:09.195093+00:00"
+  "updated_at": "2026-12-18T10:49:50.971136+00:00"
 }
