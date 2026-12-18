@@ -124667,8 +124667,8 @@
    },
    {
     "date": "2026-12-18",
-    "stars": 551,
-    "forks": 427,
+    "stars": 571,
+    "forks": 447,
     "open_issues": 0,
     "commits_7d": 12,
     "contributors_7d": 1,
@@ -124964,7 +124964,18 @@
     "contributors_7d": 2,
     "pushed_at": "2026-12-18T10:48:08Z"
    }
+  ],
+  "sahenjp/RustXNG-old": [
+   {
+    "date": "2026-12-18",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 7,
+    "commits_7d": 55,
+    "contributors_7d": 9,
+    "pushed_at": "2026-12-17T22:38:13Z"
+   }
   ]
  },
- "updated_at": "2026-12-18T10:52:52.715505+00:00"
+ "updated_at": "2026-12-18T15:20:05.657406+00:00"
 }
