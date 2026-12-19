@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-19",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 352481,
+   "language": "Shell"
+  },
+  {
+   "full_name": "obra/superpowers",
+   "stars": 340638,
+   "language": "Shell"
+  },
+  {
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "stars": 73902,
+   "language": "HTML"
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "stars": 65971,
+   "language": "Python"
+  },
+  {
+   "full_name": "php/php-src",
+   "stars": 42012,
+   "language": "C"
+  },
+  {
+   "full_name": "aquasecurity/trivy",
+   "stars": 41195,
+   "language": "Go"
+  },
+  {
+   "full_name": "openai/plugins",
+   "stars": 12173,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "stars": 10782,
+   "language": "Rust"
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "stars": 6750,
+   "language": "Python"
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 4516,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "unitycatalog/unitycatalog",
+   "stars": 4159,
+   "language": "Java"
+  },
+  {
+   "full_name": "NVIDIA/physicsnemo",
+   "stars": 3923,
+   "language": "Python"
+  },
+  {
+   "full_name": "vllm-project/vllm-ascend",
+   "stars": 3537,
+   "language": "Python"
+  }
+ ]
+}

@@ -98,41 +98,6 @@
       ],
       "last_recommended": "2026-12-01T23:12:49.750567+00:00"
     },
-    "NVIDIA/SkillEvaluator": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-18T13:28:38.849977+00:00"
-    },
-    "DeanChensj/jiangshan-map": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-18T13:28:38.851603+00:00"
-    },
-    "Hut-hzf/ung220z-tool": {
-      "count": 1,
-      "scores": [
-        98
-      ],
-      "last_recommended": "2026-11-18T13:28:38.852820+00:00"
-    },
-    "chuanqisun/spaceship": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-18T13:28:38.854002+00:00"
-    },
-    "Immortal-Protocols/lastbook": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-18T13:28:38.855203+00:00"
-    },
     "cursor/plugins": {
       "count": 3,
       "scores": [
@@ -141,34 +106,6 @@
         93
       ],
       "last_recommended": "2026-12-03T04:20:59.778079+00:00"
-    },
-    "huggingface/pybot": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-18T13:28:38.857649+00:00"
-    },
-    "CzzzzzzJ/mdldm-maitian": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-18T13:28:38.858814+00:00"
-    },
-    "ArmorElectromancer62/game-server-route-racer": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-18T13:28:38.860012+00:00"
-    },
-    "johnlindquist/pi-emphasis": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-18T13:28:38.861185+00:00"
     },
     "HKUDS/CLI-Anything": {
       "count": 3,
@@ -2288,7 +2225,77 @@
         95
       ],
       "last_recommended": "2026-12-18T10:49:50.969608+00:00"
+    },
+    "web-casa/divemakeup": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-19T10:20:48.412102+00:00"
+    },
+    "jd-opensource/AnyDive": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-19T10:20:48.414820+00:00"
+    },
+    "azakhary/humanoit": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-19T10:20:48.416765+00:00"
+    },
+    "JoasASantos/artex-arsenal-kit": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-19T10:20:48.418717+00:00"
+    },
+    "walidboulanouar/freefall": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-19T10:20:48.420649+00:00"
+    },
+    "rustyardorg/rustyard": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-19T10:20:48.422509+00:00"
+    },
+    "V3sr/chonk.cpp": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-19T10:20:48.424372+00:00"
+    },
+    "MURAD135/AgeBloom": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-19T10:20:48.426273+00:00"
+    },
+    "Prithvi-Web/cinematic-city-blender": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-19T10:20:48.428205+00:00"
+    },
+    "Zicore/swash": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-19T10:20:48.430075+00:00"
     }
   },
-  "updated_at": "2026-12-18T10:49:50.971136+00:00"
+  "updated_at": "2026-12-19T10:20:48.430097+00:00"
 }

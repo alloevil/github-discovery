@@ -1,75 +1,5 @@
 {
  "repos": {
-  "kasonye/browser-pilot": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 160,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "matheusmongarde/zapflow": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 327,
-   "score_at_discovery": 91,
-   "source_at_discovery": "ai-trending"
-  },
-  "luka0x12/Lyra": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 793,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "qubitsolana/solanaqubit": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 147,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "seeARMS/keystone": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 253,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "nullmoth/daisy": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 537,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "HappyFox001/CleanJepa": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 234,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "jasontitus/dsv41-loop-eval": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 162,
-   "score_at_discovery": 87,
-   "source_at_discovery": "search"
-  },
-  "dellarb/registreasy": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 81,
-   "score_at_discovery": 87,
-   "source_at_discovery": "hn"
-  },
-  "zellige-ai/basinkv": {
-   "first_seen": "2026-12-04",
-   "until": "2026-12-18",
-   "stars_at_discovery": 180,
-   "score_at_discovery": 86,
-   "source_at_discovery": "search"
-  },
   "RX-003/g1-multiline-research": {
    "first_seen": "2026-12-05",
    "until": "2026-12-19",
@@ -1084,7 +1014,77 @@
    "stars_at_discovery": 7756,
    "score_at_discovery": 72,
    "source_at_discovery": "ai-trending"
+  },
+  "web-casa/divemakeup": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 893,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "jd-opensource/AnyDive": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 643,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "azakhary/humanoit": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 3115,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "JoasASantos/artex-arsenal-kit": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 163,
+   "score_at_discovery": 91,
+   "source_at_discovery": "rising"
+  },
+  "walidboulanouar/freefall": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 32001,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "rustyardorg/rustyard": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 483,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "V3sr/chonk.cpp": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 153,
+   "score_at_discovery": 90,
+   "source_at_discovery": "hn"
+  },
+  "MURAD135/AgeBloom": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 956,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "Prithvi-Web/cinematic-city-blender": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 385,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "Zicore/swash": {
+   "first_seen": "2026-12-19",
+   "until": "2027-01-02",
+   "stars_at_discovery": 113,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-18T10:52:52.788845+00:00"
+ "updated_at": "2026-12-19T10:25:20.005023+00:00"
 }

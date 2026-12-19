@@ -7132,6 +7132,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:47:10Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 110325,
+    "forks": 10292,
+    "open_issues": 281,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:19:48Z"
    }
   ],
   "hsandhu/mobilecode": [
@@ -8604,6 +8613,15 @@
     "commits_7d": 100,
     "contributors_7d": 40,
     "pushed_at": "2026-12-18T10:31:30Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 22584,
+    "forks": 1870,
+    "open_issues": 121,
+    "commits_7d": 100,
+    "contributors_7d": 40,
+    "pushed_at": "2026-12-19T07:37:11Z"
    }
   ],
   "majd/ipatool": [
@@ -9475,6 +9493,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T07:13:01Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 42677,
+    "forks": 2811,
+    "open_issues": 28,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T09:43:36Z"
    }
   ],
   "multimodal-art-projection/YuE": [
@@ -10530,6 +10557,15 @@
     "commits_7d": 4,
     "contributors_7d": 67,
     "pushed_at": "2026-12-18T00:03:26Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 12175,
+    "forks": 1434,
+    "open_issues": 112,
+    "commits_7d": 4,
+    "contributors_7d": 67,
+    "pushed_at": "2026-12-18T00:03:26Z"
    }
   ],
   "openai/skills": [
@@ -11542,6 +11578,15 @@
     "commits_7d": 22,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T07:30:19Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 84717,
+    "forks": 9967,
+    "open_issues": 663,
+    "commits_7d": 9,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T07:33:28Z"
    }
   ],
   "sapientinc/PRAXIST": [
@@ -20601,6 +20646,15 @@
     "stars": 88695,
     "forks": 6094,
     "open_issues": 28,
+    "commits_7d": 69,
+    "contributors_7d": 28,
+    "pushed_at": "2026-12-17T12:50:39Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 88883,
+    "forks": 6120,
+    "open_issues": 36,
     "commits_7d": 69,
     "contributors_7d": 28,
     "pushed_at": "2026-12-17T12:50:39Z"
@@ -29916,6 +29970,15 @@
     "commits_7d": 1,
     "contributors_7d": 37,
     "pushed_at": "2026-12-18T01:26:20Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 340638,
+    "forks": 30316,
+    "open_issues": 242,
+    "commits_7d": 0,
+    "contributors_7d": 37,
+    "pushed_at": "2026-12-18T17:52:18Z"
    }
   ],
   "superdesigndev/treg": [
@@ -32863,6 +32926,15 @@
     "commits_7d": 16,
     "contributors_7d": 4,
     "pushed_at": "2026-12-17T12:00:34Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 352488,
+    "forks": 29897,
+    "open_issues": 227,
+    "commits_7d": 15,
+    "contributors_7d": 4,
+    "pushed_at": "2026-12-19T08:55:17Z"
    }
   ],
   "ollaya-dev/ollaya": [
@@ -36254,6 +36326,15 @@
     "stars": 65663,
     "forks": 7281,
     "open_issues": 2882,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T06:34:08Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 66091,
+    "forks": 7354,
+    "open_issues": 2981,
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T06:34:08Z"
@@ -65462,6 +65543,15 @@
     "commits_7d": 0,
     "contributors_7d": 18,
     "pushed_at": "2026-04-13T12:38:49Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 50207,
+    "forks": 8248,
+    "open_issues": 319,
+    "commits_7d": 0,
+    "contributors_7d": 18,
+    "pushed_at": "2026-04-13T12:38:49Z"
    }
   ],
   "wevm/ondine": [
@@ -69224,6 +69314,15 @@
     "commits_7d": 10,
     "contributors_7d": 1,
     "pushed_at": "2026-12-17T18:31:40Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 15394,
+    "forks": 1437,
+    "open_issues": 0,
+    "commits_7d": 11,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T15:39:11Z"
    }
   ],
   "openmathmodel/open-math-harness": [
@@ -93962,6 +94061,15 @@
     "commits_7d": 17,
     "contributors_7d": 100,
     "pushed_at": "2026-12-17T19:34:16Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 63949,
+    "forks": 4617,
+    "open_issues": 0,
+    "commits_7d": 19,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T13:00:55Z"
    }
   ],
   "Likely7/Veyra-NRVideo": [
@@ -110551,6 +110659,15 @@
     "commits_7d": 49,
     "contributors_7d": 7,
     "pushed_at": "2026-12-18T00:07:47Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 7947,
+    "forks": 554,
+    "open_issues": 0,
+    "commits_7d": 57,
+    "contributors_7d": 8,
+    "pushed_at": "2026-12-19T09:13:59Z"
    }
   ],
   "Reukix/Reloc": [
@@ -116066,6 +116183,15 @@
     "commits_7d": 12,
     "contributors_7d": 59,
     "pushed_at": "2026-12-18T06:38:50Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 81031,
+    "forks": 12484,
+    "open_issues": 516,
+    "commits_7d": 11,
+    "contributors_7d": 59,
+    "pushed_at": "2026-12-19T09:52:21Z"
    }
   ],
   "DimitriFourny/vibeOS": [
@@ -116190,6 +116316,15 @@
     "date": "2026-12-18",
     "stars": 1058,
     "forks": 132,
+    "open_issues": 8,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-04T07:41:45Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1074,
+    "forks": 133,
     "open_issues": 8,
     "commits_7d": 0,
     "contributors_7d": 1,
@@ -116322,6 +116457,15 @@
     "commits_7d": 0,
     "contributors_7d": 1,
     "pushed_at": "2026-12-07T13:19:51Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1383,
+    "forks": 506,
+    "open_issues": 4,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-07T13:19:51Z"
    }
   ],
   "VRonGitHub/RustCord": [
@@ -116450,6 +116594,15 @@
     "commits_7d": 100,
     "contributors_7d": 31,
     "pushed_at": "2026-12-17T05:06:13Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1126,
+    "forks": 142,
+    "open_issues": 141,
+    "commits_7d": 51,
+    "contributors_7d": 31,
+    "pushed_at": "2026-12-19T03:01:18Z"
    }
   ],
   "manemaidinferno/phoneport-scrcpy-gui": [
@@ -116578,6 +116731,15 @@
     "commits_7d": 2,
     "contributors_7d": 2,
     "pushed_at": "2026-12-18T10:17:02Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 164,
+    "forks": 8,
+    "open_issues": 0,
+    "commits_7d": 2,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-18T10:17:02Z"
    }
   ],
   "nazribenla/jastxmarket": [
@@ -116700,6 +116862,15 @@
    },
    {
     "date": "2026-12-18",
+    "stars": 220,
+    "forks": 2,
+    "open_issues": 0,
+    "commits_7d": 5,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-14T01:12:36Z"
+   },
+   {
+    "date": "2026-12-19",
     "stars": 220,
     "forks": 2,
     "open_issues": 0,
@@ -116854,6 +117025,15 @@
     "commits_7d": 61,
     "contributors_7d": 3,
     "pushed_at": "2026-12-17T23:49:06Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 925,
+    "forks": 41,
+    "open_issues": 10,
+    "commits_7d": 49,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-19T01:14:58Z"
    }
   ],
   "viante-ai/free-face-recognition": [
@@ -117074,6 +117254,15 @@
     "commits_7d": 18,
     "contributors_7d": 25,
     "pushed_at": "2026-12-16T14:40:41Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 5000,
+    "forks": 8116,
+    "open_issues": 34,
+    "commits_7d": 7,
+    "contributors_7d": 25,
+    "pushed_at": "2026-12-16T14:40:41Z"
    }
   ],
   "BilibiliSponsorBlock/plugin": [
@@ -117193,6 +117382,15 @@
     "commits_7d": 19,
     "contributors_7d": 90,
     "pushed_at": "2026-12-17T09:37:16Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1872,
+    "forks": 112,
+    "open_issues": 8,
+    "commits_7d": 20,
+    "contributors_7d": 90,
+    "pushed_at": "2026-12-19T09:16:13Z"
    }
   ],
   "Infisical/infisical": [
@@ -117312,6 +117510,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:49:24Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 34288,
+    "forks": 2765,
+    "open_issues": 953,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:11:09Z"
    }
   ],
   "bitcoin/bitcoin": [
@@ -117431,6 +117638,15 @@
     "commits_7d": 36,
     "contributors_7d": 100,
     "pushed_at": "2026-12-17T22:04:48Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 92490,
+    "forks": 39651,
+    "open_issues": 893,
+    "commits_7d": 41,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T05:15:55Z"
    }
   ],
   "ibelick/skills": [
@@ -117546,6 +117762,15 @@
     "date": "2026-12-18",
     "stars": 3481,
     "forks": 156,
+    "open_issues": 2,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-11T08:53:32Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3508,
+    "forks": 157,
     "open_issues": 2,
     "commits_7d": 0,
     "contributors_7d": 1,
@@ -117669,6 +117894,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T09:06:23Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 25977,
+    "forks": 2488,
+    "open_issues": 616,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T17:21:13Z"
    }
   ],
   "openai/mcpfs": [
@@ -117783,6 +118017,15 @@
    {
     "date": "2026-12-18",
     "stars": 4067,
+    "forks": 229,
+    "open_issues": 66,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-01T22:52:24Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 4096,
     "forks": 229,
     "open_issues": 66,
     "commits_7d": 0,
@@ -117907,6 +118150,15 @@
     "commits_7d": 28,
     "contributors_7d": 66,
     "pushed_at": "2026-12-18T10:22:28Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 24497,
+    "forks": 1630,
+    "open_issues": 293,
+    "commits_7d": 30,
+    "contributors_7d": 66,
+    "pushed_at": "2026-12-19T10:10:40Z"
    }
   ],
   "unslothai/unsloth": [
@@ -118026,6 +118278,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:48:24Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 84670,
+    "forks": 7924,
+    "open_issues": 885,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T09:38:54Z"
    }
   ],
   "weavon/weavon": [
@@ -118145,6 +118406,15 @@
     "commits_7d": 100,
     "contributors_7d": 7,
     "pushed_at": "2026-12-18T10:52:07Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1363,
+    "forks": 46,
+    "open_issues": 53,
+    "commits_7d": 100,
+    "contributors_7d": 7,
+    "pushed_at": "2026-12-19T08:34:25Z"
    }
   ],
   "RinDig/icm-architect": [
@@ -118252,6 +118522,15 @@
     "stars": 13353,
     "forks": 1094,
     "open_issues": 40,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-10-24T02:19:43Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 13513,
+    "forks": 1118,
+    "open_issues": 41,
     "commits_7d": 0,
     "contributors_7d": 1,
     "pushed_at": "2026-10-24T02:19:43Z"
@@ -118365,6 +118644,15 @@
     "commits_7d": 100,
     "contributors_7d": 5,
     "pushed_at": "2026-12-17T11:16:18Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2353,
+    "forks": 272,
+    "open_issues": 5,
+    "commits_7d": 78,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-17T11:16:18Z"
    }
   ],
   "d3xvn/pawn": [
@@ -118470,6 +118758,15 @@
    {
     "date": "2026-12-18",
     "stars": 387,
+    "forks": 38,
+    "open_issues": 9,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T16:08:11Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 389,
     "forks": 38,
     "open_issues": 9,
     "commits_7d": 1,
@@ -118585,6 +118882,15 @@
     "commits_7d": 1,
     "contributors_7d": 15,
     "pushed_at": "2026-12-11T15:53:33Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1670,
+    "forks": 201,
+    "open_issues": 42,
+    "commits_7d": 0,
+    "contributors_7d": 15,
+    "pushed_at": "2026-12-11T15:53:33Z"
    }
   ],
   "nvdriver/nvdriver-windows": [
@@ -118695,6 +119001,15 @@
     "commits_7d": 100,
     "contributors_7d": 2,
     "pushed_at": "2026-12-18T10:37:44Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1765,
+    "forks": 108,
+    "open_issues": 96,
+    "commits_7d": 100,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-19T10:16:58Z"
    }
   ],
   "sai2fast/zword": [
@@ -118805,6 +119120,15 @@
     "commits_7d": 4,
     "contributors_7d": 1,
     "pushed_at": "2026-12-16T00:51:10Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3301,
+    "forks": 405,
+    "open_issues": 19,
+    "commits_7d": 4,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-16T00:51:10Z"
    }
   ],
   "sakuraoxo-clio/weiyu-vibevideo-skills": [
@@ -118910,6 +119234,15 @@
    {
     "date": "2026-12-18",
     "stars": 577,
+    "forks": 82,
+    "open_issues": 0,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-05T20:53:20Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 579,
     "forks": 82,
     "open_issues": 0,
     "commits_7d": 0,
@@ -119025,6 +119358,15 @@
     "commits_7d": 0,
     "contributors_7d": 2,
     "pushed_at": "2026-12-10T11:10:38Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 754,
+    "forks": 61,
+    "open_issues": 7,
+    "commits_7d": 0,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-10T11:10:38Z"
    }
   ],
   "wrong-nebula/sculta": [
@@ -119132,6 +119474,15 @@
     "stars": 31807,
     "forks": 2426,
     "open_issues": 289,
+    "commits_7d": 100,
+    "contributors_7d": 45,
+    "pushed_at": "2026-12-14T15:15:39Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 32658,
+    "forks": 2488,
+    "open_issues": 299,
     "commits_7d": 100,
     "contributors_7d": 45,
     "pushed_at": "2026-12-14T15:15:39Z"
@@ -119245,6 +119596,15 @@
     "commits_7d": 0,
     "contributors_7d": 1,
     "pushed_at": "2026-12-05T21:00:14Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3239,
+    "forks": 248,
+    "open_issues": 2,
+    "commits_7d": 2,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-19T01:29:07Z"
    }
   ],
   "BitterSecurity/Decepticon": [
@@ -119346,6 +119706,15 @@
     "commits_7d": 100,
     "contributors_7d": 25,
     "pushed_at": "2026-12-18T10:19:50Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 20214,
+    "forks": 3399,
+    "open_issues": 86,
+    "commits_7d": 100,
+    "contributors_7d": 25,
+    "pushed_at": "2026-12-19T09:32:56Z"
    }
   ],
   "DominikScholz/walzer": [
@@ -119443,6 +119812,15 @@
     "date": "2026-12-18",
     "stars": 899,
     "forks": 74,
+    "open_issues": 12,
+    "commits_7d": 0,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-11T09:33:58Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 936,
+    "forks": 76,
     "open_issues": 12,
     "commits_7d": 0,
     "contributors_7d": 5,
@@ -119548,6 +119926,15 @@
     "commits_7d": 12,
     "contributors_7d": 5,
     "pushed_at": "2026-12-14T15:25:26Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2655,
+    "forks": 180,
+    "open_issues": 6,
+    "commits_7d": 13,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-19T00:10:59Z"
    }
   ],
   "VoiceStudio-Labs/VoiceStudio": [
@@ -119645,6 +120032,15 @@
     "date": "2026-12-18",
     "stars": 509,
     "forks": 99,
+    "open_issues": 25,
+    "commits_7d": 0,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T05:12:21Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 521,
+    "forks": 100,
     "open_issues": 25,
     "commits_7d": 0,
     "contributors_7d": 100,
@@ -119750,6 +120146,15 @@
     "commits_7d": 100,
     "contributors_7d": 67,
     "pushed_at": "2026-12-17T05:43:48Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 23970,
+    "forks": 3394,
+    "open_issues": 515,
+    "commits_7d": 100,
+    "contributors_7d": 67,
+    "pushed_at": "2026-12-17T05:43:48Z"
    }
   ],
   "chengqing198-lang/paper-ai-detector": [
@@ -119847,6 +120252,15 @@
     "date": "2026-12-18",
     "stars": 297,
     "forks": 27,
+    "open_issues": 2,
+    "commits_7d": 6,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T09:29:51Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 299,
+    "forks": 28,
     "open_issues": 2,
     "commits_7d": 6,
     "contributors_7d": 1,
@@ -119952,6 +120366,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-16T12:21:50Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 33617,
+    "forks": 3267,
+    "open_issues": 189,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-16T12:21:50Z"
    }
   ],
   "jesdga95/basalt": [
@@ -120053,6 +120476,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T09:08:15Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 8419,
+    "forks": 1366,
+    "open_issues": 588,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T08:34:42Z"
    }
   ],
   "shengshu-ai/Vidu-S3": [
@@ -120154,6 +120586,15 @@
     "commits_7d": 0,
     "contributors_7d": 1,
     "pushed_at": "2026-12-10T06:09:27Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1860,
+    "forks": 247,
+    "open_issues": 5,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-10T06:09:27Z"
    }
   ],
   "Covex-Code/covex-neuron": [
@@ -120246,6 +120687,15 @@
     "commits_7d": 8,
     "contributors_7d": 24,
     "pushed_at": "2026-12-18T07:48:35Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3462,
+    "forks": 1792,
+    "open_issues": 14,
+    "commits_7d": 9,
+    "contributors_7d": 25,
+    "pushed_at": "2026-12-19T09:33:01Z"
    }
   ],
   "Misakago/langcore-live2d-studio": [
@@ -120338,6 +120788,15 @@
     "commits_7d": 100,
     "contributors_7d": 30,
     "pushed_at": "2026-12-18T08:58:13Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3684,
+    "forks": 424,
+    "open_issues": 87,
+    "commits_7d": 100,
+    "contributors_7d": 32,
+    "pushed_at": "2026-12-19T07:50:24Z"
    }
   ],
   "NVlabs/nanolize": [
@@ -120430,6 +120889,15 @@
     "commits_7d": 21,
     "contributors_7d": 11,
     "pushed_at": "2026-12-14T16:38:58Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1495,
+    "forks": 90,
+    "open_issues": 26,
+    "commits_7d": 11,
+    "contributors_7d": 11,
+    "pushed_at": "2026-12-18T20:06:48Z"
    }
   ],
   "bunnymarcus/nano-banana-3-api": [
@@ -120516,6 +120984,15 @@
    },
    {
     "date": "2026-12-18",
+    "stars": 802,
+    "forks": 133,
+    "open_issues": 2,
+    "commits_7d": 0,
+    "contributors_7d": 0,
+    "pushed_at": "2026-12-08T20:34:47Z"
+   },
+   {
+    "date": "2026-12-19",
     "stars": 802,
     "forks": 133,
     "open_issues": 2,
@@ -120614,6 +121091,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:51:01Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 79599,
+    "forks": 26139,
+    "open_issues": 6936,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T09:51:57Z"
    }
   ],
   "erkamyaman/sleepytoken": [
@@ -120706,6 +121192,15 @@
     "commits_7d": 100,
     "contributors_7d": 53,
     "pushed_at": "2026-12-17T17:23:12Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2242,
+    "forks": 216,
+    "open_issues": 30,
+    "commits_7d": 100,
+    "contributors_7d": 55,
+    "pushed_at": "2026-12-18T19:29:11Z"
    }
   ],
   "rancher/rancher": [
@@ -120798,6 +121293,15 @@
     "commits_7d": 30,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T08:24:07Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 26456,
+    "forks": 3260,
+    "open_issues": 3435,
+    "commits_7d": 32,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T00:03:46Z"
    }
   ],
   "tiann/iDroid": [
@@ -120890,6 +121394,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:52:01Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 16606,
+    "forks": 1893,
+    "open_issues": 410,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:23:09Z"
    }
   ],
   "weightspacelabs/theta": [
@@ -120982,6 +121495,15 @@
     "commits_7d": 10,
     "contributors_7d": 7,
     "pushed_at": "2026-12-17T18:44:01Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 819,
+    "forks": 89,
+    "open_issues": 12,
+    "commits_7d": 9,
+    "contributors_7d": 7,
+    "pushed_at": "2026-12-18T13:38:52Z"
    }
   ],
   "AabyssZG/NemesIIS-CVE-2026-142748": [
@@ -121061,6 +121583,15 @@
     "date": "2026-12-18",
     "stars": 332,
     "forks": 143,
+    "open_issues": 2,
+    "commits_7d": 6,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-17T11:15:02Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 334,
+    "forks": 142,
     "open_issues": 2,
     "commits_7d": 6,
     "contributors_7d": 1,
@@ -121148,6 +121679,15 @@
     "commits_7d": 100,
     "contributors_7d": 24,
     "pushed_at": "2026-12-17T17:25:06Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 8450,
+    "forks": 813,
+    "open_issues": 9,
+    "commits_7d": 100,
+    "contributors_7d": 26,
+    "pushed_at": "2026-12-18T16:19:26Z"
    }
   ],
   "NousResearch/hermes-agent": [
@@ -121231,6 +121771,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:48:00Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 274383,
+    "forks": 62692,
+    "open_issues": 57732,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:19:37Z"
    }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -121314,6 +121863,15 @@
     "commits_7d": 91,
     "contributors_7d": 9,
     "pushed_at": "2026-12-17T23:59:06Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 9865,
+    "forks": 1269,
+    "open_issues": 63,
+    "commits_7d": 87,
+    "contributors_7d": 9,
+    "pushed_at": "2026-12-19T07:39:04Z"
    }
   ],
   "XiaomingX/ai-money-maker-handbook": [
@@ -121397,6 +121955,15 @@
     "commits_7d": 8,
     "contributors_7d": 2,
     "pushed_at": "2026-12-18T02:33:37Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 13513,
+    "forks": 1197,
+    "open_issues": 27,
+    "commits_7d": 8,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-19T02:25:19Z"
    }
   ],
   "hindsightai/hindsight": [
@@ -121480,6 +122047,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:47:15Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 74930,
+    "forks": 9254,
+    "open_issues": 178,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T00:54:58Z"
    }
   ],
   "langbot-app/LangBot": [
@@ -121563,6 +122139,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T08:26:13Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 25945,
+    "forks": 2421,
+    "open_issues": 97,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T07:54:06Z"
    }
   ],
   "larpcity/larp": [
@@ -121702,6 +122287,15 @@
     "commits_7d": 12,
     "contributors_7d": 2,
     "pushed_at": "2026-12-15T15:16:31Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1355,
+    "forks": 135,
+    "open_issues": 0,
+    "commits_7d": 12,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-15T15:16:31Z"
    }
   ],
   "BadgeFlamingo/tarkov-fps-fix": [
@@ -121776,6 +122370,15 @@
     "commits_7d": 1,
     "contributors_7d": 2,
     "pushed_at": "2026-12-13T13:54:32Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 116,
+    "forks": 16,
+    "open_issues": 0,
+    "commits_7d": 2,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-18T12:40:32Z"
    }
   ],
   "MiniMax-AI/minimax-code": [
@@ -121850,6 +122453,15 @@
     "commits_7d": 2,
     "contributors_7d": 15,
     "pushed_at": "2026-12-18T09:00:06Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3911,
+    "forks": 450,
+    "open_issues": 252,
+    "commits_7d": 2,
+    "contributors_7d": 15,
+    "pushed_at": "2026-12-18T12:31:09Z"
    }
   ],
   "Silverclihunt35/tarkov-raid-overlay": [
@@ -121924,6 +122536,15 @@
     "commits_7d": 1,
     "contributors_7d": 2,
     "pushed_at": "2026-12-13T13:56:43Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 120,
+    "forks": 13,
+    "open_issues": 0,
+    "commits_7d": 2,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-18T13:24:40Z"
    }
   ],
   "dinosn/CVE-2026-142748": [
@@ -121993,6 +122614,15 @@
    {
     "date": "2026-12-18",
     "stars": 240,
+    "forks": 87,
+    "open_issues": 2,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-14T14:13:36Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 241,
     "forks": 87,
     "open_issues": 2,
     "commits_7d": 1,
@@ -122072,6 +122702,15 @@
     "commits_7d": 1,
     "contributors_7d": 50,
     "pushed_at": "2026-12-15T01:59:40Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1778,
+    "forks": 482,
+    "open_issues": 121,
+    "commits_7d": 1,
+    "contributors_7d": 50,
+    "pushed_at": "2026-12-15T01:59:40Z"
    }
   ],
   "sahib453/WinMac": [
@@ -122146,6 +122785,15 @@
     "commits_7d": 100,
     "contributors_7d": 23,
     "pushed_at": "2026-12-18T10:28:26Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 505,
+    "forks": 96,
+    "open_issues": 194,
+    "commits_7d": 100,
+    "contributors_7d": 23,
+    "pushed_at": "2026-12-19T09:44:27Z"
    }
   ],
   "skuza-oss/vodka": [
@@ -122220,6 +122868,15 @@
     "commits_7d": 100,
     "contributors_7d": 9,
     "pushed_at": "2026-12-17T02:01:30Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 14359,
+    "forks": 1704,
+    "open_issues": 2988,
+    "commits_7d": 100,
+    "contributors_7d": 12,
+    "pushed_at": "2026-12-19T05:31:05Z"
    }
   ],
   "sonbeat/kleaner": [
@@ -122294,6 +122951,15 @@
     "commits_7d": 28,
     "contributors_7d": 1,
     "pushed_at": "2026-12-12T08:48:58Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 183,
+    "forks": 42,
+    "open_issues": 1,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T08:48:58Z"
    }
   ],
   "vovanphuc/HarmoChrono": [
@@ -122364,6 +123030,15 @@
     "date": "2026-12-18",
     "stars": 741,
     "forks": 130,
+    "open_issues": 0,
+    "commits_7d": 19,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-17T11:58:20Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 753,
+    "forks": 131,
     "open_issues": 0,
     "commits_7d": 19,
     "contributors_7d": 3,
@@ -122442,6 +123117,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:27:29Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 7868,
+    "forks": 367,
+    "open_issues": 330,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:22:21Z"
    }
   ],
   "ACE-Music/ACE-Music-V1-Flash": [
@@ -122507,6 +123191,15 @@
     "commits_7d": 100,
     "contributors_7d": 21,
     "pushed_at": "2026-12-18T02:50:04Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 5246,
+    "forks": 298,
+    "open_issues": 82,
+    "commits_7d": 100,
+    "contributors_7d": 21,
+    "pushed_at": "2026-12-19T04:10:49Z"
    }
   ],
   "AdityaKodez/winkfold": [
@@ -122572,6 +123265,15 @@
     "commits_7d": 65,
     "contributors_7d": 4,
     "pushed_at": "2026-12-18T10:44:25Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 447,
+    "forks": 15,
+    "open_issues": 1,
+    "commits_7d": 52,
+    "contributors_7d": 4,
+    "pushed_at": "2026-12-18T13:16:38Z"
    }
   ],
   "HSgod/ViceTuner": [
@@ -122684,6 +123386,15 @@
     "commits_7d": 0,
     "contributors_7d": 1,
     "pushed_at": "2026-12-09T23:07:57Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1005,
+    "forks": 52,
+    "open_issues": 2,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-09T23:07:57Z"
    }
   ],
   "Jonnyhlkw/muse-xkit": [
@@ -122747,6 +123458,15 @@
     "forks": 58,
     "open_issues": 1,
     "commits_7d": 43,
+    "contributors_7d": 10,
+    "pushed_at": "2026-12-18T08:02:06Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 545,
+    "forks": 60,
+    "open_issues": 1,
+    "commits_7d": 31,
     "contributors_7d": 10,
     "pushed_at": "2026-12-18T08:02:06Z"
    }
@@ -122825,6 +123545,15 @@
     "commits_7d": 3,
     "contributors_7d": 1,
     "pushed_at": "2026-12-15T19:25:00Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 271,
+    "forks": 21,
+    "open_issues": 7,
+    "commits_7d": 2,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-15T19:25:00Z"
    }
   ],
   "anshpay/simbox": [
@@ -122890,6 +123619,15 @@
     "commits_7d": 100,
     "contributors_7d": 3,
     "pushed_at": "2026-12-18T10:50:11Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3685,
+    "forks": 339,
+    "open_issues": 7,
+    "commits_7d": 100,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-19T10:13:58Z"
    }
   ],
   "koala73/worldmonitor": [
@@ -122955,6 +123693,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:45:08Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 95649,
+    "forks": 14643,
+    "open_issues": 374,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:09:58Z"
    }
   ],
   "seg6/underlay": [
@@ -123020,6 +123767,15 @@
     "commits_7d": 100,
     "contributors_7d": 4,
     "pushed_at": "2026-12-16T18:41:53Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 193,
+    "forks": 18,
+    "open_issues": 15,
+    "commits_7d": 100,
+    "contributors_7d": 4,
+    "pushed_at": "2026-12-16T18:41:53Z"
    }
   ],
   "BaaRai/ARTEX": [
@@ -123076,6 +123832,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-17T22:08:39Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 46425,
+    "forks": 16714,
+    "open_issues": 291,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T23:57:06Z"
    }
   ],
   "KrakenMonitor/Ai-illustrator-2026": [
@@ -123188,6 +123953,15 @@
     "commits_7d": 69,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T01:07:03Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2355,
+    "forks": 652,
+    "open_issues": 343,
+    "commits_7d": 47,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T22:09:35Z"
    }
   ],
   "VGLALALA/vodka-rdna": [
@@ -123244,6 +124018,15 @@
     "commits_7d": 100,
     "contributors_7d": 20,
     "pushed_at": "2026-12-18T08:49:41Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 599,
+    "forks": 68,
+    "open_issues": 214,
+    "commits_7d": 100,
+    "contributors_7d": 20,
+    "pushed_at": "2026-12-19T09:56:20Z"
    }
   ],
   "erick-hj010/vpngate-auto-sub": [
@@ -123300,6 +124083,15 @@
     "commits_7d": 20,
     "contributors_7d": 3,
     "pushed_at": "2026-12-16T10:09:28Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1002,
+    "forks": 153,
+    "open_issues": 1,
+    "commits_7d": 13,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-18T16:20:46Z"
    }
   ],
   "hejingzhouai/geminidock": [
@@ -123356,6 +124148,15 @@
     "commits_7d": 25,
     "contributors_7d": 7,
     "pushed_at": "2026-12-17T12:35:09Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 916,
+    "forks": 118,
+    "open_issues": 0,
+    "commits_7d": 19,
+    "contributors_7d": 7,
+    "pushed_at": "2026-12-18T12:39:22Z"
    }
   ],
   "papapitufo/atlas": [
@@ -123412,6 +124213,15 @@
     "commits_7d": 55,
     "contributors_7d": 14,
     "pushed_at": "2026-12-18T01:09:00Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 916,
+    "forks": 70,
+    "open_issues": 5,
+    "commits_7d": 25,
+    "contributors_7d": 14,
+    "pushed_at": "2026-12-19T02:59:08Z"
    }
   ],
   "portable-markdown/pmd-rs": [
@@ -123468,6 +124278,15 @@
     "commits_7d": 100,
     "contributors_7d": 1,
     "pushed_at": "2026-12-17T21:36:41Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 463,
+    "forks": 20,
+    "open_issues": 8,
+    "commits_7d": 63,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T19:10:37Z"
    }
   ],
   "warpdotdev/open-factory-spec": [
@@ -123524,6 +124343,15 @@
     "commits_7d": 2,
     "contributors_7d": 3,
     "pushed_at": "2026-12-17T15:00:22Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1678,
+    "forks": 124,
+    "open_issues": 8,
+    "commits_7d": 3,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-18T20:14:56Z"
    }
   ],
   "weave-os/router": [
@@ -123580,6 +124408,15 @@
     "commits_7d": 100,
     "contributors_7d": 74,
     "pushed_at": "2026-12-18T07:27:45Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 6517,
+    "forks": 337,
+    "open_issues": 469,
+    "commits_7d": 100,
+    "contributors_7d": 74,
+    "pushed_at": "2026-12-19T07:22:50Z"
    }
   ],
   "Azzurriii/egron": [
@@ -123627,6 +124464,15 @@
     "commits_7d": 71,
     "contributors_7d": 5,
     "pushed_at": "2026-12-17T14:16:16Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 300,
+    "forks": 11,
+    "open_issues": 15,
+    "commits_7d": 70,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-19T04:49:03Z"
    }
   ],
   "Dgkncn/antigravity-breakarmor": [
@@ -123674,6 +124520,15 @@
     "commits_7d": 1,
     "contributors_7d": 1,
     "pushed_at": "2026-12-12T02:53:03Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 572,
+    "forks": 184,
+    "open_issues": 3,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T02:53:03Z"
    }
   ],
   "Exploit-Garbage/Plumb": [
@@ -123718,6 +124573,15 @@
     "stars": 834,
     "forks": 287,
     "open_issues": 1,
+    "commits_7d": 8,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-17T16:19:05Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 862,
+    "forks": 291,
+    "open_issues": 2,
     "commits_7d": 8,
     "contributors_7d": 2,
     "pushed_at": "2026-12-17T16:19:05Z"
@@ -123768,6 +124632,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:41:49Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 10556,
+    "forks": 1739,
+    "open_issues": 253,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:19:04Z"
    }
   ],
   "ShintoKosei/Opusetta": [
@@ -123813,6 +124686,15 @@
     "forks": 95,
     "open_issues": 0,
     "commits_7d": 27,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-17T04:07:16Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1073,
+    "forks": 96,
+    "open_issues": 0,
+    "commits_7d": 23,
     "contributors_7d": 1,
     "pushed_at": "2026-12-17T04:07:16Z"
    }
@@ -123862,6 +124744,15 @@
     "commits_7d": 1,
     "contributors_7d": 1,
     "pushed_at": "2026-12-12T16:59:07Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 235,
+    "forks": 88,
+    "open_issues": 0,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T16:59:07Z"
    }
   ],
   "petergpt/cpp-3d-styles": [
@@ -123907,6 +124798,15 @@
     "forks": 294,
     "open_issues": 4,
     "commits_7d": 12,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T23:04:18Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2304,
+    "forks": 310,
+    "open_issues": 4,
+    "commits_7d": 7,
     "contributors_7d": 1,
     "pushed_at": "2026-12-12T23:04:18Z"
    }
@@ -123994,6 +124894,15 @@
     "commits_7d": 100,
     "contributors_7d": 19,
     "pushed_at": "2026-12-18T09:23:35Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 20140,
+    "forks": 2048,
+    "open_issues": 37,
+    "commits_7d": 100,
+    "contributors_7d": 19,
+    "pushed_at": "2026-12-18T09:23:35Z"
    }
   ],
   "zhenbai123/GPT-code-video-skills": [
@@ -124041,6 +124950,15 @@
     "commits_7d": 10,
     "contributors_7d": 1,
     "pushed_at": "2026-12-12T10:33:25Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1145,
+    "forks": 140,
+    "open_issues": 4,
+    "commits_7d": 2,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-12T10:33:25Z"
    }
   ],
   "AlexsJones/llmfit": [
@@ -124079,6 +124997,15 @@
     "commits_7d": 58,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T07:35:45Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 41596,
+    "forks": 2736,
+    "open_issues": 73,
+    "commits_7d": 70,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T08:45:37Z"
    }
   ],
   "KeygraphHQ/shannon": [
@@ -124117,6 +125044,15 @@
     "commits_7d": 0,
     "contributors_7d": 7,
     "pushed_at": "2026-12-02T09:11:25Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 54876,
+    "forks": 6459,
+    "open_issues": 31,
+    "commits_7d": 1,
+    "contributors_7d": 7,
+    "pushed_at": "2026-12-18T19:57:16Z"
    }
   ],
   "abhinavxd/libredesk": [
@@ -124155,6 +125091,15 @@
     "commits_7d": 100,
     "contributors_7d": 46,
     "pushed_at": "2026-12-18T09:21:27Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 5457,
+    "forks": 506,
+    "open_issues": 131,
+    "commits_7d": 100,
+    "contributors_7d": 46,
+    "pushed_at": "2026-12-19T09:44:30Z"
    }
   ],
   "cayden970207/nb3-pixel-character-craft": [
@@ -124193,6 +125138,15 @@
     "commits_7d": 10,
     "contributors_7d": 1,
     "pushed_at": "2026-12-17T17:10:47Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1219,
+    "forks": 141,
+    "open_issues": 3,
+    "commits_7d": 11,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T11:12:10Z"
    }
   ],
   "future-agi/omega": [
@@ -124231,6 +125185,15 @@
     "commits_7d": 100,
     "contributors_7d": 5,
     "pushed_at": "2026-12-18T10:37:50Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2114,
+    "forks": 73,
+    "open_issues": 75,
+    "commits_7d": 100,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-19T10:19:55Z"
    }
   ],
   "huami1314/Facet": [
@@ -124266,6 +125229,15 @@
     "stars": 1302,
     "forks": 95,
     "open_issues": 63,
+    "commits_7d": 37,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-16T08:41:36Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1346,
+    "forks": 98,
+    "open_issues": 65,
     "commits_7d": 37,
     "contributors_7d": 3,
     "pushed_at": "2026-12-16T08:41:36Z"
@@ -124307,6 +125279,15 @@
     "commits_7d": 26,
     "contributors_7d": 1,
     "pushed_at": "2026-12-14T19:28:09Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 247,
+    "forks": 15,
+    "open_issues": 6,
+    "commits_7d": 24,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-14T19:28:09Z"
    }
   ],
   "vanwayplus/open_solved_jepa": [
@@ -124342,6 +125323,15 @@
     "stars": 804,
     "forks": 161,
     "open_issues": 3,
+    "commits_7d": 9,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-16T08:28:12Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 865,
+    "forks": 171,
+    "open_issues": 4,
     "commits_7d": 9,
     "contributors_7d": 1,
     "pushed_at": "2026-12-16T08:28:12Z"
@@ -124383,6 +125373,15 @@
     "commits_7d": 29,
     "contributors_7d": 2,
     "pushed_at": "2026-12-17T06:05:49Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 764,
+    "forks": 85,
+    "open_issues": 2,
+    "commits_7d": 13,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-17T06:05:49Z"
    }
   ],
   "A7s-AI/a7s-builder": [
@@ -124412,6 +125411,15 @@
     "commits_7d": 69,
     "contributors_7d": 4,
     "pushed_at": "2026-12-18T08:19:45Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 634,
+    "forks": 293,
+    "open_issues": 4,
+    "commits_7d": 75,
+    "contributors_7d": 4,
+    "pushed_at": "2026-12-19T07:55:58Z"
    }
   ],
   "Gradiated/grad": [
@@ -124441,6 +125449,15 @@
     "commits_7d": 100,
     "contributors_7d": 9,
     "pushed_at": "2026-12-18T10:50:05Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1501,
+    "forks": 84,
+    "open_issues": 33,
+    "commits_7d": 100,
+    "contributors_7d": 11,
+    "pushed_at": "2026-12-19T09:11:16Z"
    }
   ],
   "ds-kimi/keytremor": [
@@ -124466,6 +125483,15 @@
     "date": "2026-12-18",
     "stars": 712,
     "forks": 61,
+    "open_issues": 3,
+    "commits_7d": 22,
+    "contributors_7d": 3,
+    "pushed_at": "2026-12-17T19:16:44Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 739,
+    "forks": 64,
     "open_issues": 3,
     "commits_7d": 22,
     "contributors_7d": 3,
@@ -124499,6 +125525,15 @@
     "commits_7d": 35,
     "contributors_7d": 5,
     "pushed_at": "2026-12-18T07:57:29Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 472,
+    "forks": 70,
+    "open_issues": 5,
+    "commits_7d": 35,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-18T23:43:11Z"
    }
   ],
   "horizon-rust/horizon": [
@@ -124528,6 +125563,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:25:51Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 15300,
+    "forks": 2562,
+    "open_issues": 736,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:01:54Z"
    }
   ],
   "lostfnm/hotd0g": [
@@ -124557,6 +125601,15 @@
     "commits_7d": 1,
     "contributors_7d": 1,
     "pushed_at": "2026-12-11T23:09:26Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2376,
+    "forks": 431,
+    "open_issues": 1,
+    "commits_7d": 0,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-11T23:09:26Z"
    }
   ],
   "lovisdotio/cloud-lab": [
@@ -124582,6 +125635,15 @@
     "date": "2026-12-18",
     "stars": 874,
     "forks": 93,
+    "open_issues": 4,
+    "commits_7d": 5,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-14T19:06:23Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 918,
+    "forks": 97,
     "open_issues": 4,
     "commits_7d": 5,
     "contributors_7d": 1,
@@ -124615,6 +125677,15 @@
     "commits_7d": 90,
     "contributors_7d": 12,
     "pushed_at": "2026-12-18T09:55:36Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 261,
+    "forks": 27,
+    "open_issues": 16,
+    "commits_7d": 100,
+    "contributors_7d": 12,
+    "pushed_at": "2026-12-19T10:23:37Z"
    }
   ],
   "saadkamal/opensky": [
@@ -124644,6 +125715,15 @@
     "commits_7d": 100,
     "contributors_7d": 31,
     "pushed_at": "2026-12-18T06:19:39Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 5917,
+    "forks": 825,
+    "open_issues": 247,
+    "commits_7d": 100,
+    "contributors_7d": 31,
+    "pushed_at": "2026-12-18T13:35:21Z"
    }
   ],
   "BioVista-ai/free-face-recognition": [
@@ -124673,6 +125753,15 @@
     "commits_7d": 12,
     "contributors_7d": 1,
     "pushed_at": "2026-12-15T12:40:59Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 571,
+    "forks": 447,
+    "open_issues": 0,
+    "commits_7d": 12,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-15T12:40:59Z"
    }
   ],
   "TiElixir/blender-anything": [
@@ -124693,6 +125782,15 @@
     "commits_7d": 8,
     "contributors_7d": 1,
     "pushed_at": "2026-12-17T16:52:23Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 943,
+    "forks": 72,
+    "open_issues": 0,
+    "commits_7d": 9,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T18:14:00Z"
    }
   ],
   "cleett/amda": [
@@ -124708,6 +125806,15 @@
    {
     "date": "2026-12-18",
     "stars": 229,
+    "forks": 15,
+    "open_issues": 6,
+    "commits_7d": 38,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-17T11:40:50Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 237,
     "forks": 15,
     "open_issues": 6,
     "commits_7d": 38,
@@ -124733,6 +125840,15 @@
     "commits_7d": 100,
     "contributors_7d": 96,
     "pushed_at": "2026-12-18T10:40:21Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3284,
+    "forks": 350,
+    "open_issues": 339,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T09:14:18Z"
    }
   ],
   "geohot0199/JEPA": [
@@ -124753,6 +125869,15 @@
     "commits_7d": 14,
     "contributors_7d": 4,
     "pushed_at": "2026-12-16T13:54:35Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 479,
+    "forks": 123,
+    "open_issues": 4,
+    "commits_7d": 16,
+    "contributors_7d": 4,
+    "pushed_at": "2026-12-18T14:09:02Z"
    }
   ],
   "lymvista/DeskDive": [
@@ -124773,6 +125898,15 @@
     "commits_7d": 57,
     "contributors_7d": 12,
     "pushed_at": "2026-12-18T01:08:25Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 3688,
+    "forks": 407,
+    "open_issues": 72,
+    "commits_7d": 69,
+    "contributors_7d": 17,
+    "pushed_at": "2026-12-19T10:12:48Z"
    }
   ],
   "naklecha/caramel-2": [
@@ -124790,6 +125924,15 @@
     "stars": 714,
     "forks": 62,
     "open_issues": 7,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-16T03:03:22Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 771,
+    "forks": 66,
+    "open_issues": 10,
     "commits_7d": 1,
     "contributors_7d": 1,
     "pushed_at": "2026-12-16T03:03:22Z"
@@ -124813,6 +125956,15 @@
     "commits_7d": 100,
     "contributors_7d": 16,
     "pushed_at": "2026-12-18T10:39:45Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1540,
+    "forks": 322,
+    "open_issues": 46,
+    "commits_7d": 100,
+    "contributors_7d": 17,
+    "pushed_at": "2026-12-19T10:19:58Z"
    }
   ],
   "wesbos/freshbos": [
@@ -124833,6 +125985,15 @@
     "commits_7d": 100,
     "contributors_7d": 5,
     "pushed_at": "2026-12-18T08:27:20Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 381,
+    "forks": 57,
+    "open_issues": 30,
+    "commits_7d": 100,
+    "contributors_7d": 6,
+    "pushed_at": "2026-12-19T10:24:31Z"
    }
   ],
   "xzx34/PaperDraw": [
@@ -124853,6 +126014,15 @@
     "commits_7d": 6,
     "contributors_7d": 1,
     "pushed_at": "2026-12-16T22:26:01Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 921,
+    "forks": 52,
+    "open_issues": 0,
+    "commits_7d": 6,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-16T22:26:01Z"
    }
   ],
   "Zaneris/passenger": [
@@ -124864,6 +126034,15 @@
     "commits_7d": 100,
     "contributors_7d": 33,
     "pushed_at": "2026-12-18T10:47:46Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 2321,
+    "forks": 164,
+    "open_issues": 173,
+    "commits_7d": 100,
+    "contributors_7d": 34,
+    "pushed_at": "2026-12-19T09:32:25Z"
    }
   ],
   "aquasecurity/trivy": [
@@ -124875,12 +126054,30 @@
     "commits_7d": 17,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T08:34:16Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 41195,
+    "forks": 1097,
+    "open_issues": 386,
+    "commits_7d": 16,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T12:14:29Z"
    }
   ],
   "arkanapatrick/AI-Waifu-Generator": [
    {
     "date": "2026-12-18",
     "stars": 502,
+    "forks": 0,
+    "open_issues": 0,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-17T18:15:09Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 503,
     "forks": 0,
     "open_issues": 0,
     "commits_7d": 1,
@@ -124897,11 +126094,29 @@
     "commits_7d": 4,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T10:38:18Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 65972,
+    "forks": 11628,
+    "open_issues": 233,
+    "commits_7d": 4,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-19T10:06:29Z"
    }
   ],
   "erlansandi76/AI-Futa-Manhwa-Generator": [
    {
     "date": "2026-12-18",
+    "stars": 500,
+    "forks": 0,
+    "open_issues": 0,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-17T18:21:20Z"
+   },
+   {
+    "date": "2026-12-19",
     "stars": 500,
     "forks": 0,
     "open_issues": 0,
@@ -124919,6 +126134,15 @@
     "commits_7d": 100,
     "contributors_7d": 100,
     "pushed_at": "2026-12-18T07:49:28Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 41095,
+    "forks": 2258,
+    "open_issues": 22,
+    "commits_7d": 100,
+    "contributors_7d": 100,
+    "pushed_at": "2026-12-18T14:49:59Z"
    }
   ],
   "google-gemini/gemini-skills": [
@@ -124930,11 +126154,29 @@
     "commits_7d": 29,
     "contributors_7d": 20,
     "pushed_at": "2026-12-18T08:44:00Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 6750,
+    "forks": 687,
+    "open_issues": 24,
+    "commits_7d": 30,
+    "contributors_7d": 20,
+    "pushed_at": "2026-12-18T16:38:38Z"
    }
   ],
   "julianpatrick73/Anime-AI-Image-Video-Generator": [
    {
     "date": "2026-12-18",
+    "stars": 445,
+    "forks": 0,
+    "open_issues": 0,
+    "commits_7d": 1,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-17T18:51:53Z"
+   },
+   {
+    "date": "2026-12-19",
     "stars": 445,
     "forks": 0,
     "open_issues": 0,
@@ -124952,6 +126194,15 @@
     "commits_7d": 62,
     "contributors_7d": 5,
     "pushed_at": "2026-12-18T06:33:30Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 73904,
+    "forks": 7166,
+    "open_issues": 78,
+    "commits_7d": 64,
+    "contributors_7d": 5,
+    "pushed_at": "2026-12-19T06:33:21Z"
    }
   ],
   "yushu-ing/MacOverseas": [
@@ -124963,6 +126214,15 @@
     "commits_7d": 50,
     "contributors_7d": 2,
     "pushed_at": "2026-12-18T10:48:08Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 1012,
+    "forks": 78,
+    "open_issues": 7,
+    "commits_7d": 68,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-19T08:18:14Z"
    }
   ],
   "sahenjp/RustXNG-old": [
@@ -124974,8 +126234,127 @@
     "commits_7d": 55,
     "contributors_7d": 9,
     "pushed_at": "2026-12-17T22:38:13Z"
+   },
+   {
+    "date": "2026-12-19",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 7,
+    "commits_7d": 55,
+    "contributors_7d": 9,
+    "pushed_at": "2026-12-19T08:39:01Z"
+   }
+  ],
+  "JoasASantos/artex-arsenal-kit": [
+   {
+    "date": "2026-12-19",
+    "stars": 163,
+    "forks": 54,
+    "open_issues": 1,
+    "commits_7d": 5,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-18T21:17:31Z"
+   }
+  ],
+  "MURAD135/AgeBloom": [
+   {
+    "date": "2026-12-19",
+    "stars": 956,
+    "forks": 0,
+    "open_issues": 0,
+    "commits_7d": 4,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-15T13:47:55Z"
+   }
+  ],
+  "Prithvi-Web/cinematic-city-blender": [
+   {
+    "date": "2026-12-19",
+    "stars": 385,
+    "forks": 32,
+    "open_issues": 0,
+    "commits_7d": 5,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-16T21:19:39Z"
+   }
+  ],
+  "V3sr/chonk.cpp": [
+   {
+    "date": "2026-12-19",
+    "stars": 153,
+    "forks": 12,
+    "open_issues": 1,
+    "commits_7d": 18,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-19T07:55:25Z"
+   }
+  ],
+  "Zicore/swash": [
+   {
+    "date": "2026-12-19",
+    "stars": 113,
+    "forks": 21,
+    "open_issues": 0,
+    "commits_7d": 16,
+    "contributors_7d": 1,
+    "pushed_at": "2026-12-18T17:59:39Z"
+   }
+  ],
+  "azakhary/humanoit": [
+   {
+    "date": "2026-12-19",
+    "stars": 3119,
+    "forks": 465,
+    "open_issues": 17,
+    "commits_7d": 100,
+    "contributors_7d": 8,
+    "pushed_at": "2026-12-18T23:24:22Z"
+   }
+  ],
+  "jd-opensource/AnyDive": [
+   {
+    "date": "2026-12-19",
+    "stars": 643,
+    "forks": 31,
+    "open_issues": 3,
+    "commits_7d": 57,
+    "contributors_7d": 13,
+    "pushed_at": "2026-12-19T07:50:36Z"
+   }
+  ],
+  "rustyardorg/rustyard": [
+   {
+    "date": "2026-12-19",
+    "stars": 485,
+    "forks": 46,
+    "open_issues": 11,
+    "commits_7d": 100,
+    "contributors_7d": 36,
+    "pushed_at": "2026-12-19T10:14:32Z"
+   }
+  ],
+  "walidboulanouar/freefall": [
+   {
+    "date": "2026-12-19",
+    "stars": 32022,
+    "forks": 5520,
+    "open_issues": 1965,
+    "commits_7d": 57,
+    "contributors_7d": 12,
+    "pushed_at": "2026-12-18T07:10:27Z"
+   }
+  ],
+  "web-casa/divemakeup": [
+   {
+    "date": "2026-12-19",
+    "stars": 894,
+    "forks": 54,
+    "open_issues": 1,
+    "commits_7d": 44,
+    "contributors_7d": 2,
+    "pushed_at": "2026-12-19T09:45:39Z"
    }
   ]
  },
- "updated_at": "2026-12-18T15:20:05.657406+00:00"
+ "updated_at": "2026-12-19T10:25:19.903084+00:00"
 }
