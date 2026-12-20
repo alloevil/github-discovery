@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-20",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 353382,
+   "language": "Shell"
+  },
+  {
+   "full_name": "immich-app/immich",
+   "stars": 122565,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "stars": 66311,
+   "language": "Python"
+  },
+  {
+   "full_name": "sickn33/agentic-awesome-skills",
+   "stars": 52388,
+   "language": "Python"
+  },
+  {
+   "full_name": "HKUDS/Vibe-Trading",
+   "stars": 40928,
+   "language": "Python"
+  },
+  {
+   "full_name": "antirez/ds4",
+   "stars": 24937,
+   "language": "C"
+  },
+  {
+   "full_name": "0x4m4/hexstrike-ai",
+   "stars": 15977,
+   "language": "Python"
+  },
+  {
+   "full_name": "seemoo-lab/openhaystack",
+   "stars": 15134,
+   "language": "Swift"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "stars": 11309,
+   "language": "Rust"
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "stars": 7303,
+   "language": "Python"
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 5875,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "NVIDIA/physicsnemo",
+   "stars": 4240,
+   "language": "Python"
+  },
+  {
+   "full_name": "google/GNM",
+   "stars": 3453,
+   "language": "Python"
+  },
+  {
+   "full_name": "HiveForensics-AI/knolo-core",
+   "stars": 581,
+   "language": "JavaScript"
+  }
+ ]
+}

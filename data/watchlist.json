@@ -1,89 +1,5 @@
 {
  "repos": {
-  "RX-003/g1-multiline-research": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 804,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "DimitriFourny/vibeOS": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 485,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "VRonGitHub/RustCord": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 514,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "vercel-labs/tui": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 240,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "rinbayconra1977/mit-institute-free-ai-api": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 646,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "manemaidinferno/phoneport-scrcpy-gui": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 162,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "Niko1221/Strata": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 51535,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "Alishahryar1/free-claude-code": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 76929,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "viante-ai/free-face-recognition": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 409,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "nazribenla/jastxmarket": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 140,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "mattpocock/skills": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 340063,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "ChromeDevTools/chrome-devtools-mcp": {
-   "first_seen": "2026-12-05",
-   "until": "2026-12-19",
-   "stars_at_discovery": 60809,
-   "score_at_discovery": 76,
-   "source_at_discovery": "trending"
-  },
   "Infisical/infisical": {
    "first_seen": "2026-12-06",
    "until": "2026-12-20",
@@ -1084,7 +1000,77 @@
    "stars_at_discovery": 113,
    "score_at_discovery": 89,
    "source_at_discovery": "search"
+  },
+  "Leonxlnx/cinetic": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 5875,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "fastrepl/anarlog": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 11309,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "NVIDIA/physicsnemo": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 4240,
+   "score_at_discovery": 98,
+   "source_at_discovery": "trending"
+  },
+  "khanhduytran0/3uFPSync": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 911,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "jonathanmuller/NoModem": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 6496,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "3merillon/mote": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 197,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "emberian/swarmholler": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 1592,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "alesha-pro/weird-silicon": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 477,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "4Guskin4/liveness-challenge-sequence-js": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 71,
+   "score_at_discovery": 87,
+   "source_at_discovery": "ai-trending"
+  },
+  "03AlAmine/active-liveness-challenge-demo": {
+   "first_seen": "2026-12-20",
+   "until": "2027-01-03",
+   "stars_at_discovery": 71,
+   "score_at_discovery": 87,
+   "source_at_discovery": "ai-trending"
   }
  },
- "updated_at": "2026-12-19T10:25:20.005023+00:00"
+ "updated_at": "2026-12-20T10:29:43.207937+00:00"
 }

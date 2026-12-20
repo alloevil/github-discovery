@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T10:26:20.866561",
+ "pool_size": 108,
+ "source_health": {
+  "trending": {
+   "fetched": 14,
+   "parsed": 14,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 3
+  },
+  "search": {
+   "fetched": 71,
+   "parsed": 71,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 5
+  },
+  "hn": {
+   "fetched": 12,
+   "parsed": 12,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 1,
+   "parsed": 1,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 24,
+   "parsed": 24,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 2
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "stars": 5875,
+   "forks": 382,
+   "age_days": 82,
+   "daily_stars": 71.64634146341463,
+   "real_daily_stars": 1359.0,
+   "watchers": 11,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 11309,
+   "forks": 914,
+   "age_days": 741,
+   "daily_stars": 15.261808367071525,
+   "real_daily_stars": 527.0,
+   "watchers": 37,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "language": "Python",
+   "stars": 4240,
+   "forks": 914,
+   "age_days": 1423,
+   "daily_stars": 2.9796205200281096,
+   "real_daily_stars": 317.0,
+   "watchers": 66,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 98,
+    "acceleration": 38,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "khanhduytran0/3uFPSync",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+   "language": "Python",
+   "stars": 911,
+   "forks": 185,
+   "age_days": 1,
+   "daily_stars": 911.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 4,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "language": "C",
+   "stars": 6496,
+   "forks": 796,
+   "age_days": 3,
+   "daily_stars": 2165.3333333333335,
+   "real_daily_stars": 3023.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "AGPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 5,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "3merillon/mote",
+   "url": "https://github.com/3merillon/mote",
+   "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+   "language": "TypeScript",
+   "stars": 197,
+   "forks": 16,
+   "age_days": 1,
+   "daily_stars": 197.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 6,
+   "scores": {
+    "total": 92,
+    "acceleration": 32,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "emberian/swarmholler",
+   "url": "https://github.com/emberian/swarmholler",
+   "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+   "language": "Python",
+   "stars": 1592,
+   "forks": 179,
+   "age_days": 3,
+   "daily_stars": 530.6666666666666,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 11
+   }
+  },
+  {
+   "full_name": "alesha-pro/weird-silicon",
+   "url": "https://github.com/alesha-pro/weird-silicon",
+   "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
+   "language": "Python",
+   "stars": 477,
+   "forks": 68,
+   "age_days": 3,
+   "daily_stars": 159.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 8,
+   "scores": {
+    "total": 90,
+    "acceleration": 30,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "4Guskin4/liveness-challenge-sequence-js",
+   "url": "https://github.com/4Guskin4/liveness-challenge-sequence-js",
+   "description": "Active liveness challenge sequences: generate and verify. Random challenge order and a time limit per step: the part of active liveness that is not computer vision, ready to plug into any detector. FaceOnLive face recognition and liveness across platforms for liveness.",
+   "language": "JavaScript",
+   "stars": 71,
+   "forks": 71,
+   "age_days": 1,
+   "daily_stars": 71.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 8
+   }
+  },
+  {
+   "full_name": "03AlAmine/active-liveness-challenge-demo",
+   "url": "https://github.com/03AlAmine/active-liveness-challenge-demo",
+   "description": "Active liveness challenge sequences: generate and verify (runs in your browser). Random challenge order and a time limit per step: the part of active liveness that is not computer vision, ready to plug into any detector. FaceOnLive face recognition and liveness across platforms for liveness.",
+   "language": "JavaScript",
+   "stars": 71,
+   "forks": 67,
+   "age_days": 1,
+   "daily_stars": 71.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 87,
+    "acceleration": 27,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 8
+   }
+  }
+ ],
+ "repeat": []
+}

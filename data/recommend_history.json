@@ -134,48 +134,6 @@
       ],
       "last_recommended": "2026-12-04T05:36:00.400992+00:00"
     },
-    "aryamandarda/tamserve": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-19T13:55:53.771549+00:00"
-    },
-    "siliconjungle/shapeshift-labs-ink-studio": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-19T13:55:53.773287+00:00"
-    },
-    "erkamyaman/rust-anything": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-19T13:55:53.775008+00:00"
-    },
-    "AnIT012/nihongo": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-19T13:55:53.776684+00:00"
-    },
-    "replit/datacat": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-19T13:55:53.778384+00:00"
-    },
-    "Apakottur/unref": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-19T13:55:53.780076+00:00"
-    },
     "cathrynlavery/diagram-design": {
       "count": 3,
       "scores": [
@@ -2295,7 +2253,77 @@
         89
       ],
       "last_recommended": "2026-12-19T10:20:48.430075+00:00"
+    },
+    "Leonxlnx/cinetic": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-20T10:26:20.849056+00:00"
+    },
+    "fastrepl/anarlog": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-20T10:26:20.850560+00:00"
+    },
+    "NVIDIA/physicsnemo": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2026-12-20T10:26:20.851777+00:00"
+    },
+    "khanhduytran0/3uFPSync": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-20T10:26:20.852946+00:00"
+    },
+    "jonathanmuller/NoModem": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-20T10:26:20.854156+00:00"
+    },
+    "3merillon/mote": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-20T10:26:20.855314+00:00"
+    },
+    "emberian/swarmholler": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-20T10:26:20.860877+00:00"
+    },
+    "alesha-pro/weird-silicon": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-20T10:26:20.862050+00:00"
+    },
+    "4Guskin4/liveness-challenge-sequence-js": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-20T10:26:20.863234+00:00"
+    },
+    "03AlAmine/active-liveness-challenge-demo": {
+      "count": 1,
+      "scores": [
+        87
+      ],
+      "last_recommended": "2026-12-20T10:26:20.864433+00:00"
     }
   },
-  "updated_at": "2026-12-19T10:20:48.430097+00:00"
+  "updated_at": "2026-12-20T10:26:20.864444+00:00"
 }
