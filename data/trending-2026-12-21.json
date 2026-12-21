@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-21",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "affaan-m/ECC",
+   "stars": 326011,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "debpalash/VoiceStudio",
+   "stars": 132410,
+   "language": "Python"
+  },
+  {
+   "full_name": "ZhuLinsen/daily_stock_analysis",
+   "stars": 77865,
+   "language": "Python"
+  },
+  {
+   "full_name": "sickn33/agentic-awesome-skills",
+   "stars": 53203,
+   "language": "Python"
+  },
+  {
+   "full_name": "HKUDS/Vibe-Trading",
+   "stars": 41289,
+   "language": "Python"
+  },
+  {
+   "full_name": "1jehuang/jcode",
+   "stars": 23293,
+   "language": "Rust"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "stars": 12144,
+   "language": "Rust"
+  },
+  {
+   "full_name": "MengTo/Skills",
+   "stars": 11965,
+   "language": "HTML"
+  },
+  {
+   "full_name": "deepseek-ai/3FS",
+   "stars": 11356,
+   "language": "C++"
+  },
+  {
+   "full_name": "NVIDIA/garak",
+   "stars": 11254,
+   "language": "Python"
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 7952,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "google/GNM",
+   "stars": 5498,
+   "language": "Python"
+  },
+  {
+   "full_name": "scenario-labs/skills",
+   "stars": 5386,
+   "language": "Python"
+  },
+  {
+   "full_name": "openhackai/OpenHack",
+   "stars": 3542,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "HuskerMinion/techo5",
+   "stars": 1545,
+   "language": "Go"
+  },
+  {
+   "full_name": "HiveForensics-AI/knolo-core",
+   "stars": 1063,
+   "language": "JavaScript"
+  }
+ ]
+}

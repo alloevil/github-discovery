@@ -199,27 +199,6 @@
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
     },
-    "iamajmeena/neonclipping": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-20T13:38:19.127178+00:00"
-    },
-    "Lemxy/WinRust": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-20T13:38:19.128414+00:00"
-    },
-    "krisgfx9/Wireless-Device-Battery-Monitor": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-20T13:38:19.129637+00:00"
-    },
     "apple-aiml-research/ml-depth-pro-2": {
       "count": 1,
       "scores": [
@@ -2323,7 +2302,77 @@
         87
       ],
       "last_recommended": "2026-12-20T10:26:20.864433+00:00"
+    },
+    "sickn33/agentic-awesome-skills": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-21T12:24:23.917415+00:00"
+    },
+    "google/GNM": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-21T12:24:23.919086+00:00"
+    },
+    "HiveForensics-AI/knolo-core": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-21T12:24:23.920585+00:00"
+    },
+    "HKUDS/Vibe-Trading": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-21T12:24:23.922110+00:00"
+    },
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-21T12:24:23.923584+00:00"
+    },
+    "SandraGilbert/hardhat-vector-database-kit": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-21T12:24:23.925045+00:00"
+    },
+    "debpalash/VoiceStudio": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-21T12:24:23.926513+00:00"
+    },
+    "affaan-m/ECC": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-21T12:24:23.927982+00:00"
+    },
+    "yaojingang/AIChat": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-21T12:24:23.929501+00:00"
+    },
+    "MiaAI-Lab/omp-persistent-mode": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2026-12-21T12:24:23.931111+00:00"
     }
   },
-  "updated_at": "2026-12-20T10:26:20.864444+00:00"
+  "updated_at": "2026-12-21T12:24:23.931129+00:00"
 }

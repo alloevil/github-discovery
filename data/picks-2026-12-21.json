@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:24:27+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "chipsalliance/verible",
+      "url": "https://github.com/chipsalliance/verible",
+      "description": "Verible is a suite of SystemVerilog developer tools, including a parser, style-linter, formatter and language server",
+      "topic": "semi",
+      "language": "C++",
+      "topics": [
+        "analysis",
+        "formatter",
+        "hacktoberfest",
+        "language-server-protocol",
+        "lexer",
+        "linter",
+        "lsp-server",
+        "parser",
+        "productivity",
+        "style-linter",
+        "sv-lrm",
+        "syntax-tree",
+        "systemverilog",
+        "systemverilog-developer",
+        "systemverilog-parser",
+        "verible",
+        "yacc"
+      ],
+      "license": "NOASSERTION",
+      "stars": 1998,
+      "forks": 326,
+      "created_at": "2019-11-07T00:04:47Z",
+      "pushed_at": "2026-12-10T12:36:38Z",
+      "growth": {
+        "since": "2026-12-09",
+        "window_days": 12,
+        "stars_gained": 8,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 56,
+      "verified_at": "2026-12-21T12:24:24+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "splinedrive/kianRiscV",
+      "url": "https://github.com/splinedrive/kianRiscV",
+      "description": "RISC-V XV6/Linux SoC, marchID: 0x2b, 0x34",
+      "topic": "semi",
+      "language": "Verilog",
+      "topics": [
+        "asic",
+        "chipdesign",
+        "cpu",
+        "fpga",
+        "linux",
+        "mmu",
+        "riscv",
+        "rv32ima",
+        "soc",
+        "sv32",
+        "system-on-chip",
+        "systemverilog",
+        "tinytapeout",
+        "verilog",
+        "x11",
+        "xv6"
+      ],
+      "license": "ISC",
+      "stars": 1134,
+      "forks": 81,
+      "created_at": "2021-09-24T11:48:28Z",
+      "pushed_at": "2026-11-24T23:51:29Z",
+      "growth": {
+        "since": "2026-12-09",
+        "window_days": 12,
+        "stars_gained": 4,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 55,
+      "verified_at": "2026-12-21T12:24:24+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "license": "MIT",
+      "stars": 53205,
+      "forks": 7668,
+      "created_at": "2026-01-14T17:48:09Z",
+      "pushed_at": "2026-12-21T12:08:25Z",
+      "growth": {
+        "since": "2026-12-20",
+        "window_days": 1,
+        "stars_gained": 817,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-21T12:24:25+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "license": "Apache-2.0",
+      "stars": 1063,
+      "forks": 348,
+      "created_at": "2025-08-24T20:27:08Z",
+      "pushed_at": "2026-12-21T12:23:54Z",
+      "growth": {
+        "since": "2026-12-20",
+        "window_days": 1,
+        "stars_gained": 482,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-21T12:24:25+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "license": "MIT",
+      "stars": 41290,
+      "forks": 6658,
+      "created_at": "2026-04-01T09:52:20Z",
+      "pushed_at": "2026-12-21T12:13:45Z",
+      "growth": {
+        "since": "2026-12-20",
+        "window_days": 1,
+        "stars_gained": 362,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 85,
+      "verified_at": "2026-12-21T12:24:25+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "SandraGilbert/hardhat-vector-database-kit",
+      "url": "https://github.com/SandraGilbert/hardhat-vector-database-kit",
+      "description": "Production Agent Skills for Hardhat & Vector Database Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "cursor",
+        "hardhat",
+        "vector-database"
+      ],
+      "license": "MIT",
+      "stars": 235,
+      "forks": 0,
+      "created_at": "2026-12-21T10:39:45Z",
+      "pushed_at": "2026-12-21T12:02:59Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 82,
+      "verified_at": "2026-12-21T12:24:26+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "license": "MIT",
+      "stars": 326012,
+      "forks": 47643,
+      "created_at": "2026-01-18T00:51:51Z",
+      "pushed_at": "2026-12-21T12:20:21Z",
+      "growth": {
+        "since": "2026-12-01",
+        "window_days": 20,
+        "stars_gained": 11495,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-21T12:24:26+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "yaojingang/AIChat",
+      "url": "https://github.com/yaojingang/AIChat",
+      "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "aichat",
+        "customer-service",
+        "faq-portal",
+        "fastapi",
+        "live-chat",
+        "nestjs",
+        "pgvector",
+        "rag",
+        "react"
+      ],
+      "license": "MIT",
+      "stars": 153,
+      "forks": 29,
+      "created_at": "2026-12-21T00:41:51Z",
+      "pushed_at": "2026-12-21T10:36:04Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-21T12:24:26+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "balancer7244/pytorch-ml-training-kit",
+      "url": "https://github.com/balancer7244/pytorch-ml-training-kit",
+      "description": "PyTorch Distributed Training, Fine-Tuning & Evaluation Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "cursor",
+        "typescript"
+      ],
+      "license": "MIT",
+      "stars": 235,
+      "forks": 0,
+      "created_at": "2026-12-21T09:41:15Z",
+      "pushed_at": "2026-12-21T12:00:47Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-21T12:24:27+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "Mario1462/sdxl-lora-training-controlnet-pose-video-kit",
+      "url": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit",
+      "description": "Production Agent Skills for Sdxl Lora Training & Controlnet Pose Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "topic": "ai",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "controlnet-pose-vide",
+        "cursor",
+        "sdxl-lora-training"
+      ],
+      "license": "MIT",
+      "stars": 227,
+      "forks": 0,
+      "created_at": "2026-12-21T11:06:13Z",
+      "pushed_at": "2026-12-21T12:11:02Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-21T12:24:27+00:00"
+    }
+  ]
+}

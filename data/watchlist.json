@@ -1,75 +1,5 @@
 {
  "repos": {
-  "Infisical/infisical": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 32322,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "unslothai/unsloth": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 81471,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "thesysdev/openui": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 18814,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "ibelick/skills": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 1108,
-   "score_at_discovery": 99,
-   "source_at_discovery": "search"
-  },
-  "ArnasDon/wacrm": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 3430,
-   "score_at_discovery": 98,
-   "source_at_discovery": "trending"
-  },
-  "bitcoin/bitcoin": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 91468,
-   "score_at_discovery": 97,
-   "source_at_discovery": "trending"
-  },
-  "jundot/omlx": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 24625,
-   "score_at_discovery": 97,
-   "source_at_discovery": "trending"
-  },
-  "weavon/weavon": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 755,
-   "score_at_discovery": 96,
-   "source_at_discovery": "hn"
-  },
-  "openai/mcpfs": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 2260,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "BilibiliSponsorBlock/plugin": {
-   "first_seen": "2026-12-06",
-   "until": "2026-12-20",
-   "stars_at_discovery": 351,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
   "RinDig/icm-architect": {
    "first_seen": "2026-12-07",
    "until": "2026-12-21",
@@ -1070,7 +1000,77 @@
    "stars_at_discovery": 71,
    "score_at_discovery": 87,
    "source_at_discovery": "ai-trending"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 53203,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "google/GNM": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 5498,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "HiveForensics-AI/knolo-core": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 1063,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "HKUDS/Vibe-Trading": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 41289,
+   "score_at_discovery": 95,
+   "source_at_discovery": "trending"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 2117,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "SandraGilbert/hardhat-vector-database-kit": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 232,
+   "score_at_discovery": 92,
+   "source_at_discovery": "ai-trending"
+  },
+  "debpalash/VoiceStudio": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 132410,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "affaan-m/ECC": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 326011,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "yaojingang/AIChat": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 153,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "MiaAI-Lab/omp-persistent-mode": {
+   "first_seen": "2026-12-21",
+   "until": "2027-01-04",
+   "stars_at_discovery": 122,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-20T10:29:43.207937+00:00"
+ "updated_at": "2026-12-21T12:27:54.406509+00:00"
 }
