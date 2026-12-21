@@ -1,0 +1,118 @@
+{
+  "cutoff": "2026-12-21",
+  "horizons": {
+    "1": {
+      "train": {
+        "rows": 10731,
+        "mature": 5504,
+        "coverage_pct": 51.3,
+        "recommended_mature": 919,
+        "eligible_mature": 2248,
+        "recommended_breakout_rate": 2.5,
+        "eligible_breakout_rate": 2.7,
+        "lift": 0.92
+      },
+      "holdout": {
+        "rows": 0,
+        "mature": 0,
+        "coverage_pct": 0,
+        "recommended_mature": 0,
+        "eligible_mature": 0,
+        "recommended_breakout_rate": null,
+        "eligible_breakout_rate": null,
+        "lift": null
+      },
+      "interpretation": "exploratory"
+    },
+    "3": {
+      "train": {
+        "rows": 10731,
+        "mature": 4536,
+        "coverage_pct": 42.3,
+        "recommended_mature": 869,
+        "eligible_mature": 1474,
+        "recommended_breakout_rate": 8.4,
+        "eligible_breakout_rate": 6.6,
+        "lift": 1.26
+      },
+      "holdout": {
+        "rows": 0,
+        "mature": 0,
+        "coverage_pct": 0,
+        "recommended_mature": 0,
+        "eligible_mature": 0,
+        "recommended_breakout_rate": null,
+        "eligible_breakout_rate": null,
+        "lift": null
+      },
+      "interpretation": "exploratory"
+    },
+    "7": {
+      "train": {
+        "rows": 10731,
+        "mature": 3796,
+        "coverage_pct": 35.4,
+        "recommended_mature": 776,
+        "eligible_mature": 1070,
+        "recommended_breakout_rate": 15.6,
+        "eligible_breakout_rate": 8.6,
+        "lift": 1.81
+      },
+      "holdout": {
+        "rows": 0,
+        "mature": 0,
+        "coverage_pct": 0,
+        "recommended_mature": 0,
+        "eligible_mature": 0,
+        "recommended_breakout_rate": null,
+        "eligible_breakout_rate": null,
+        "lift": null
+      },
+      "interpretation": "formal"
+    },
+    "14": {
+      "train": {
+        "rows": 10731,
+        "mature": 1716,
+        "coverage_pct": 16.0,
+        "recommended_mature": 648,
+        "eligible_mature": 915,
+        "recommended_breakout_rate": 22.8,
+        "eligible_breakout_rate": 10.5,
+        "lift": 2.18
+      },
+      "holdout": {
+        "rows": 0,
+        "mature": 0,
+        "coverage_pct": 0,
+        "recommended_mature": 0,
+        "eligible_mature": 0,
+        "recommended_breakout_rate": null,
+        "eligible_breakout_rate": null,
+        "lift": null
+      },
+      "interpretation": "exploratory"
+    }
+  },
+  "train": {
+    "rows": 10731,
+    "mature": 3796,
+    "coverage_pct": 35.4,
+    "recommended_mature": 776,
+    "eligible_mature": 1070,
+    "recommended_breakout_rate": 15.6,
+    "eligible_breakout_rate": 8.6,
+    "lift": 1.81
+  },
+  "holdout": {
+    "rows": 0,
+    "mature": 0,
+    "coverage_pct": 0,
+    "recommended_mature": 0,
+    "eligible_mature": 0,
+    "recommended_breakout_rate": null,
+    "eligible_breakout_rate": null,
+    "lift": null
+  },
+  "status": "not-ready"
+}
