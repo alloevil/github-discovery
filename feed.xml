@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-20T18:00:00Z</updated>
+  <updated>2026-12-21T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</title>
+    <id>https://github.com/sickn33/agentic-awesome-skills#2026-12-21</id>
+    <link rel="alternate" type="text/html" href="https://github.com/sickn33/agentic-awesome-skills"/>
+    <updated>2026-12-21T18:00:00Z</updated>
+    <published>2026-12-21T18:00:00Z</published>
+    <summary>3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+Why: +815/day · Trending · 5.2x accelerating
+Score: 100/100 | Language: Python | ⭐ 53205 (+815.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>google/GNM — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</title>
+    <id>https://github.com/google/GNM#2026-12-21</id>
+    <link rel="alternate" type="text/html" href="https://github.com/google/GNM"/>
+    <updated>2026-12-21T18:00:00Z</updated>
+    <published>2026-12-21T18:00:00Z</published>
+    <summary>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+Why: +2045/day · Trending · 101.2x accelerating
+Score: 100/100 | Language: Python | ⭐ 5498 (+2045.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</title>
+    <id>https://github.com/HiveForensics-AI/knolo-core#2026-12-21</id>
+    <link rel="alternate" type="text/html" href="https://github.com/HiveForensics-AI/knolo-core"/>
+    <updated>2026-12-21T18:00:00Z</updated>
+    <published>2026-12-21T18:00:00Z</published>
+    <summary>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+
+Why: +482/day · Trending · 219.0x accelerating
+Score: 100/100 | Language: JavaScript | ⭐ 1063 (+482.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>HKUDS/Vibe-Trading — &quot;Vibe-Trading: Your Personal Trading Agent&quot;</title>
+    <id>https://github.com/HKUDS/Vibe-Trading#2026-12-21</id>
+    <link rel="alternate" type="text/html" href="https://github.com/HKUDS/Vibe-Trading"/>
+    <updated>2026-12-21T18:00:00Z</updated>
+    <published>2026-12-21T18:00:00Z</published>
+    <summary>&quot;Vibe-Trading: Your Personal Trading Agent&quot;
+
+Why: +361/day · Trending · 2.3x accelerating
+Score: 95/100 | Language: Python | ⭐ 41290 (+361.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides</title>
+    <id>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release#2026-12-21</id>
+    <link rel="alternate" type="text/html" href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"/>
+    <updated>2026-12-21T18:00:00Z</updated>
+    <published>2026-12-21T18:00:00Z</published>
+    <summary>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides
+
+Why: +529/day · Search
+Score: 94/100 | Language: C++ | ⭐ 2117 (+529.2/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>Leonxlnx/cinetic — Cinematic launch films and motion design from code, directed by your coding agent.</title>
     <id>https://github.com/Leonxlnx/cinetic#2026-12-20</id>
@@ -800,60 +855,5 @@ Score: 100/100 | Language: JavaScript | ⭐ 32631 (+588.0/day) | Source: trendin
 
 Why: +746/day · Search
 Score: 96/100 | Language: Python | ⭐ 746 (+746.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>RinDig/icm-architect — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</title>
-    <id>https://github.com/RinDig/icm-architect#2026-12-07</id>
-    <link rel="alternate" type="text/html" href="https://github.com/RinDig/icm-architect"/>
-    <updated>2026-12-07T18:00:00Z</updated>
-    <published>2026-12-07T18:00:00Z</published>
-    <summary>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-Why: +1524/day · Trending · 26.2x accelerating
-Score: 100/100 | Language: Python | ⭐ 8256 (+1524.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>xikhar/pixelcore — An Agent Skill for making pixel art games and animations</title>
-    <id>https://github.com/xikhar/pixelcore#2026-12-07</id>
-    <link rel="alternate" type="text/html" href="https://github.com/xikhar/pixelcore"/>
-    <updated>2026-12-07T18:00:00Z</updated>
-    <published>2026-12-07T18:00:00Z</published>
-    <summary>An Agent Skill for making pixel art games and animations
-
-Why: +456/day · Search
-Score: 96/100 | Language: JavaScript | ⭐ 1367 (+455.7/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4</title>
-    <id>https://github.com/google-deepmind/formal-papers#2026-12-07</id>
-    <link rel="alternate" type="text/html" href="https://github.com/google-deepmind/formal-papers"/>
-    <updated>2026-12-07T18:00:00Z</updated>
-    <published>2026-12-07T18:00:00Z</published>
-    <summary>Open collection of machine-checked mathematical and computer science formalizations in Lean 4
-
-Why: +602/day · Search
-Score: 96/100 | Language: Lean | ⭐ 1205 (+602.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</title>
-    <id>https://github.com/atomsprout/vphone-windows#2026-12-07</id>
-    <link rel="alternate" type="text/html" href="https://github.com/atomsprout/vphone-windows"/>
-    <updated>2026-12-07T18:00:00Z</updated>
-    <published>2026-12-07T18:00:00Z</published>
-    <summary>Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
-
-Why: +829/day · Search
-Score: 96/100 | Language: PowerShell | ⭐ 829 (+829.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver</title>
-    <id>https://github.com/nvdriver/nvdriver-windows#2026-12-07</id>
-    <link rel="alternate" type="text/html" href="https://github.com/nvdriver/nvdriver-windows"/>
-    <updated>2026-12-07T18:00:00Z</updated>
-    <published>2026-12-07T18:00:00Z</published>
-    <summary>The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver
-
-Why: +367/day · Search · 2.4x accelerating
-Score: 95/100 | Language: Rust | ⭐ 623 (+367.0/day) | Source: search</summary>
   </entry>
 </feed>
