@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-22",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "twbs/bootstrap",
+   "stars": 175249,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 166717,
+   "language": "Python"
+  },
+  {
+   "full_name": "earendil-works/pi",
+   "stars": 128293,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "stars": 100324,
+   "language": "Python"
+  },
+  {
+   "full_name": "vitejs/vite",
+   "stars": 84650,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "stars": 59818,
+   "language": "Go"
+  },
+  {
+   "full_name": "sickn33/agentic-awesome-skills",
+   "stars": 53981,
+   "language": "Python"
+  },
+  {
+   "full_name": "HKUDS/Vibe-Trading",
+   "stars": 42100,
+   "language": "Python"
+  },
+  {
+   "full_name": "google-research/harness2",
+   "stars": 31970,
+   "language": "Python"
+  },
+  {
+   "full_name": "google/skills",
+   "stars": 26530,
+   "language": "Python"
+  },
+  {
+   "full_name": "1jehuang/jcode",
+   "stars": 23609,
+   "language": "Rust"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "stars": 12920,
+   "language": "Rust"
+  },
+  {
+   "full_name": "MengTo/Skills",
+   "stars": 12862,
+   "language": "HTML"
+  },
+  {
+   "full_name": "NVIDIA/garak",
+   "stars": 12245,
+   "language": "Python"
+  },
+  {
+   "full_name": "deepseek-ai/3FS",
+   "stars": 11906,
+   "language": "C++"
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 9818,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "google/GNM",
+   "stars": 7676,
+   "language": "Python"
+  },
+  {
+   "full_name": "Jakubantalik/transitions.dev",
+   "stars": 7225,
+   "language": "HTML"
+  },
+  {
+   "full_name": "NVIDIA/NOCA",
+   "stars": 7189,
+   "language": "Python"
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 6967,
+   "language": "Python"
+  },
+  {
+   "full_name": "openhackai/OpenHack",
+   "stars": 4592,
+   "language": "TypeScript"
+  }
+ ]
+}

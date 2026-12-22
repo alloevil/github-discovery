@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-21T18:00:00Z</updated>
+  <updated>2026-12-22T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>deepseek-ai/3FS —  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. </title>
+    <id>https://github.com/deepseek-ai/3FS#2026-12-22</id>
+    <link rel="alternate" type="text/html" href="https://github.com/deepseek-ai/3FS"/>
+    <updated>2026-12-22T18:00:00Z</updated>
+    <published>2026-12-22T18:00:00Z</published>
+    <summary> A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
+
+Why: +550/day · Trending · 30.6x accelerating
+Score: 100/100 | Language: C++ | ⭐ 11906 (+550.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA/garak — the LLM vulnerability scanner</title>
+    <id>https://github.com/NVIDIA/garak#2026-12-22</id>
+    <link rel="alternate" type="text/html" href="https://github.com/NVIDIA/garak"/>
+    <updated>2026-12-22T18:00:00Z</updated>
+    <published>2026-12-22T18:00:00Z</published>
+    <summary>the LLM vulnerability scanner
+
+Why: +991/day · Trending · 106.9x accelerating
+Score: 100/100 | Language: Python | ⭐ 12245 (+991.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>openhackai/OpenHack — The #1 Open Source Pentest Harness</title>
+    <id>https://github.com/openhackai/OpenHack#2026-12-22</id>
+    <link rel="alternate" type="text/html" href="https://github.com/openhackai/OpenHack"/>
+    <updated>2026-12-22T18:00:00Z</updated>
+    <published>2026-12-22T18:00:00Z</published>
+    <summary>The #1 Open Source Pentest Harness
+
+Why: +1050/day · Trending · 48.7x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 4592 (+1050.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>MengTo/Skills — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</title>
+    <id>https://github.com/MengTo/Skills#2026-12-22</id>
+    <link rel="alternate" type="text/html" href="https://github.com/MengTo/Skills"/>
+    <updated>2026-12-22T18:00:00Z</updated>
+    <published>2026-12-22T18:00:00Z</published>
+    <summary>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+
+Why: +897/day · Trending · 22.5x accelerating
+Score: 100/100 | Language: HTML | ⭐ 12862 (+897.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>1jehuang/jcode — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</title>
+    <id>https://github.com/1jehuang/jcode#2026-12-22</id>
+    <link rel="alternate" type="text/html" href="https://github.com/1jehuang/jcode"/>
+    <updated>2026-12-22T18:00:00Z</updated>
+    <published>2026-12-22T18:00:00Z</published>
+    <summary>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+Why: +316/day · Trending · 4.7x accelerating
+Score: 98/100 | Language: Rust | ⭐ 23609 (+316.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</title>
     <id>https://github.com/sickn33/agentic-awesome-skills#2026-12-21</id>
@@ -800,60 +855,5 @@ Score: 95/100 | Language: Go | ⭐ 26344 (+176.0/day) | Source: trending</summar
 
 Why: +388/day · Search
 Score: 95/100 | Language: Python | ⭐ 388 (+388.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>magnitudedev/magnitude — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</title>
-    <id>https://github.com/magnitudedev/magnitude#2026-12-08</id>
-    <link rel="alternate" type="text/html" href="https://github.com/magnitudedev/magnitude"/>
-    <updated>2026-12-08T18:00:00Z</updated>
-    <published>2026-12-08T18:00:00Z</published>
-    <summary>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-
-Why: +1311/day · Trending · 18.5x accelerating
-Score: 100/100 | Language: Rust | ⭐ 12686 (+1311.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team</title>
-    <id>https://github.com/BitterSecurity/Decepticon#2026-12-08</id>
-    <link rel="alternate" type="text/html" href="https://github.com/BitterSecurity/Decepticon"/>
-    <updated>2026-12-08T18:00:00Z</updated>
-    <published>2026-12-08T18:00:00Z</published>
-    <summary>Autonomous Hacking Agent for Red Team
-
-Why: +680/day · Trending · 41.5x accelerating
-Score: 100/100 | Language: Python | ⭐ 9019 (+680.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell</title>
-    <id>https://github.com/jesdga95/basalt#2026-12-08</id>
-    <link rel="alternate" type="text/html" href="https://github.com/jesdga95/basalt"/>
-    <updated>2026-12-08T18:00:00Z</updated>
-    <published>2026-12-08T18:00:00Z</published>
-    <summary>Local inference engine optimized for NVIDIA Blackwell
-
-Why: +573/day · Trending · 8.0x accelerating
-Score: 100/100 | Language: C++ | ⭐ 4455 (+573.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>jackwener/OpenCLI — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</title>
-    <id>https://github.com/jackwener/OpenCLI#2026-12-08</id>
-    <link rel="alternate" type="text/html" href="https://github.com/jackwener/OpenCLI"/>
-    <updated>2026-12-08T18:00:00Z</updated>
-    <published>2026-12-08T18:00:00Z</published>
-    <summary>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-Why: +588/day · Trending · 4.8x accelerating
-Score: 100/100 | Language: JavaScript | ⭐ 32631 (+588.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.</title>
-    <id>https://github.com/shengshu-ai/Vidu-S3#2026-12-08</id>
-    <link rel="alternate" type="text/html" href="https://github.com/shengshu-ai/Vidu-S3"/>
-    <updated>2026-12-08T18:00:00Z</updated>
-    <published>2026-12-08T18:00:00Z</published>
-    <summary>The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
-
-Why: +746/day · Search
-Score: 96/100 | Language: Python | ⭐ 746 (+746.0/day) | Source: search</summary>
   </entry>
 </feed>

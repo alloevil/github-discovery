@@ -199,76 +199,6 @@
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
     },
-    "apple-aiml-research/ml-depth-pro-2": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-21T13:02:27.246419+00:00"
-    },
-    "danielwh2/sprite-stacking": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-21T13:02:27.248643+00:00"
-    },
-    "hatsunemiku-ai/google-one-tools": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-21T13:02:27.250671+00:00"
-    },
-    "nearviral-bit/distant-horizons-minecraft-visibility-workspace": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-21T13:02:27.252710+00:00"
-    },
-    "MSNightmare/FastUnlock": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-21T13:02:27.254804+00:00"
-    },
-    "INK-Q/agy-fast": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-21T13:02:27.256827+00:00"
-    },
-    "tweak-for-me/impulse": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-21T13:02:27.258860+00:00"
-    },
-    "AI4XE/ai4ai": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-11-21T13:02:27.260912+00:00"
-    },
-    "nilbuild/stick-scene": {
-      "count": 1,
-      "scores": [
-        86
-      ],
-      "last_recommended": "2026-11-21T13:02:27.262930+00:00"
-    },
-    "thenukawijekoon51-blip/movavi-video-editor": {
-      "count": 1,
-      "scores": [
-        85
-      ],
-      "last_recommended": "2026-11-21T13:02:27.265038+00:00"
-    },
     "diggerhq/opencomputer": {
       "count": 1,
       "scores": [
@@ -2372,7 +2302,77 @@
         89
       ],
       "last_recommended": "2026-12-21T12:24:23.931111+00:00"
+    },
+    "deepseek-ai/3FS": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-22T12:07:55.749656+00:00"
+    },
+    "NVIDIA/garak": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-22T12:07:55.752139+00:00"
+    },
+    "openhackai/OpenHack": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-22T12:07:55.754341+00:00"
+    },
+    "MengTo/Skills": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-22T12:07:55.756544+00:00"
+    },
+    "1jehuang/jcode": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2026-12-22T12:07:55.758752+00:00"
+    },
+    "RitOnchain/opentick": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-22T12:07:55.760905+00:00"
+    },
+    "qybaihe/skyphone": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-22T12:07:55.763065+00:00"
+    },
+    "miolini/iron5g": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-22T12:07:55.765217+00:00"
+    },
+    "HeroesLament/newmodem": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-22T12:07:55.767348+00:00"
+    },
+    "binkljinokef/rea": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-22T12:07:55.769543+00:00"
     }
   },
-  "updated_at": "2026-12-21T12:24:23.931129+00:00"
+  "updated_at": "2026-12-22T12:07:55.769570+00:00"
 }
