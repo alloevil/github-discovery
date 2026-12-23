@@ -3,104 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "twbs/bootstrap",
-   "stars": 175535,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 167924,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "earendil-works/pi",
-   "stars": 128778,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "hacksider/Deep-Live-Cam",
-   "stars": 101154,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "vitejs/vite",
-   "stars": 84919,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "alibaba/open-code-review",
-   "stars": 60207,
-   "language": "Go"
-  },
-  {
-   "full_name": "sickn33/agentic-awesome-skills",
-   "stars": 54507,
-   "language": "Python"
-  },
-  {
-   "full_name": "HKUDS/Vibe-Trading",
-   "stars": 42817,
-   "language": "Python"
-  },
-  {
-   "full_name": "google-research/harness2",
-   "stars": 32784,
-   "language": "Python"
-  },
-  {
-   "full_name": "google/skills",
-   "stars": 26960,
-   "language": "Python"
-  },
-  {
-   "full_name": "1jehuang/jcode",
-   "stars": 23857,
-   "language": "Rust"
-  },
-  {
-   "full_name": "fastrepl/anarlog",
-   "stars": 13539,
-   "language": "Rust"
-  },
-  {
-   "full_name": "MengTo/Skills",
-   "stars": 13407,
-   "language": "HTML"
-  },
-  {
-   "full_name": "NVIDIA/garak",
-   "stars": 12734,
-   "language": "Python"
-  },
-  {
-   "full_name": "deepseek-ai/3FS",
-   "stars": 12386,
-   "language": "C++"
-  },
-  {
-   "full_name": "Leonxlnx/cinetic",
-   "stars": 11071,
-   "language": "TypeScript"
-  },
-  {
-   "full_name": "NVIDIA/NOCA",
-   "stars": 10062,
-   "language": "Python"
-  },
-  {
-   "full_name": "google/GNM",
-   "stars": 8680,
-   "language": "Python"
-  },
-  {
-   "full_name": "Jakubantalik/transitions.dev",
-   "stars": 7698,
-   "language": "HTML"
-  },
-  {
-   "full_name": "openhackai/OpenHack",
-   "stars": 5400,
-   "language": "TypeScript"
   }
  ]
 }
