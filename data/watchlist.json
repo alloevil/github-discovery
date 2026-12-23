@@ -1,75 +1,5 @@
 {
  "repos": {
-  "magnitudedev/magnitude": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 12686,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "BitterSecurity/Decepticon": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 9019,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "jesdga95/basalt": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 4455,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "jackwener/OpenCLI": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 32631,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "shengshu-ai/Vidu-S3": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 746,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "andrewyng/openworker": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 22066,
-   "score_at_discovery": 95,
-   "source_at_discovery": "trending"
-  },
-  "VoiceStudio-Labs/VoiceStudio": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 401,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "DominikScholz/walzer": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 298,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "QwinkleTee/fastsh": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 672,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "chengqing198-lang/paper-ai-detector": {
-   "first_seen": "2026-12-08",
-   "until": "2026-12-22",
-   "stars_at_discovery": 258,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
   "ruvnet/ruflo": {
    "first_seen": "2026-12-09",
    "until": "2026-12-23",
@@ -1070,7 +1000,84 @@
    "stars_at_discovery": 394,
    "score_at_discovery": 90,
    "source_at_discovery": "search"
+  },
+  "NVIDIA/NOCA": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 10062,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "Jakubantalik/transitions.dev": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 7698,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "hacksider/Deep-Live-Cam": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 101154,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "google/skills": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 26960,
+   "score_at_discovery": 99,
+   "source_at_discovery": "trending"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 167924,
+   "score_at_discovery": 99,
+   "source_at_discovery": "trending"
+  },
+  "twbs/bootstrap": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 175535,
+   "score_at_discovery": 97,
+   "source_at_discovery": "trending"
+  },
+  "vitejs/vite": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 84919,
+   "score_at_discovery": 97,
+   "source_at_discovery": "trending"
+  },
+  "whstudio123/ChipCell": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 1014,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "earendil-works/pi": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 128778,
+   "score_at_discovery": 94,
+   "source_at_discovery": "trending"
+  },
+  "soci-art/3uFPSync-iOS": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 965,
+   "score_at_discovery": 94,
+   "source_at_discovery": "search"
+  },
+  "chenwei810/Semiconductor_Manufacturing_Introduction": {
+   "first_seen": "2026-12-23",
+   "until": "2027-01-06",
+   "stars_at_discovery": 1477,
+   "score_at_discovery": 54,
+   "source_at_discovery": "ai-trending"
   }
  },
- "updated_at": "2026-12-22T12:11:33.745288+00:00"
+ "updated_at": "2026-12-23T11:54:51.565542+00:00"
 }

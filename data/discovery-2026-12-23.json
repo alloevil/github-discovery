@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:51:56.446120",
+ "pool_size": 124,
+ "source_health": {
+  "trending": {
+   "fetched": 20,
+   "parsed": 20,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 8
+  },
+  "search": {
+   "fetched": 68,
+   "parsed": 68,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 2
+  },
+  "hn": {
+   "fetched": 12,
+   "parsed": 12,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "rising": {
+   "fetched": 2,
+   "parsed": 2,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  },
+  "ai-trending": {
+   "fetched": 40,
+   "parsed": 40,
+   "rejected": 0,
+   "deduplicated": 6,
+   "recommended": 2
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "language": "Python",
+   "stars": 10062,
+   "forks": 848,
+   "age_days": 154,
+   "daily_stars": 65.33766233766234,
+   "real_daily_stars": 2873.0,
+   "watchers": 36,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "language": "HTML",
+   "stars": 7698,
+   "forks": 362,
+   "age_days": 245,
+   "daily_stars": 31.420408163265307,
+   "real_daily_stars": 473.0,
+   "watchers": 17,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "description": "real time face swap and one-click video deepfake with only a single image",
+   "language": "Python",
+   "stars": 101154,
+   "forks": 14786,
+   "age_days": 1185,
+   "daily_stars": 85.3620253164557,
+   "real_daily_stars": 830.0,
+   "watchers": 573,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "AGPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 13
+   }
+  },
+  {
+   "full_name": "google/skills",
+   "url": "https://github.com/google/skills",
+   "description": "Agent Skills for Google products and technologies",
+   "language": "Python",
+   "stars": 26960,
+   "forks": 2248,
+   "age_days": 266,
+   "daily_stars": 101.35338345864662,
+   "real_daily_stars": 430.0,
+   "watchers": 166,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 99,
+    "acceleration": 39,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars": 167924,
+   "forks": 17555,
+   "age_days": 388,
+   "daily_stars": 432.7938144329897,
+   "real_daily_stars": 1207.0,
+   "watchers": 629,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 5,
+   "scores": {
+    "total": 99,
+    "acceleration": 39,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "twbs/bootstrap",
+   "url": "https://github.com/twbs/bootstrap",
+   "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "language": "JavaScript",
+   "stars": 175535,
+   "forks": 78590,
+   "age_days": 5625,
+   "daily_stars": 31.206222222222223,
+   "real_daily_stars": 286.0,
+   "watchers": 6593,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 97,
+    "acceleration": 37,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "vitejs/vite",
+   "url": "https://github.com/vitejs/vite",
+   "description": "Next generation frontend tooling. It's fast!",
+   "language": "TypeScript",
+   "stars": 84919,
+   "forks": 9343,
+   "age_days": 2437,
+   "daily_stars": 34.84571194091096,
+   "real_daily_stars": 269.0,
+   "watchers": 647,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 7,
+   "scores": {
+    "total": 97,
+    "acceleration": 37,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "whstudio123/ChipCell",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "language": "C",
+   "stars": 1014,
+   "forks": 199,
+   "age_days": 2,
+   "daily_stars": 507.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 8,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "language": "TypeScript",
+   "stars": 128778,
+   "forks": 16738,
+   "age_days": 500,
+   "daily_stars": 257.556,
+   "real_daily_stars": 485.0,
+   "watchers": 362,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 9,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "soci-art/3uFPSync-iOS",
+   "url": "https://github.com/soci-art/3uFPSync-iOS",
+   "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+   "language": "Swift",
+   "stars": 965,
+   "forks": 116,
+   "age_days": 3,
+   "daily_stars": 321.6666666666667,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 10,
+   "scores": {
+    "total": 94,
+    "acceleration": 34,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  }
+ ],
+ "repeat": [
+  {
+   "full_name": "mytechnotalent/Reverse-Engineering",
+   "url": "https://github.com/mytechnotalent/Reverse-Engineering",
+   "description": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
+   "language": "Assembly",
+   "stars": 15421,
+   "forks": 1444,
+   "age_days": 2503,
+   "daily_stars": 6.16100679184978,
+   "real_daily_stars": 7.0,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "Apache-2.0",
+   "rank": 1,
+   "scores": {
+    "total": 61,
+    "acceleration": 11,
+    "quality": 20,
+    "antispam": 30,
+    "rank_in_pool": 71,
+    "pool_size": 124,
+    "top_pct": 57.3
+   }
+  },
+  {
+   "full_name": "chenwei810/Semiconductor_Manufacturing_Introduction",
+   "url": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+   "description": "Introduction to Semiconductor Manufacturing",
+   "language": "Python",
+   "stars": 1477,
+   "forks": 150,
+   "age_days": 73,
+   "daily_stars": 20.232876712328768,
+   "real_daily_stars": 1.3333333333333333,
+   "watchers": 0,
+   "source": "ai-trending",
+   "sources": [
+    "ai-trending"
+   ],
+   "license": "NOASSERTION",
+   "rank": 2,
+   "scores": {
+    "total": 54,
+    "acceleration": 4,
+    "quality": 20,
+    "antispam": 30,
+    "rank_in_pool": 97,
+    "pool_size": 124,
+    "top_pct": 78.2
+   }
+  }
+ ]
+}

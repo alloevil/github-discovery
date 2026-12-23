@@ -41,27 +41,29 @@
       "last_recommended": "2026-12-16T00:46:51.947066+00:00"
     },
     "chenwei810/Semiconductor_Manufacturing_Introduction": {
-      "count": 6,
+      "count": 7,
       "scores": [
         94,
         58,
         58,
         55,
         57,
-        50
+        50,
+        54
       ],
-      "last_recommended": "2026-12-11T02:01:09.713658+00:00"
+      "last_recommended": "2026-12-23T11:51:56.443694+00:00"
     },
     "mytechnotalent/Reverse-Engineering": {
-      "count": 5,
+      "count": 6,
       "scores": [
         86,
         65,
         60,
         59,
-        59
+        59,
+        61
       ],
-      "last_recommended": "2026-12-11T02:01:09.711585+00:00"
+      "last_recommended": "2026-12-23T11:51:56.442214+00:00"
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "count": 2,
@@ -198,76 +200,6 @@
         92
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
-    },
-    "diggerhq/opencomputer": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-11-22T12:53:24.773104+00:00"
-    },
-    "EL4CTEO/fast-anything": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-22T12:53:24.775380+00:00"
-    },
-    "sybil-solutions/skill-distill": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-22T12:53:24.777479+00:00"
-    },
-    "w01fb0ss/PiBot": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-22T12:53:24.779495+00:00"
-    },
-    "sohzm/winedroid": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-22T12:53:24.781855+00:00"
-    },
-    "leanprover-community/riemann-hypothesis": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-22T12:53:24.783889+00:00"
-    },
-    "m1guelpf/Exo": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-22T12:53:24.785928+00:00"
-    },
-    "dev-bad/arc-raiders-norvena": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-22T12:53:24.788192+00:00"
-    },
-    "Moyaking/rust-norvella": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-22T12:53:24.790231+00:00"
-    },
-    "veddeshmukh09-boop/skyrim-community-shaders-visual-workbench": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-22T12:53:24.792257+00:00"
     },
     "AFK-surf/xnulinux": {
       "count": 1,
@@ -2372,7 +2304,77 @@
         90
       ],
       "last_recommended": "2026-12-22T12:07:55.769543+00:00"
+    },
+    "NVIDIA/NOCA": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-23T11:51:56.427927+00:00"
+    },
+    "Jakubantalik/transitions.dev": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-23T11:51:56.429437+00:00"
+    },
+    "hacksider/Deep-Live-Cam": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-23T11:51:56.430904+00:00"
+    },
+    "google/skills": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-23T11:51:56.432311+00:00"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-23T11:51:56.433768+00:00"
+    },
+    "twbs/bootstrap": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-23T11:51:56.435137+00:00"
+    },
+    "vitejs/vite": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-23T11:51:56.436524+00:00"
+    },
+    "whstudio123/ChipCell": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-23T11:51:56.437957+00:00"
+    },
+    "earendil-works/pi": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-23T11:51:56.439317+00:00"
+    },
+    "soci-art/3uFPSync-iOS": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-23T11:51:56.440821+00:00"
     }
   },
-  "updated_at": "2026-12-22T12:07:55.769570+00:00"
+  "updated_at": "2026-12-23T11:51:56.443711+00:00"
 }
