@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:58:47+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 1,
+  "semi_min_met": false,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "aidenybai/tla-ts",
+      "url": "https://github.com/aidenybai/tla-ts",
+      "description": "Formally verified TypeScript",
+      "topic": "semi",
+      "language": "TLA",
+      "topics": [
+        "formal-verification",
+        "tlaplus",
+        "typescript"
+      ],
+      "license": "NOASSERTION",
+      "stars": 1544,
+      "forks": 44,
+      "created_at": "2026-10-26T08:07:52Z",
+      "pushed_at": "2026-12-24T11:54:45Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 66,
+      "verified_at": "2026-12-24T11:58:44+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "topic": "ai",
+      "language": "Swift",
+      "topics": [],
+      "license": "MIT",
+      "stars": 2390,
+      "forks": 139,
+      "created_at": "2026-12-19T22:45:06Z",
+      "pushed_at": "2026-12-24T10:34:30Z",
+      "growth": {
+        "since": "2026-12-23",
+        "window_days": 1,
+        "stars_gained": 1666,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 89,
+      "verified_at": "2026-12-24T11:58:45+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrax",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors",
+        "speculative-decoding"
+      ],
+      "license": "MIT",
+      "stars": 553,
+      "forks": 28,
+      "created_at": "2026-12-22T23:17:36Z",
+      "pushed_at": "2026-12-23T19:35:01Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search",
+          "hn",
+          "ai-trending"
+        ],
+        "hn_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "hn_score": 322,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 86,
+      "verified_at": "2026-12-24T11:58:45+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "stars": 9280,
+      "forks": 887,
+      "created_at": "2025-12-23T14:04:45Z",
+      "pushed_at": "2026-12-23T04:26:08Z",
+      "growth": {
+        "since": "2026-12-22",
+        "window_days": 2,
+        "stars_gained": 2313,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 85,
+      "verified_at": "2026-12-24T11:58:45+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "description": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "deepseek-harness",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
+      ],
+      "license": "NOASSERTION",
+      "stars": 254,
+      "forks": 8,
+      "created_at": "2026-12-23T22:15:44Z",
+      "pushed_at": "2026-12-23T23:24:48Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 83,
+      "verified_at": "2026-12-24T11:58:46+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "topic": "ai",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "license": "Apache-2.0",
+      "stars": 60630,
+      "forks": 4690,
+      "created_at": "2026-05-18T02:16:36Z",
+      "pushed_at": "2026-12-24T10:52:08Z",
+      "growth": {
+        "since": "2026-12-23",
+        "window_days": 1,
+        "stars_gained": 423,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 82,
+      "verified_at": "2026-12-24T11:58:46+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "context-dot-dev/slopsans",
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "",
+      "stars": 533,
+      "forks": 14,
+      "created_at": "2026-12-22T22:20:32Z",
+      "pushed_at": "2026-12-23T23:18:39Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 81,
+      "verified_at": "2026-12-24T11:58:46+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "license": "NOASSERTION",
+      "stars": 186,
+      "forks": 10,
+      "created_at": "2026-12-23T22:16:27Z",
+      "pushed_at": "2026-12-23T23:25:00Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 81,
+      "verified_at": "2026-12-24T11:58:47+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "license": "MIT",
+      "stars": 209692,
+      "forks": 13614,
+      "created_at": "2026-03-17T03:28:57Z",
+      "pushed_at": "2026-12-24T11:58:40Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-24T11:58:47+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 2519,
+      "forks": 2,
+      "created_at": "2026-12-18T15:11:56Z",
+      "pushed_at": "2026-12-20T15:33:54Z",
+      "growth": {
+        "since": "2026-12-23",
+        "window_days": 1,
+        "stars_gained": 1635,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-24T11:58:47+00:00"
+    }
+  ]
+}

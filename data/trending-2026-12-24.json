@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-24",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "anthropics/skills",
+   "stars": 211517,
+   "language": "Python"
+  },
+  {
+   "full_name": "stablyai/orca",
+   "stars": 209688,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "f/prompts.chat",
+   "stars": 180770,
+   "language": "MDX"
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 169154,
+   "language": "Python"
+  },
+  {
+   "full_name": "earendil-works/pi",
+   "stars": 129176,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "pingdotgg/t3code",
+   "stars": 110346,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "stars": 101587,
+   "language": "Python"
+  },
+  {
+   "full_name": "BerriAI/litellm",
+   "stars": 65663,
+   "language": "Python"
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "stars": 60630,
+   "language": "Go"
+  },
+  {
+   "full_name": "google/skills",
+   "stars": 27222,
+   "language": "Python"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "stars": 13911,
+   "language": "Rust"
+  },
+  {
+   "full_name": "NVIDIA/NOCA",
+   "stars": 11698,
+   "language": "Python"
+  },
+  {
+   "full_name": "pydantic/monty",
+   "stars": 9734,
+   "language": "Rust"
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 9278,
+   "language": "Python"
+  },
+  {
+   "full_name": "google-gemini/demolab",
+   "stars": 8933,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "anthropics/sandbox-runtime",
+   "stars": 8101,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "x119/OpenIHU",
+   "stars": 169,
+   "language": "Python"
+  }
+ ]
+}

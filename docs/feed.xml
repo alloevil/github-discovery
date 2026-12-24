@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-23T18:00:00Z</updated>
+  <updated>2026-12-24T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>Sujalx77/Rustyrar — Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2</title>
+    <id>https://github.com/Sujalx77/Rustyrar#2026-12-24</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Sujalx77/Rustyrar"/>
+    <updated>2026-12-24T18:00:00Z</updated>
+    <published>2026-12-24T18:00:00Z</published>
+    <summary>Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2
+
+Why: +517/day · Search · 3.0x accelerating
+Score: 100/100 | Language: Rust | ⭐ 699 (+517.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.</title>
+    <id>https://github.com/PycKamil/skyfall#2026-12-24</id>
+    <link rel="alternate" type="text/html" href="https://github.com/PycKamil/skyfall"/>
+    <updated>2026-12-24T18:00:00Z</updated>
+    <published>2026-12-24T18:00:00Z</published>
+    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+
+Why: +1665/day · Search · 2.8x accelerating
+Score: 99/100 | Language: Swift | ⭐ 2390 (+1665.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM</title>
+    <id>https://github.com/erfanzar/inferrax#2026-12-24</id>
+    <link rel="alternate" type="text/html" href="https://github.com/erfanzar/inferrax"/>
+    <updated>2026-12-24T18:00:00Z</updated>
+    <published>2026-12-24T18:00:00Z</published>
+    <summary>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
+
+Why: +552/day · Search+HN+AI/ML
+Score: 96/100 | Language: Rust | ⭐ 553 (+552.0/day) | Source: search + hn + ai-trending</summary>
+  </entry>
+  <entry>
+    <title>kalil0321/reverse-api-engineer — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</title>
+    <id>https://github.com/kalil0321/reverse-api-engineer#2026-12-24</id>
+    <link rel="alternate" type="text/html" href="https://github.com/kalil0321/reverse-api-engineer"/>
+    <updated>2026-12-24T18:00:00Z</updated>
+    <published>2026-12-24T18:00:00Z</published>
+    <summary>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+Why: +1156/day · Trending · 45.4x accelerating
+Score: 95/100 | Language: Python | ⭐ 9280 (+1155.5/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>storytold/boxcraft — A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.</title>
+    <id>https://github.com/storytold/boxcraft#2026-12-24</id>
+    <link rel="alternate" type="text/html" href="https://github.com/storytold/boxcraft"/>
+    <updated>2026-12-24T18:00:00Z</updated>
+    <published>2026-12-24T18:00:00Z</published>
+    <summary>A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.
+
+Why: +210/day · Search · 2.8x accelerating
+Score: 95/100 | Language: Rust | ⭐ 374 (+210.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</title>
     <id>https://github.com/NVIDIA/NOCA#2026-12-23</id>
@@ -822,60 +877,5 @@ Score: 59/100 | Language: Assembly | ⭐ 15352 (+5.5/day) | Source: ai-trending<
 
 Why: +0.0/day · AI/ML
 Score: 50/100 | Language: Python | ⭐ 1457 (+0.0/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>langbot-app/LangBot — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</title>
-    <id>https://github.com/langbot-app/LangBot#2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://github.com/langbot-app/LangBot"/>
-    <updated>2026-12-10T18:00:00Z</updated>
-    <published>2026-12-10T18:00:00Z</published>
-    <summary>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-
-Why: +1108/day · Trending · 75.2x accelerating
-Score: 100/100 | Language: Python | ⭐ 21584 (+1108.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mksglu/context-mode — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</title>
-    <id>https://github.com/mksglu/context-mode#2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mksglu/context-mode"/>
-    <updated>2026-12-10T18:00:00Z</updated>
-    <published>2026-12-10T18:00:00Z</published>
-    <summary>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-
-Why: +489/day · Trending · 4.0x accelerating
-Score: 100/100 | Language: JavaScript | ⭐ 35799 (+489.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>hindsightai/hindsight — Hindsight: Agent Memory That Learns</title>
-    <id>https://github.com/hindsightai/hindsight#2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://github.com/hindsightai/hindsight"/>
-    <updated>2026-12-10T18:00:00Z</updated>
-    <published>2026-12-10T18:00:00Z</published>
-    <summary>Hindsight: Agent Memory That Learns
-
-Why: +1360/day · Trending · 7.9x accelerating
-Score: 100/100 | Language: Python | ⭐ 69564 (+1360.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>PurpleDoubleD/locally-uncensored — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</title>
-    <id>https://github.com/PurpleDoubleD/locally-uncensored#2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://github.com/PurpleDoubleD/locally-uncensored"/>
-    <updated>2026-12-10T18:00:00Z</updated>
-    <published>2026-12-10T18:00:00Z</published>
-    <summary>The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
-
-Why: +1058/day · Trending · 38.4x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 7159 (+1058.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>maobao-ai/banana3-25d-parallax — Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</title>
-    <id>https://github.com/maobao-ai/banana3-25d-parallax#2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://github.com/maobao-ai/banana3-25d-parallax"/>
-    <updated>2026-12-10T18:00:00Z</updated>
-    <published>2026-12-10T18:00:00Z</published>
-    <summary>Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
-
-Why: +480/day · Search+AI/ML
-Score: 96/100 | Language: Python | ⭐ 480 (+480.0/day) | Source: search + ai-trending</summary>
   </entry>
 </feed>

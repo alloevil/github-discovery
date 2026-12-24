@@ -201,76 +201,6 @@
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
     },
-    "AFK-surf/xnulinux": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-23T15:24:19.021957+00:00"
-    },
-    "erkamyaman/safe-anything": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-23T15:24:19.024367+00:00"
-    },
-    "qianyiai/kurocat": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-23T15:24:19.026314+00:00"
-    },
-    "ivall/xcl": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-23T15:24:19.028206+00:00"
-    },
-    "Avaneesh-Inamdar/Stream-Tube-Desktop": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-23T15:24:19.030066+00:00"
-    },
-    "indigo-832/steam-library-artwork-manager": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-23T15:24:19.031954+00:00"
-    },
-    "younggeelyfmichael-dev/claude-ai-prompt-utility": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-23T15:24:19.033879+00:00"
-    },
-    "omonkeyz/xbox-emulator": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-23T15:24:19.035730+00:00"
-    },
-    "ThreatDefence/agentic-attack-detections": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-23T15:24:19.037613+00:00"
-    },
-    "shnfatih-hash/devlet-arsivleri-soykutugu": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-23T15:24:19.039465+00:00"
-    },
     "LeonidaReforge/Leonida": {
       "count": 1,
       "scores": [
@@ -2374,7 +2304,77 @@
         94
       ],
       "last_recommended": "2026-12-23T11:51:56.440821+00:00"
+    },
+    "Sujalx77/Rustyrar": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-24T11:58:44.566640+00:00"
+    },
+    "PycKamil/skyfall": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-24T11:58:44.568431+00:00"
+    },
+    "erfanzar/inferrax": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-24T11:58:44.569795+00:00"
+    },
+    "kalil0321/reverse-api-engineer": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-24T11:58:44.571148+00:00"
+    },
+    "storytold/boxcraft": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-24T11:58:44.572404+00:00"
+    },
+    "alibaba/open-code-review": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-24T11:58:44.573685+00:00"
+    },
+    "context-dot-dev/slopsans": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-24T11:58:44.574940+00:00"
+    },
+    "hawerjamon/gpt-pojia": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-24T11:58:44.576191+00:00"
+    },
+    "stablyai/orca": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-24T11:58:44.577555+00:00"
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-24T11:58:44.578861+00:00"
     }
   },
-  "updated_at": "2026-12-23T11:51:56.443711+00:00"
+  "updated_at": "2026-12-24T11:58:44.578874+00:00"
 }

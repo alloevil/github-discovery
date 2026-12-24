@@ -919,7 +919,47 @@
     "Mario1462/sdxl-lora-training-controlnet-pose-video-kit": {
       "first_picked": "2026-12-21",
       "source": "github-discovery"
+    },
+    "aidenybai/tla-ts": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "PycKamil/skyfall": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "erfanzar/inferrax": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "kalil0321/reverse-api-engineer": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "bharinosha/deepseek-harness-pojia": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "alibaba/open-code-review": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "context-dot-dev/slopsans": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "hawerjamon/gpt-pojia": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "stablyai/orca": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "first_picked": "2026-12-24",
+      "source": "github-discovery"
     }
   },
-  "updated_at": "2026-12-21T12:24:27.823851+00:00"
+  "updated_at": "2026-12-24T11:58:47.850723+00:00"
 }
