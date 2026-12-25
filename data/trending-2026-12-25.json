@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-25",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 171058,
+   "language": "Python"
+  },
+  {
+   "full_name": "pingdotgg/t3code",
+   "stars": 111584,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "ccch1mneyyy/dsh-Go",
+   "stars": 76441,
+   "language": "Dart"
+  },
+  {
+   "full_name": "BerriAI/litellm",
+   "stars": 65923,
+   "language": "Python"
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "stars": 61078,
+   "language": "Go"
+  },
+  {
+   "full_name": "mlflow/mlflow",
+   "stars": 30108,
+   "language": "Python"
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "stars": 25486,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "stars": 17481,
+   "language": "Python"
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 10765,
+   "language": "Python"
+  },
+  {
+   "full_name": "pydantic/monty",
+   "stars": 10020,
+   "language": "Rust"
+  },
+  {
+   "full_name": "google-gemini/demolab",
+   "stars": 9789,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "ccch1mneyyy/dsh-TUI",
+   "stars": 9497,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 7172,
+   "language": "Python"
+  },
+  {
+   "full_name": "Gamer92000/echo-dot-assist",
+   "stars": 3517,
+   "language": "C"
+  },
+  {
+   "full_name": "armanlife/arman-vpn-client",
+   "stars": 2168,
+   "language": "Go"
+  }
+ ]
+}

@@ -201,76 +201,6 @@
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
     },
-    "LeonidaReforge/Leonida": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-24T15:19:12.174276+00:00"
-    },
-    "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-24T15:19:12.175854+00:00"
-    },
-    "ProjectLeonidaL/leonida": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-24T15:19:12.177090+00:00"
-    },
-    "R44VC0RP/dashsplat": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-24T15:19:12.178295+00:00"
-    },
-    "deterministic-machines/deslop-please": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-24T15:19:12.179508+00:00"
-    },
-    "Developing-Gamer/agent-sim": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-24T15:19:12.180758+00:00"
-    },
-    "duwqijlk/browser-capture": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-24T15:19:12.181979+00:00"
-    },
-    "os6/nospeaker": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-24T15:19:12.183184+00:00"
-    },
-    "R0Y00/Xbox2Windows": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-24T15:19:12.184397+00:00"
-    },
-    "luizwidmer/palmetto": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-24T15:19:12.185647+00:00"
-    },
     "sous-labs/songe": {
       "count": 1,
       "scores": [
@@ -1059,11 +989,12 @@
       "last_recommended": "2026-12-06T13:58:31.876104+00:00"
     },
     "thesysdev/openui": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        100
+        100,
+        95
       ],
-      "last_recommended": "2026-12-06T13:58:31.878198+00:00"
+      "last_recommended": "2026-12-25T11:49:43.835395+00:00"
     },
     "ibelick/skills": {
       "count": 1,
@@ -2374,7 +2305,77 @@
         90
       ],
       "last_recommended": "2026-12-24T11:58:44.578861+00:00"
+    },
+    "google-gemini/demolab": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-25T11:49:43.813270+00:00"
+    },
+    "pydantic/monty": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-25T11:49:43.815732+00:00"
+    },
+    "BerriAI/litellm": {
+      "count": 1,
+      "scores": [
+        97
+      ],
+      "last_recommended": "2026-12-25T11:49:43.817909+00:00"
+    },
+    "fursonek/smooth": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-25T11:49:43.820127+00:00"
+    },
+    "pingdotgg/t3code": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-25T11:49:43.822268+00:00"
+    },
+    "cihataykas/talktofit-3d-exercises": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-25T11:49:43.824444+00:00"
+    },
+    "Symbolia-Assurance/hybrid-cls-v2": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-25T11:49:43.826625+00:00"
+    },
+    "garycaogan/gary-hometown-3d": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-25T11:49:43.828789+00:00"
+    },
+    "danielwh2/native-kit": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-25T11:49:43.830977+00:00"
+    },
+    "ichioda/captain": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-25T11:49:43.833202+00:00"
     }
   },
-  "updated_at": "2026-12-24T11:58:44.578874+00:00"
+  "updated_at": "2026-12-25T11:49:43.835421+00:00"
 }
