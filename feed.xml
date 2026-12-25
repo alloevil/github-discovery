@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-24T18:00:00Z</updated>
+  <updated>2026-12-25T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos</title>
+    <id>https://github.com/google-gemini/demolab#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/demolab"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>Skills, prompts, and scripts used to build and reproduce Gemini model demos
+
+Why: +856/day · Trending · 5.8x accelerating
+Score: 100/100 | Language: JavaScript | ⭐ 9789 (+856.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>pydantic/monty — A secure Python sandbox, written in Rust, for code written by AI.</title>
+    <id>https://github.com/pydantic/monty#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/pydantic/monty"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>A secure Python sandbox, written in Rust, for code written by AI.
+
+Why: +286/day · Trending · 37.3x accelerating
+Score: 97/100 | Language: Rust | ⭐ 10020 (+286.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</title>
+    <id>https://github.com/BerriAI/litellm#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/BerriAI/litellm"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+
+Why: +260/day · Trending · 4.9x accelerating
+Score: 97/100 | Language: Python | ⭐ 65923 (+260.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust</title>
+    <id>https://github.com/fursonek/smooth#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/fursonek/smooth"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust
+
+Why: +494/day · Search
+Score: 96/100 | Language: Rust | ⭐ 494 (+494.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone</title>
+    <id>https://github.com/pingdotgg/t3code#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/pingdotgg/t3code"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>The best way to control Claude Code, Codex and more from any computer or phone
+
+Why: +1238/day · Trending · 3.5x accelerating
+Score: 95/100 | Language: TypeScript | ⭐ 111584 (+1238.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>thesysdev/openui — The Open Standard for Generative UI</title>
+    <id>https://github.com/thesysdev/openui#2026-12-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/thesysdev/openui"/>
+    <updated>2026-12-25T18:00:00Z</updated>
+    <published>2026-12-25T18:00:00Z</published>
+    <summary>The Open Standard for Generative UI
+
+Why: +177/day · Trending · 5.2x accelerating
+Score: 95/100 | Language: TypeScript | ⭐ 25486 (+177.2/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>Sujalx77/Rustyrar — Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2</title>
     <id>https://github.com/Sujalx77/Rustyrar#2026-12-24</id>
@@ -800,82 +866,5 @@ Score: 92/100 | Language: Python | ⭐ 432 (+216.0/day) | Source: search</summar
 
 Why: +149/day · Search · 2.6x accelerating
 Score: 92/100 | Language: TypeScript | ⭐ 288 (+149.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</title>
-    <id>https://github.com/zed-industries/gpui#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/zed-industries/gpui"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-Why: +183/day · Trending · 65.1x accelerating
-Score: 95/100 | Language: Rust | ⭐ 4592 (+183.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</title>
-    <id>https://github.com/MiniMax-AI/minimax-code#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/MiniMax-AI/minimax-code"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-
-Why: +88/day · Trending · 5.6x accelerating
-Score: 92/100 | Language: TypeScript | ⭐ 3019 (+88.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</title>
-    <id>https://github.com/skuza-oss/vodka#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/skuza-oss/vodka"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-
-Why: +321/day · Search
-Score: 92/100 | Language: HLSL | ⭐ 1283 (+320.8/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>dinosn/CVE-2026-142748 — PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:&lt;hostname&gt;. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only.</title>
-    <id>https://github.com/dinosn/CVE-2026-142748#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/dinosn/CVE-2026-142748"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:&lt;hostname&gt;. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only.
-
-Why: +179/day · Rising
-Score: 91/100 | Language: Python | ⭐ 179 (+179.0/day) | Source: rising</summary>
-  </entry>
-  <entry>
-    <title>forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</title>
-    <id>https://github.com/forcedotcom/sf-skills#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/forcedotcom/sf-skills"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-
-Why: +51/day · Trending · 14.9x accelerating
-Score: 89/100 | Language: Python | ⭐ 1361 (+51.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>mytechnotalent/Reverse-Engineering — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.</title>
-    <id>https://github.com/mytechnotalent/Reverse-Engineering#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/mytechnotalent/Reverse-Engineering"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
-
-Why: +5.5/day · AI/ML
-Score: 59/100 | Language: Assembly | ⭐ 15352 (+5.5/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>chenwei810/Semiconductor_Manufacturing_Introduction — Introduction to Semiconductor Manufacturing</title>
-    <id>https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction#2026-12-11</id>
-    <link rel="alternate" type="text/html" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction"/>
-    <updated>2026-12-11T18:00:00Z</updated>
-    <published>2026-12-11T18:00:00Z</published>
-    <summary>Introduction to Semiconductor Manufacturing
-
-Why: +0.0/day · AI/ML
-Score: 50/100 | Language: Python | ⭐ 1457 (+0.0/day) | Source: ai-trending</summary>
   </entry>
 </feed>
