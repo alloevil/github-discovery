@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-25T18:00:00Z</updated>
+  <updated>2026-12-26T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</title>
+    <id>https://github.com/0x0funky/agent-sprite-forge#2026-12-26</id>
+    <link rel="alternate" type="text/html" href="https://github.com/0x0funky/agent-sprite-forge"/>
+    <updated>2026-12-26T18:00:00Z</updated>
+    <published>2026-12-26T18:00:00Z</published>
+    <summary>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+
+Why: +497/day · Trending · 15.9x accelerating
+Score: 100/100 | Language: Python | ⭐ 7669 (+497.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>Abomination81/magic-scraper — A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.</title>
+    <id>https://github.com/Abomination81/magic-scraper#2026-12-26</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Abomination81/magic-scraper"/>
+    <updated>2026-12-26T18:00:00Z</updated>
+    <published>2026-12-26T18:00:00Z</published>
+    <summary>A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.
+
+Why: +571/day · Search
+Score: 96/100 | Language: Python | ⭐ 571 (+571.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>danielwh2/dormer — A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.</title>
+    <id>https://github.com/danielwh2/dormer#2026-12-26</id>
+    <link rel="alternate" type="text/html" href="https://github.com/danielwh2/dormer"/>
+    <updated>2026-12-26T18:00:00Z</updated>
+    <published>2026-12-26T18:00:00Z</published>
+    <summary>A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
+
+Why: +211/day · Search
+Score: 92/100 | Language: Rust | ⭐ 422 (+211.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>madewithcue/cuedesign — 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue</title>
+    <id>https://github.com/madewithcue/cuedesign#2026-12-26</id>
+    <link rel="alternate" type="text/html" href="https://github.com/madewithcue/cuedesign"/>
+    <updated>2026-12-26T18:00:00Z</updated>
+    <published>2026-12-26T18:00:00Z</published>
+    <summary>75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue
+
+Why: +188/day · Search
+Score: 91/100 | Language: TypeScript | ⭐ 188 (+188.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>pingdotgg/t3os — An OS for your agents. Pretty sloppy. Early alpha. Be careful.</title>
+    <id>https://github.com/pingdotgg/t3os#2026-12-26</id>
+    <link rel="alternate" type="text/html" href="https://github.com/pingdotgg/t3os"/>
+    <updated>2026-12-26T18:00:00Z</updated>
+    <published>2026-12-26T18:00:00Z</published>
+    <summary>An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+
+Why: +210/day · Search
+Score: 90/100 | Language: Python | ⭐ 1050 (+210.0/day) | Source: search</summary>
+  </entry>
   <entry>
     <title>google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos</title>
     <id>https://github.com/google-gemini/demolab#2026-12-25</id>
@@ -811,60 +866,5 @@ Score: 91/100 | Language: Rust | ⭐ 167 (+167.0/day) | Source: search</summary>
 
 Why: +603/day · Trending
 Score: 90/100 | Language: Go | ⭐ 39210 (+603.2/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>koala73/worldmonitor — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</title>
-    <id>https://github.com/koala73/worldmonitor#2026-12-12</id>
-    <link rel="alternate" type="text/html" href="https://github.com/koala73/worldmonitor"/>
-    <updated>2026-12-12T18:00:00Z</updated>
-    <published>2026-12-12T18:00:00Z</published>
-    <summary>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-
-Why: +644/day · Trending · 2.3x accelerating
-Score: 97/100 | Language: TypeScript | ⭐ 92963 (+644.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</title>
-    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash#2026-12-12</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
-    <updated>2026-12-12T18:00:00Z</updated>
-    <published>2026-12-12T18:00:00Z</published>
-    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
-
-Why: +328/day · Search
-Score: 94/100 | Language: Python | ⭐ 331 (+328.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Jonnyhlkw/muse-xkit — Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python stdlib only.</title>
-    <id>https://github.com/Jonnyhlkw/muse-xkit#2026-12-12</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Jonnyhlkw/muse-xkit"/>
-    <updated>2026-12-12T18:00:00Z</updated>
-    <published>2026-12-12T18:00:00Z</published>
-    <summary>Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python stdlib only.
-
-Why: +268/day · Search+AI/ML
-Score: 93/100 | Language: Python | ⭐ 268 (+268.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>Jaksenc/icon-design — One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.</title>
-    <id>https://github.com/Jaksenc/icon-design#2026-12-12</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Jaksenc/icon-design"/>
-    <updated>2026-12-12T18:00:00Z</updated>
-    <published>2026-12-12T18:00:00Z</published>
-    <summary>One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
-
-Why: +216/day · Search
-Score: 92/100 | Language: Python | ⭐ 432 (+216.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>AdityaKodez/winkfold — Winkfold avatar studio and SVG avatar library</title>
-    <id>https://github.com/AdityaKodez/winkfold#2026-12-12</id>
-    <link rel="alternate" type="text/html" href="https://github.com/AdityaKodez/winkfold"/>
-    <updated>2026-12-12T18:00:00Z</updated>
-    <published>2026-12-12T18:00:00Z</published>
-    <summary>Winkfold avatar studio and SVG avatar library
-
-Why: +149/day · Search · 2.6x accelerating
-Score: 92/100 | Language: TypeScript | ⭐ 288 (+149.0/day) | Source: search</summary>
   </entry>
 </feed>

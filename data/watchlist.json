@@ -1,82 +1,5 @@
 {
  "repos": {
-  "zed-industries/gpui": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 4592,
-   "score_at_discovery": 95,
-   "source_at_discovery": "trending"
-  },
-  "MiniMax-AI/minimax-code": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 3019,
-   "score_at_discovery": 92,
-   "source_at_discovery": "trending"
-  },
-  "skuza-oss/vodka": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 1283,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "dinosn/CVE-2026-142748": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 179,
-   "score_at_discovery": 91,
-   "source_at_discovery": "rising"
-  },
-  "forcedotcom/sf-skills": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 1361,
-   "score_at_discovery": 89,
-   "source_at_discovery": "trending"
-  },
-  "sahib453/WinMac": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 125,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "Silverclihunt35/tarkov-raid-overlay": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 121,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "sonbeat/kleaner": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 120,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "BadgeFlamingo/tarkov-fps-fix": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 117,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "vovanphuc/HarmoChrono": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 261,
-   "score_at_discovery": 88,
-   "source_at_discovery": "search"
-  },
-  "mytechnotalent/Reverse-Engineering": {
-   "first_seen": "2026-12-11",
-   "until": "2026-12-25",
-   "stars_at_discovery": 15352,
-   "score_at_discovery": 59,
-   "source_at_discovery": "ai-trending"
-  },
   "koala73/worldmonitor": {
    "first_seen": "2026-12-12",
    "until": "2026-12-26",
@@ -1084,7 +1007,77 @@
    "stars_at_discovery": 25486,
    "score_at_discovery": 95,
    "source_at_discovery": "trending"
+  },
+  "0x0funky/agent-sprite-forge": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 7669,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "Abomination81/magic-scraper": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 571,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "danielwh2/dormer": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 422,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "madewithcue/cuedesign": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 188,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "pingdotgg/t3os": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 1050,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "ignacioworks70/waves-renaissance-compressor": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 341,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "ikenna-yuan930/fabfilter-pro-l-3": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 339,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "NancySystems/pythagora": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 339,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "KulkarniGopal406/blackbox-ai": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 339,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
+  },
+  "abdullahdo04/ik-multimedia-t-racks-5": {
+   "first_seen": "2026-12-26",
+   "until": "2027-01-09",
+   "stars_at_discovery": 339,
+   "score_at_discovery": 89,
+   "source_at_discovery": "search"
   }
  },
- "updated_at": "2026-12-25T11:53:05.081553+00:00"
+ "updated_at": "2026-12-26T11:21:33.022940+00:00"
 }

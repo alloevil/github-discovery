@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-26",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 172279,
+   "language": "Python"
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "stars": 85772,
+   "language": "Python"
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "stars": 61479,
+   "language": "Go"
+  },
+  {
+   "full_name": "meta/astryx",
+   "stars": 37607,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "stars": 26377,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "google/or-tools",
+   "stars": 15004,
+   "language": "C++"
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars": 12107,
+   "language": "Python"
+  },
+  {
+   "full_name": "anthropics/claude-code-action",
+   "stars": 10841,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "google-gemini/demolab",
+   "stars": 10498,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "agegr/pi-web",
+   "stars": 9237,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 7669,
+   "language": "Python"
+  },
+  {
+   "full_name": "sergebulaev/linkedin-skills",
+   "stars": 6894,
+   "language": "Python"
+  },
+  {
+   "full_name": "future-agi/future-agi",
+   "stars": 6101,
+   "language": "Python"
+  },
+  {
+   "full_name": "RxinnotRstar/Rxinns-video-museum",
+   "stars": 5934,
+   "language": "JavaScript"
+  }
+ ]
+}
