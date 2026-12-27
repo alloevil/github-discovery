@@ -201,76 +201,6 @@
       ],
       "last_recommended": "2026-11-28T13:38:12.343623+00:00"
     },
-    "DoubleGhosty/cool_fox": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-26T14:30:16.265843+00:00"
-    },
-    "nexu-io/opengame": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-26T14:30:16.268198+00:00"
-    },
-    "AI-FanGe/A-MicroRobot-that-can-Rollerskate": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-26T14:30:16.270295+00:00"
-    },
-    "unvalley/ascii-sky": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-26T14:30:16.272352+00:00"
-    },
-    "click6067-ship-it/token-tv": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-11-26T14:30:16.274474+00:00"
-    },
-    "tensorfish/squid5090": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-11-26T14:30:16.276607+00:00"
-    },
-    "avivetech/Leonida": {
-      "count": 1,
-      "scores": [
-        87
-      ],
-      "last_recommended": "2026-11-26T14:30:16.278708+00:00"
-    },
-    "Allencake/mit-trader-skill": {
-      "count": 1,
-      "scores": [
-        87
-      ],
-      "last_recommended": "2026-11-26T14:30:16.281483+00:00"
-    },
-    "4lwayz/portwatch-vi": {
-      "count": 1,
-      "scores": [
-        87
-      ],
-      "last_recommended": "2026-11-26T14:30:16.283639+00:00"
-    },
-    "calmchiefvice/WinRust-Enhanced": {
-      "count": 1,
-      "scores": [
-        86
-      ],
-      "last_recommended": "2026-11-26T14:30:16.285780+00:00"
-    },
     "gary23w/f-ck_data_brokers": {
       "count": 1,
       "scores": [
@@ -2375,7 +2305,77 @@
         89
       ],
       "last_recommended": "2026-12-26T11:18:14.184151+00:00"
+    },
+    "Thysrael/Horizon": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-27T11:28:23.730290+00:00"
+    },
+    "sergebulaev/linkedin-skills": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-27T11:28:23.732880+00:00"
+    },
+    "google/or-tools": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-27T11:28:23.735107+00:00"
+    },
+    "opendatalab/MinerU": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-27T11:28:23.737270+00:00"
+    },
+    "MaxGramser/homeassistant_espscreen": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-27T11:28:23.739435+00:00"
+    },
+    "everettjf/PocketNT": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-27T11:28:23.741652+00:00"
+    },
+    "andrewtdiz/anime-pilot": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-27T11:28:23.743828+00:00"
+    },
+    "brocketdesign/cat-cursor": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-27T11:28:23.746034+00:00"
+    },
+    "ashhart/HKV": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-27T11:28:23.748387+00:00"
+    },
+    "Revealer-team/Terminus": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-27T11:28:23.750584+00:00"
     }
   },
-  "updated_at": "2026-12-26T11:18:14.184177+00:00"
+  "updated_at": "2026-12-27T11:28:23.750614+00:00"
 }

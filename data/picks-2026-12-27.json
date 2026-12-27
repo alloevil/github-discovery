@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T11:28:26+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "0xBreadguy/found",
+      "url": "https://github.com/0xBreadguy/found",
+      "description": "Publish your family's history without publishing your family. A privacy-by-construction family archive engine and research viewer.",
+      "topic": "semi",
+      "language": "TypeScript",
+      "topics": [
+        "bun",
+        "cloudflare-pages",
+        "family-history",
+        "family-tree",
+        "formal-verification",
+        "gedcom",
+        "genealogy",
+        "local-first",
+        "maplibre",
+        "moonbit",
+        "offline-first",
+        "privacy",
+        "self-hosted",
+        "svelte"
+      ],
+      "license": "MIT",
+      "stars": 123,
+      "forks": 9,
+      "created_at": "2026-12-25T06:49:06Z",
+      "pushed_at": "2026-12-27T05:37:29Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 76,
+      "verified_at": "2026-12-27T11:28:24+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "pulp-platform/common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
+      "topic": "semi",
+      "language": "SystemVerilog",
+      "topics": [],
+      "license": "NOASSERTION",
+      "stars": 829,
+      "forks": 216,
+      "created_at": "2018-01-24T12:49:56Z",
+      "pushed_at": "2026-12-27T02:31:12Z",
+      "growth": {
+        "since": "2026-12-15",
+        "window_days": 12,
+        "stars_gained": 6,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 63,
+      "verified_at": "2026-12-27T11:28:24+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "license": "MIT",
+      "stars": 20259,
+      "forks": 2772,
+      "created_at": "2026-02-20T08:22:45Z",
+      "pushed_at": "2026-12-27T02:41:33Z",
+      "growth": {
+        "since": "2026-12-25",
+        "window_days": 2,
+        "stars_gained": 2778,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-27T11:28:24+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation",
+        "content-engineering",
+        "linkedin",
+        "linkedin-automation",
+        "linkedin-engineering",
+        "llm-tools",
+        "openclaw-skill",
+        "personal-branding",
+        "prompt-engineering",
+        "skill-md",
+        "social-media-automation"
+      ],
+      "license": "MIT",
+      "stars": 7565,
+      "forks": 1129,
+      "created_at": "2026-04-14T16:35:45Z",
+      "pushed_at": "2026-12-23T18:12:59Z",
+      "growth": {
+        "since": "2026-12-26",
+        "window_days": 1,
+        "stars_gained": 671,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-27T11:28:24+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "layout-analysis",
+        "ocr",
+        "parser",
+        "pdf",
+        "pdf-converter",
+        "pdf-extractor-llm",
+        "pdf-extractor-pretrain",
+        "pdf-extractor-rag",
+        "pdf-parser",
+        "pptx",
+        "python",
+        "xlsx"
+      ],
+      "license": "NOASSERTION",
+      "stars": 86717,
+      "forks": 7085,
+      "created_at": "2024-02-29T08:52:34Z",
+      "pushed_at": "2026-12-27T09:19:34Z",
+      "growth": {
+        "since": "2026-12-26",
+        "window_days": 1,
+        "stars_gained": 945,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-27T11:28:25+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "samyin999/busy-clawd",
+      "url": "https://github.com/samyin999/busy-clawd",
+      "description": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "stars": 418,
+      "forks": 34,
+      "created_at": "2026-12-25T17:10:03Z",
+      "pushed_at": "2026-12-27T10:48:17Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-27T11:28:25+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "realMatthewhsu/folkbench-mcp",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-api",
+        "api-pricing",
+        "api-relay",
+        "claude-api",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "leaderboard",
+        "llm-api",
+        "llm-pricing",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol",
+        "openai-api",
+        "price-comparison",
+        "vscode",
+        "zhongzhuan"
+      ],
+      "license": "Apache-2.0",
+      "stars": 370,
+      "forks": 41,
+      "created_at": "2026-12-22T10:16:06Z",
+      "pushed_at": "2026-12-25T05:43:35Z",
+      "growth": {
+        "since": "2026-12-26",
+        "window_days": 1,
+        "stars_gained": 154,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-27T11:28:25+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools",
+        "mcp",
+        "python",
+        "reddit-scraper",
+        "twitter-scraper",
+        "web-scraper",
+        "xiaohongshu",
+        "youtube-transcript"
+      ],
+      "license": "MIT",
+      "stars": 125725,
+      "forks": 11402,
+      "created_at": "2026-02-24T02:10:24Z",
+      "pushed_at": "2026-12-24T13:38:02Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 79,
+      "verified_at": "2026-12-27T11:28:26+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "OnlyTerp/TerpPilot",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "computer-use",
+        "desktop-automation",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "mcp",
+        "ollama",
+        "voice-assistant",
+        "windows"
+      ],
+      "license": "Apache-2.0",
+      "stars": 639,
+      "forks": 84,
+      "created_at": "2026-12-22T22:08:04Z",
+      "pushed_at": "2026-12-27T11:16:04Z",
+      "growth": {
+        "since": "2026-12-26",
+        "window_days": 1,
+        "stars_gained": 227,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2026-12-27T11:28:26+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "haskaomni/mawari",
+      "url": "https://github.com/haskaomni/mawari",
+      "description": "Mawari (回り) — Pure-frontend 360° 3D character creation studio & Web3D collectible showcase (BYOK, EN/ZH/JA)",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "ai-video",
+        "byok",
+        "open-source",
+        "react",
+        "turntable",
+        "typescript",
+        "vite",
+        "web3d"
+      ],
+      "license": "MIT",
+      "stars": 160,
+      "forks": 23,
+      "created_at": "2026-12-25T10:25:36Z",
+      "pushed_at": "2026-12-27T08:48:52Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-27T11:28:26+00:00"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T11:28:26.901093",
+ "pool_size": 136,
+ "source_health": {
+  "trending": {
+   "fetched": 11,
+   "parsed": 11,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 4
+  },
+  "search": {
+   "fetched": 72,
+   "parsed": 72,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 4
+  },
+  "hn": {
+   "fetched": 13,
+   "parsed": 13,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 1
+  },
+  "rising": {
+   "fetched": 1,
+   "parsed": 1,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 1
+  },
+  "ai-trending": {
+   "fetched": 40,
+   "parsed": 40,
+   "rejected": 0,
+   "deduplicated": 1,
+   "recommended": 0
+  },
+  "hf-papers": {
+   "fetched": 15,
+   "parsed": 15,
+   "rejected": 0,
+   "deduplicated": 0,
+   "recommended": 0
+  }
+ },
+ "new": [
+  {
+   "full_name": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "language": "Python",
+   "stars": 20259,
+   "forks": 2772,
+   "age_days": 310,
+   "daily_stars": 65.35161290322581,
+   "real_daily_stars": 1389.0,
+   "watchers": 58,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 1,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "language": "Python",
+   "stars": 7565,
+   "forks": 1129,
+   "age_days": 256,
+   "daily_stars": 29.55078125,
+   "real_daily_stars": 671.0,
+   "watchers": 38,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 2,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "description": "Google's Operations Research tools:",
+   "language": "C++",
+   "stars": 15655,
+   "forks": 2711,
+   "age_days": 4327,
+   "daily_stars": 3.617980124797781,
+   "real_daily_stars": 651.0,
+   "watchers": 323,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "Apache-2.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 3,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 18
+   }
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "language": "Python",
+   "stars": 86717,
+   "forks": 7085,
+   "age_days": 1032,
+   "daily_stars": 84.02616279069767,
+   "real_daily_stars": 943.0,
+   "watchers": 285,
+   "source": "trending",
+   "sources": [
+    "trending"
+   ],
+   "license": "NOASSERTION",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 4,
+   "scores": {
+    "total": 100,
+    "acceleration": 40,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "MaxGramser/homeassistant_espscreen",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "description": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
+   "language": "Python",
+   "stars": 2028,
+   "forks": 303,
+   "age_days": 106,
+   "daily_stars": 19.132075471698112,
+   "real_daily_stars": 372.0,
+   "watchers": 10,
+   "source": "hn",
+   "sources": [
+    "hn"
+   ],
+   "license": "AGPL-3.0",
+   "hn_title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "hn_score": 243,
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 5,
+   "scores": {
+    "total": 99,
+    "acceleration": 39,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "language": "C++",
+   "stars": 926,
+   "forks": 60,
+   "age_days": 1,
+   "daily_stars": 926.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "GPL-3.0",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": true,
+   "rank": 6,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 20
+   }
+  },
+  {
+   "full_name": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "stars": 453,
+   "forks": 54,
+   "age_days": 1,
+   "daily_stars": 453.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 7,
+   "scores": {
+    "total": 96,
+    "acceleration": 36,
+    "quality": 30,
+    "antispam": 30,
+    "quality_bonus": 15
+   }
+  },
+  {
+   "full_name": "brocketdesign/cat-cursor",
+   "url": "https://github.com/brocketdesign/cat-cursor",
+   "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+   "language": "Swift",
+   "stars": 987,
+   "forks": 175,
+   "age_days": 2,
+   "daily_stars": 493.5,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "",
+   "has_readme": true,
+   "has_license": false,
+   "has_ci": true,
+   "rank": 8,
+   "scores": {
+    "total": 92,
+    "acceleration": 36,
+    "quality": 26,
+    "antispam": 30,
+    "quality_bonus": 17
+   }
+  },
+  {
+   "full_name": "ashhart/HKV",
+   "url": "https://github.com/ashhart/HKV",
+   "description": "HorizonKV",
+   "language": "Python",
+   "stars": 536,
+   "forks": 53,
+   "age_days": 1,
+   "daily_stars": 536.0,
+   "watchers": 0,
+   "source": "search",
+   "sources": [
+    "search"
+   ],
+   "license": "MIT",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 9,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  },
+  {
+   "full_name": "Revealer-team/Terminus",
+   "url": "https://github.com/Revealer-team/Terminus",
+   "description": "",
+   "language": "Objective-C",
+   "stars": 875,
+   "forks": 302,
+   "age_days": 1,
+   "daily_stars": 875.0,
+   "watchers": 0,
+   "source": "rising",
+   "sources": [
+    "rising"
+   ],
+   "license": "GPL-3.0",
+   "rising_signal": "high_fork",
+   "has_readme": true,
+   "has_license": true,
+   "has_ci": false,
+   "rank": 10,
+   "scores": {
+    "total": 91,
+    "acceleration": 36,
+    "quality": 25,
+    "antispam": 30,
+    "quality_bonus": 16
+   }
+  }
+ ],
+ "repeat": []
+}

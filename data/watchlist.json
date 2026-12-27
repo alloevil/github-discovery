@@ -1,75 +1,5 @@
 {
  "repos": {
-  "koala73/worldmonitor": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 92963,
-   "score_at_discovery": 97,
-   "source_at_discovery": "trending"
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 328,
-   "score_at_discovery": 94,
-   "source_at_discovery": "search"
-  },
-  "Jonnyhlkw/muse-xkit": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 268,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "Jaksenc/icon-design": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 432,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "AdityaKodez/winkfold": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 288,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "anshpay/simbox": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 2029,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 961,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "ProtonLumo/lumo-code": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 149,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "cloudflare/security-audit-skill": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 85282,
-   "score_at_discovery": 89,
-   "source_at_discovery": "trending"
-  },
-  "seg6/underlay": {
-   "first_seen": "2026-12-12",
-   "until": "2026-12-26",
-   "stars_at_discovery": 124,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
   "weave-os/router": {
    "first_seen": "2026-12-13",
    "until": "2026-12-27",
@@ -1077,7 +1007,77 @@
    "stars_at_discovery": 339,
    "score_at_discovery": 89,
    "source_at_discovery": "search"
+  },
+  "Thysrael/Horizon": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 20259,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "sergebulaev/linkedin-skills": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 7565,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "google/or-tools": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 15655,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "opendatalab/MinerU": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 86715,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "MaxGramser/homeassistant_espscreen": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 2028,
+   "score_at_discovery": 99,
+   "source_at_discovery": "hn"
+  },
+  "everettjf/PocketNT": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 926,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "andrewtdiz/anime-pilot": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 453,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "brocketdesign/cat-cursor": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 987,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "ashhart/HKV": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 536,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "Revealer-team/Terminus": {
+   "first_seen": "2026-12-27",
+   "until": "2027-01-10",
+   "stars_at_discovery": 875,
+   "score_at_discovery": 91,
+   "source_at_discovery": "rising"
   }
  },
- "updated_at": "2026-12-26T11:21:33.022940+00:00"
+ "updated_at": "2026-12-27T11:31:18.682305+00:00"
 }

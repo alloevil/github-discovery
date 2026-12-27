@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-26T18:00:00Z</updated>
+  <updated>2026-12-27T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</title>
+    <id>https://github.com/Thysrael/Horizon#2026-12-27</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Thysrael/Horizon"/>
+    <updated>2026-12-27T18:00:00Z</updated>
+    <published>2026-12-27T18:00:00Z</published>
+    <summary>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达
+
+Why: +1389/day · Trending · 21.3x accelerating
+Score: 100/100 | Language: Python | ⭐ 20259 (+1389.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>sergebulaev/linkedin-skills — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</title>
+    <id>https://github.com/sergebulaev/linkedin-skills#2026-12-27</id>
+    <link rel="alternate" type="text/html" href="https://github.com/sergebulaev/linkedin-skills"/>
+    <updated>2026-12-27T18:00:00Z</updated>
+    <published>2026-12-27T18:00:00Z</published>
+    <summary>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+
+Why: +671/day · Trending · 22.7x accelerating
+Score: 100/100 | Language: Python | ⭐ 7565 (+671.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>google/or-tools — Google's Operations Research tools:</title>
+    <id>https://github.com/google/or-tools#2026-12-27</id>
+    <link rel="alternate" type="text/html" href="https://github.com/google/or-tools"/>
+    <updated>2026-12-27T18:00:00Z</updated>
+    <published>2026-12-27T18:00:00Z</published>
+    <summary>Google's Operations Research tools:
+
+Why: +651/day · Trending · 179.9x accelerating
+Score: 100/100 | Language: C++ | ⭐ 15655 (+651.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>opendatalab/MinerU — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</title>
+    <id>https://github.com/opendatalab/MinerU#2026-12-27</id>
+    <link rel="alternate" type="text/html" href="https://github.com/opendatalab/MinerU"/>
+    <updated>2026-12-27T18:00:00Z</updated>
+    <published>2026-12-27T18:00:00Z</published>
+    <summary>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+Why: +943/day · Trending · 11.2x accelerating
+Score: 100/100 | Language: Python | ⭐ 86717 (+943.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>MaxGramser/homeassistant_espscreen — Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.</title>
+    <id>https://github.com/MaxGramser/homeassistant_espscreen#2026-12-27</id>
+    <link rel="alternate" type="text/html" href="https://github.com/MaxGramser/homeassistant_espscreen"/>
+    <updated>2026-12-27T18:00:00Z</updated>
+    <published>2026-12-27T18:00:00Z</published>
+    <summary>Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.
+
+Why: +372/day · HN · 19.4x accelerating
+Score: 99/100 | Language: Python | ⭐ 2028 (+372.0/day) | Source: hn</summary>
+  </entry>
   <entry>
     <title>0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</title>
     <id>https://github.com/0x0funky/agent-sprite-forge#2026-12-26</id>
@@ -811,60 +866,5 @@ Score: 95/100 | Language: Python | ⭐ 435 (+435.0/day) | Source: search</summar
 
 Why: +398/day · Search+Rising
 Score: 95/100 | Language: Python | ⭐ 398 (+398.0/day) | Source: search + rising</summary>
-  </entry>
-  <entry>
-    <title>weave-os/router — Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.</title>
-    <id>https://github.com/weave-os/router#2026-12-13</id>
-    <link rel="alternate" type="text/html" href="https://github.com/weave-os/router"/>
-    <updated>2026-12-13T18:00:00Z</updated>
-    <published>2026-12-13T18:00:00Z</published>
-    <summary>Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.
-
-Why: +256/day · Trending · 9.3x accelerating
-Score: 97/100 | Language: Go | ⭐ 6296 (+256.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI</title>
-    <id>https://github.com/hejingzhouai/geminidock#2026-12-13</id>
-    <link rel="alternate" type="text/html" href="https://github.com/hejingzhouai/geminidock"/>
-    <updated>2026-12-13T18:00:00Z</updated>
-    <published>2026-12-13T18:00:00Z</published>
-    <summary>GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI
-
-Why: +432/day · Search+AI/ML
-Score: 95/100 | Language: Python | ⭐ 432 (+432.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>PathOfBuildingCommunity/PathOfBuilding-PoE2 — No description</title>
-    <id>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2#2026-12-13</id>
-    <link rel="alternate" type="text/html" href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"/>
-    <updated>2026-12-13T18:00:00Z</updated>
-    <published>2026-12-13T18:00:00Z</published>
-    <summary>No description
-
-Why: +92/day · Trending · 31.0x accelerating
-Score: 92/100 | Language: Lua | ⭐ 2194 (+92.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>portable-markdown/pmd-rs — The reference implementation of Portable Markdown (PMD) in Rust</title>
-    <id>https://github.com/portable-markdown/pmd-rs#2026-12-13</id>
-    <link rel="alternate" type="text/html" href="https://github.com/portable-markdown/pmd-rs"/>
-    <updated>2026-12-13T18:00:00Z</updated>
-    <published>2026-12-13T18:00:00Z</published>
-    <summary>The reference implementation of Portable Markdown (PMD) in Rust
-
-Why: +167/day · Search
-Score: 91/100 | Language: Rust | ⭐ 167 (+167.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</title>
-    <id>https://github.com/BaaRai/ARTEX#2026-12-13</id>
-    <link rel="alternate" type="text/html" href="https://github.com/BaaRai/ARTEX"/>
-    <updated>2026-12-13T18:00:00Z</updated>
-    <published>2026-12-13T18:00:00Z</published>
-    <summary>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-
-Why: +603/day · Trending
-Score: 90/100 | Language: Go | ⭐ 39210 (+603.2/day) | Source: trending</summary>
   </entry>
 </feed>
