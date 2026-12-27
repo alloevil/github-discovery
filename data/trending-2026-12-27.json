@@ -3,59 +3,14 @@
  "source": "https://github.com/trending?since=daily",
  "repos": [
   {
-   "full_name": "Panniantong/Agent-Reach",
-   "stars": 125720,
+   "full_name": "seen/before",
+   "stars": 800,
    "language": "Python"
   },
   {
-   "full_name": "openai/whisper",
-   "stars": 115879,
+   "full_name": "brand/new",
+   "stars": 500,
    "language": "Python"
-  },
-  {
-   "full_name": "opendatalab/MinerU",
-   "stars": 86715,
-   "language": "Python"
-  },
-  {
-   "full_name": "Thysrael/Horizon",
-   "stars": 20259,
-   "language": "Python"
-  },
-  {
-   "full_name": "google/or-tools",
-   "stars": 15655,
-   "language": "C++"
-  },
-  {
-   "full_name": "HeyPuter/everything",
-   "stars": 12978,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "google-gemini/demolab",
-   "stars": 10997,
-   "language": "JavaScript"
-  },
-  {
-   "full_name": "0x0funky/agent-sprite-forge",
-   "stars": 8446,
-   "language": "Python"
-  },
-  {
-   "full_name": "NVIDIA/warp",
-   "stars": 7742,
-   "language": "Python"
-  },
-  {
-   "full_name": "sergebulaev/linkedin-skills",
-   "stars": 7565,
-   "language": "Python"
-  },
-  {
-   "full_name": "lusor-ai/lusor",
-   "stars": 1280,
-   "language": "TypeScript"
   }
  ]
 }
