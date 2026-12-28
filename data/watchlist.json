@@ -1,75 +1,5 @@
 {
  "repos": {
-  "weave-os/router": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 6296,
-   "score_at_discovery": 97,
-   "source_at_discovery": "trending"
-  },
-  "hejingzhouai/geminidock": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 432,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 2194,
-   "score_at_discovery": 92,
-   "source_at_discovery": "trending"
-  },
-  "portable-markdown/pmd-rs": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 167,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "BaaRai/ARTEX": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 39210,
-   "score_at_discovery": 90,
-   "source_at_discovery": "trending"
-  },
-  "VGLALALA/vodka-rdna": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 159,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "warpdotdev/open-factory-spec": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 1067,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "erick-hj010/vpngate-auto-sub": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 387,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "KrakenMonitor/Ai-illustrator-2026": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 106,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "papapitufo/atlas": {
-   "first_seen": "2026-12-13",
-   "until": "2026-12-27",
-   "stars_at_discovery": 692,
-   "score_at_discovery": 88,
-   "source_at_discovery": "ai-trending"
-  },
   "twobirdsfly/Hentai-Park": {
    "first_seen": "2026-12-14",
    "until": "2026-12-28",
@@ -1077,7 +1007,84 @@
    "stars_at_discovery": 875,
    "score_at_discovery": 91,
    "source_at_discovery": "rising"
+  },
+  "NVIDIA/warp": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 8463,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "lusor-ai/lusor": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 2264,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "Panniantong/Agent-Reach": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 128022,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "EddizEge/nobody": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 444,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "LiteLoaderCC/LiteloaderCC": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 2112,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "Keven-Crick/esp32-space-observatory": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 480,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "Angelydapeely56/Mystify": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 494,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "yetone/alma": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 7528,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "rysana-os/ftlc": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 1843,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "imetn/homelab-os": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 1094,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "BitterSecurity/Decepticon": {
+   "first_seen": "2026-12-28",
+   "until": "2027-01-11",
+   "stars_at_discovery": 26998,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
   }
  },
- "updated_at": "2026-12-27T11:31:18.682305+00:00"
+ "updated_at": "2026-12-28T13:46:43.010819+00:00"
 }

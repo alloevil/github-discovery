@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-28",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "Panniantong/Agent-Reach",
+   "stars": 128022,
+   "language": "Python"
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "stars": 87883,
+   "language": "Python"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 26998,
+   "language": "Python"
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "stars": 22201,
+   "language": "Python"
+  },
+  {
+   "full_name": "google/or-tools",
+   "stars": 16298,
+   "language": "C++"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 10108,
+   "language": "Python"
+  },
+  {
+   "full_name": "sergebulaev/linkedin-skills",
+   "stars": 8549,
+   "language": "Python"
+  },
+  {
+   "full_name": "NVIDIA/warp",
+   "stars": 8463,
+   "language": "Python"
+  },
+  {
+   "full_name": "thisnick/agent-wechat",
+   "stars": 2974,
+   "language": "Rust"
+  },
+  {
+   "full_name": "lusor-ai/lusor",
+   "stars": 2264,
+   "language": "TypeScript"
+  }
+ ]
+}

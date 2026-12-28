@@ -145,202 +145,6 @@
       ],
       "last_recommended": "2026-12-04T05:36:00.398923+00:00"
     },
-    "firecrawl/firecrawl": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-27T14:22:11.407286+00:00"
-    },
-    "mjmirza/app-store-compliance": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-27T14:22:11.408900+00:00"
-    },
-    "toeverything/AFFiNE": {
-      "count": 2,
-      "scores": [
-        100,
-        99
-      ],
-      "last_recommended": "2026-11-27T14:22:11.413938+00:00"
-    },
-    "XiaoYouChR/Ghost-Downloader-3": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-27T14:22:11.410619+00:00"
-    },
-    "zhouxiaoka/autoclip": {
-      "count": 2,
-      "scores": [
-        100,
-        100
-      ],
-      "last_recommended": "2026-11-27T14:22:11.412289+00:00"
-    },
-    "Tracer-Cloud/opensre": {
-      "count": 2,
-      "scores": [
-        99,
-        97
-      ],
-      "last_recommended": "2026-11-28T13:38:12.341839+00:00"
-    },
-    "nginx/nginx": {
-      "count": 2,
-      "scores": [
-        96,
-        92
-      ],
-      "last_recommended": "2026-11-28T13:38:12.343623+00:00"
-    },
-    "gary23w/f-ck_data_brokers": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-27T14:22:11.368533+00:00"
-    },
-    "trustno1-coder/VIctory-NVIDIA": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-27T14:22:11.370562+00:00"
-    },
-    "Robbyant/lingbot-map-v2": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-27T14:22:11.372221+00:00"
-    },
-    "TaynanGT/Vice-Tay": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-27T14:22:11.373859+00:00"
-    },
-    "Moh4696/inkworks-skill": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-27T14:22:11.375492+00:00"
-    },
-    "qianyiai/KuroCat": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-27T14:22:11.377157+00:00"
-    },
-    "stellarr-studio/kelvaroq": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-27T14:22:11.400695+00:00"
-    },
-    "es-ine/mcp": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-27T14:22:11.402389+00:00"
-    },
-    "Arekejoker/sprite-turntable": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-27T14:22:11.404028+00:00"
-    },
-    "linjiejim/ohmwork": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-27T14:22:11.405657+00:00"
-    },
-    "dazacode/vilauncher": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-28T13:38:12.323490+00:00"
-    },
-    "ProjectLeonida/mandy": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-28T13:38:12.325563+00:00"
-    },
-    "sol1560/Captae": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-28T13:38:12.327362+00:00"
-    },
-    "peak85-sketch/stardew-valley-mod-manager": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-28T13:38:12.329122+00:00"
-    },
-    "viante-ai/face-recognition-sdk": {
-      "count": 1,
-      "scores": [
-        92
-      ],
-      "last_recommended": "2026-11-28T13:38:12.330931+00:00"
-    },
-    "titisseptian-SS/omniroute-explorer": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-28T13:38:12.332750+00:00"
-    },
-    "CabreraDTM/repdix-telegram-database-bot": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-28T13:38:12.334602+00:00"
-    },
-    "thebodytheory01-commits/final-round-ai-desktop": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-28T13:38:12.336445+00:00"
-    },
-    "idjqhs/gemini-pro-engine": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-11-28T13:38:12.338242+00:00"
-    },
-    "Marvisak/VIctory": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-11-28T13:38:12.340035+00:00"
-    },
     "beautifulrem/tdl-next": {
       "count": 1,
       "scores": [
@@ -983,12 +787,13 @@
       "last_recommended": "2026-12-08T15:58:28.967369+00:00"
     },
     "BitterSecurity/Decepticon": {
-      "count": 2,
+      "count": 3,
       "scores": [
+        100,
         100,
         100
       ],
-      "last_recommended": "2026-12-16T00:46:51.943107+00:00"
+      "last_recommended": "2026-12-28T13:43:36.710677+00:00"
     },
     "jesdga95/basalt": {
       "count": 1,
@@ -2375,7 +2180,77 @@
         91
       ],
       "last_recommended": "2026-12-27T11:28:23.750584+00:00"
+    },
+    "NVIDIA/warp": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-28T13:43:36.693334+00:00"
+    },
+    "lusor-ai/lusor": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-28T13:43:36.695318+00:00"
+    },
+    "Panniantong/Agent-Reach": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-28T13:43:36.697050+00:00"
+    },
+    "EddizEge/nobody": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-28T13:43:36.698748+00:00"
+    },
+    "LiteLoaderCC/LiteloaderCC": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-28T13:43:36.700473+00:00"
+    },
+    "Keven-Crick/esp32-space-observatory": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-28T13:43:36.702161+00:00"
+    },
+    "Angelydapeely56/Mystify": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-28T13:43:36.703858+00:00"
+    },
+    "yetone/alma": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-28T13:43:36.705571+00:00"
+    },
+    "rysana-os/ftlc": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-28T13:43:36.707242+00:00"
+    },
+    "imetn/homelab-os": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2026-12-28T13:43:36.708970+00:00"
     }
   },
-  "updated_at": "2026-12-27T11:28:23.750614+00:00"
+  "updated_at": "2026-12-28T13:43:36.710700+00:00"
 }
