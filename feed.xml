@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-27T18:00:00Z</updated>
+  <updated>2026-12-28T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>NVIDIA/warp — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</title>
+    <id>https://github.com/NVIDIA/warp#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/NVIDIA/warp"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+
+Why: +721/day · Trending · 148.7x accelerating
+Score: 100/100 | Language: Python | ⭐ 8463 (+721.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</title>
+    <id>https://github.com/lusor-ai/lusor#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/lusor-ai/lusor"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+
+Why: +984/day · Trending · 37.8x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 2264 (+984.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>Panniantong/Agent-Reach — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</title>
+    <id>https://github.com/Panniantong/Agent-Reach#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Panniantong/Agent-Reach"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+
+Why: +2302/day · Trending · 5.5x accelerating
+Score: 100/100 | Language: Python | ⭐ 128022 (+2302.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>EddizEge/nobody — A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.</title>
+    <id>https://github.com/EddizEge/nobody#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/EddizEge/nobody"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
+
+Why: +444/day · Search
+Score: 95/100 | Language: TypeScript | ⭐ 444 (+444.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>LiteLoaderCC/LiteloaderCC — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯</title>
+    <id>https://github.com/LiteLoaderCC/LiteloaderCC#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/LiteLoaderCC/LiteloaderCC"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+
+Why: +422/day · Search
+Score: 93/100 | Language: JavaScript | ⭐ 2112 (+422.4/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team</title>
+    <id>https://github.com/BitterSecurity/Decepticon#2026-12-28</id>
+    <link rel="alternate" type="text/html" href="https://github.com/BitterSecurity/Decepticon"/>
+    <updated>2026-12-28T18:00:00Z</updated>
+    <published>2026-12-28T18:00:00Z</published>
+    <summary>Autonomous Hacking Agent for Red Team
+
+Why: +789/day · Trending · 16.7x accelerating
+Score: 100/100 | Language: Python | ⭐ 26998 (+789.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</title>
     <id>https://github.com/Thysrael/Horizon#2026-12-27</id>
@@ -811,60 +877,5 @@ Score: 93/100 | Language: Python | ⭐ 551 (+275.5/day) | Source: search</summar
 
 Why: +675/day · Trending · 2.7x accelerating
 Score: 98/100 | Language: Python | ⭐ 80167 (+675.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</title>
-    <id>https://github.com/twobirdsfly/Hentai-Park#2026-12-14</id>
-    <link rel="alternate" type="text/html" href="https://github.com/twobirdsfly/Hentai-Park"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <published>2026-12-14T18:00:00Z</published>
-    <summary>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-
-Why: +1775/day · Trending · 9.6x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 11590 (+1775.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.</title>
-    <id>https://github.com/petergpt/cpp-3d-styles#2026-12-14</id>
-    <link rel="alternate" type="text/html" href="https://github.com/petergpt/cpp-3d-styles"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <published>2026-12-14T18:00:00Z</published>
-    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
-
-Why: +629/day · Search
-Score: 96/100 | Language: C++ | ⭐ 1258 (+629.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>ShintoKosei/Opusetta — LSPosed (API 102) Device Region &amp; Environment Guard Module for Android</title>
-    <id>https://github.com/ShintoKosei/Opusetta#2026-12-14</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShintoKosei/Opusetta"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <published>2026-12-14T18:00:00Z</published>
-    <summary>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android
-
-Why: +398/day · Search
-Score: 95/100 | Language: Kotlin | ⭐ 795 (+397.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</title>
-    <id>https://github.com/zhenbai123/GPT-code-video-skills#2026-12-14</id>
-    <link rel="alternate" type="text/html" href="https://github.com/zhenbai123/GPT-code-video-skills"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <published>2026-12-14T18:00:00Z</published>
-    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
-
-Why: +435/day · Search
-Score: 95/100 | Language: Python | ⭐ 435 (+435.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Exploit-Garbage/Plumb — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.</title>
-    <id>https://github.com/Exploit-Garbage/Plumb#2026-12-14</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Exploit-Garbage/Plumb"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <published>2026-12-14T18:00:00Z</published>
-    <summary>Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
-
-Why: +398/day · Search+Rising
-Score: 95/100 | Language: Python | ⭐ 398 (+398.0/day) | Source: search + rising</summary>
   </entry>
 </feed>
