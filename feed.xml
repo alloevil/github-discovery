@@ -3,12 +3,89 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-28T18:00:00Z</updated>
+  <updated>2026-12-29T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</title>
+    <id>https://github.com/thisnick/agent-wechat#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/thisnick/agent-wechat"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端
+
+Why: +1820/day · Trending · 125.7x accelerating
+Score: 100/100 | Language: Rust | ⭐ 4794 (+1820.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>HeyPuter/everything — We're rebuilding and open-sourcing the world’s software from scratch.</title>
+    <id>https://github.com/HeyPuter/everything#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/HeyPuter/everything"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>We're rebuilding and open-sourcing the world’s software from scratch.
+
+Why: +1768/day · Trending · 8.1x accelerating
+Score: 100/100 | Language: JavaScript | ⭐ 16515 (+1768.5/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>SandAI-org/MAGI-2 — Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)</title>
+    <id>https://github.com/SandAI-org/MAGI-2#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/SandAI-org/MAGI-2"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)
+
+Why: +584/day · Search
+Score: 96/100 | Language: Python | ⭐ 584 (+584.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>abedelez/assemblium — A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.</title>
+    <id>https://github.com/abedelez/assemblium#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/abedelez/assemblium"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.
+
+Why: +299/day · AI/ML
+Score: 94/100 | Language: Assembly | ⭐ 299 (+299.0/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>AliSharjeell/BUADive — Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task</title>
+    <id>https://github.com/AliSharjeell/BUADive#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/AliSharjeell/BUADive"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
+
+Why: +274/day · Search+AI/ML
+Score: 93/100 | Language: Rust | ⭐ 821 (+273.7/day) | Source: search + ai-trending</summary>
+  </entry>
+  <entry>
+    <title>mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.</title>
+    <id>https://github.com/mattpocock/skills#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/mattpocock/skills"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>Skills for Real Engineers. Straight from my .agents directory.
+
+Why: +749/day · Trending
+Score: 90/100 | Language: Shell | ⭐ 360121 (+748.8/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>NousResearch/hermes-agent — The agent that grows with you</title>
+    <id>https://github.com/NousResearch/hermes-agent#2026-12-29</id>
+    <link rel="alternate" type="text/html" href="https://github.com/NousResearch/hermes-agent"/>
+    <updated>2026-12-29T18:00:00Z</updated>
+    <published>2026-12-29T18:00:00Z</published>
+    <summary>The agent that grows with you
+
+Why: +265/day · Trending
+Score: 77/100 | Language: Python | ⭐ 277188 (+265.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>NVIDIA/warp — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</title>
     <id>https://github.com/NVIDIA/warp#2026-12-28</id>
@@ -811,71 +888,5 @@ Score: 90/100 | Language: Shell | ⭐ 338513 (+510.1/day) | Source: trending</su
 
 Why: +878/day · Trending
 Score: 90/100 | Language: Shell | ⭐ 348286 (+878.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>abhinavxd/libredesk — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</title>
-    <id>https://github.com/abhinavxd/libredesk#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/abhinavxd/libredesk"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-
-Why: +934/day · Trending · 172.8x accelerating
-Score: 100/100 | Language: Go | ⭐ 5114 (+934.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
-    <id>https://github.com/AlexsJones/llmfit#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/AlexsJones/llmfit"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>Hundreds of models &amp; providers. One command to find what runs on your hardware.
-
-Why: +695/day · Trending · 5.1x accelerating
-Score: 100/100 | Language: Rust | ⭐ 40868 (+695.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</title>
-    <id>https://github.com/KeygraphHQ/shannon#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/KeygraphHQ/shannon"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-Why: +819/day · Trending · 6.7x accelerating
-Score: 100/100 | Language: TypeScript | ⭐ 54206 (+819.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</title>
-    <id>https://github.com/future-agi/omega#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/future-agi/omega"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
-
-Why: +285/day · Search · 2.8x accelerating
-Score: 96/100 | Language: TypeScript | ⭐ 414 (+285.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>xsser/agx — 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.</title>
-    <id>https://github.com/xsser/agx#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/xsser/agx"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.
-
-Why: +276/day · Search
-Score: 93/100 | Language: Python | ⭐ 551 (+275.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</title>
-    <id>https://github.com/Alishahryar1/free-claude-code#2026-12-15</id>
-    <link rel="alternate" type="text/html" href="https://github.com/Alishahryar1/free-claude-code"/>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <summary>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-
-Why: +675/day · Trending · 2.7x accelerating
-Score: 98/100 | Language: Python | ⭐ 80167 (+675.0/day) | Source: trending</summary>
   </entry>
 </feed>
