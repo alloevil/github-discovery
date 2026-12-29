@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-29",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 360121,
+   "language": "Shell"
+  },
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "stars": 277188,
+   "language": "Python"
+  },
+  {
+   "full_name": "pbakaus/impeccable",
+   "stars": 132519,
+   "language": "Rust"
+  },
+  {
+   "full_name": "Panniantong/Agent-Reach",
+   "stars": 129628,
+   "language": "Python"
+  },
+  {
+   "full_name": "infiniflow/ragflow",
+   "stars": 96416,
+   "language": "Go"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 29384,
+   "language": "Python"
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "stars": 23302,
+   "language": "Python"
+  },
+  {
+   "full_name": "HeyPuter/everything",
+   "stars": 16515,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 12145,
+   "language": "Python"
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "stars": 7122,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "thisnick/agent-wechat",
+   "stars": 4794,
+   "language": "Rust"
+  }
+ ]
+}

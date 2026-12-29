@@ -1,75 +1,5 @@
 {
  "repos": {
-  "twobirdsfly/Hentai-Park": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 11590,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "petergpt/cpp-3d-styles": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 1258,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "ShintoKosei/Opusetta": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 795,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "zhenbai123/GPT-code-video-skills": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 435,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "Exploit-Garbage/Plumb": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 398,
-   "score_at_discovery": 95,
-   "source_at_discovery": "search"
-  },
-  "MervinPraison/PraisonAI": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 10279,
-   "score_at_discovery": 93,
-   "source_at_discovery": "trending"
-  },
-  "maxdeg0/awesome-astra-trading": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 208,
-   "score_at_discovery": 92,
-   "source_at_discovery": "rising"
-  },
-  "Dgkncn/antigravity-breakarmor": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 377,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "sahenjp/RustXNG": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 136,
-   "score_at_discovery": 90,
-   "source_at_discovery": "search"
-  },
-  "Azzurriii/egron": {
-   "first_seen": "2026-12-14",
-   "until": "2026-12-28",
-   "stars_at_discovery": 242,
-   "score_at_discovery": 89,
-   "source_at_discovery": "hn"
-  },
   "abhinavxd/libredesk": {
    "first_seen": "2026-12-15",
    "until": "2026-12-29",
@@ -1084,7 +1014,91 @@
    "stars_at_discovery": 26998,
    "score_at_discovery": 100,
    "source_at_discovery": "trending"
+  },
+  "thisnick/agent-wechat": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 4794,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "HeyPuter/everything": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 16515,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "SandAI-org/MAGI-2": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 584,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "abedelez/assemblium": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 299,
+   "score_at_discovery": 94,
+   "source_at_discovery": "ai-trending"
+  },
+  "AliSharjeell/BUADive": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 821,
+   "score_at_discovery": 93,
+   "source_at_discovery": "search"
+  },
+  "AgentlyLabs/OpenFactory": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 1011,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "context-dot-dev/tablextract": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 174,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "anomalyco/bloodshot": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 6450,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "context-dot-dev/blood-browser": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 4641,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "devzeroo/PacketTriage": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 1007,
+   "score_at_discovery": 90,
+   "source_at_discovery": "search"
+  },
+  "mattpocock/skills": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 360121,
+   "score_at_discovery": 90,
+   "source_at_discovery": "trending"
+  },
+  "NousResearch/hermes-agent": {
+   "first_seen": "2026-12-29",
+   "until": "2027-01-12",
+   "stars_at_discovery": 277188,
+   "score_at_discovery": 77,
+   "source_at_discovery": "trending"
   }
  },
- "updated_at": "2026-12-28T13:46:43.010819+00:00"
+ "updated_at": "2026-12-29T13:10:05.067344+00:00"
 }
