@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-30",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 361707,
+   "language": "Shell"
+  },
+  {
+   "full_name": "obra/superpowers",
+   "stars": 345829,
+   "language": "Shell"
+  },
+  {
+   "full_name": "NousResearch/hermes-agent",
+   "stars": 277877,
+   "language": "Python"
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 225796,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "pbakaus/impeccable",
+   "stars": 133530,
+   "language": "Rust"
+  },
+  {
+   "full_name": "infiniflow/ragflow",
+   "stars": 97002,
+   "language": "Go"
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "stars": 89291,
+   "language": "Python"
+  },
+  {
+   "full_name": "coreyhaines31/marketingskills",
+   "stars": 69595,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "OpenBMB/VoxCPM",
+   "stars": 46355,
+   "language": "Python"
+  },
+  {
+   "full_name": "togg53192-cmd/jailbreaks",
+   "stars": 32268,
+   "language": ""
+  },
+  {
+   "full_name": "cursor/plugins",
+   "stars": 31622,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 31298,
+   "language": "Python"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 14281,
+   "language": "Python"
+  },
+  {
+   "full_name": "thisnick/agent-wechat",
+   "stars": 5695,
+   "language": "HTML"
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 5124,
+   "language": "Rust"
+  },
+  {
+   "full_name": "yushui2022/Moltskin-Browser",
+   "stars": 2530,
+   "language": "Python"
+  }
+ ]
+}

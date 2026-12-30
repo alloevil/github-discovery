@@ -1,75 +1,5 @@
 {
  "repos": {
-  "abhinavxd/libredesk": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 5113,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "AlexsJones/llmfit": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 40868,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "KeygraphHQ/shannon": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 54205,
-   "score_at_discovery": 100,
-   "source_at_discovery": "trending"
-  },
-  "future-agi/omega": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 412,
-   "score_at_discovery": 96,
-   "source_at_discovery": "search"
-  },
-  "xsser/agx": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 551,
-   "score_at_discovery": 93,
-   "source_at_discovery": "search"
-  },
-  "soflomart/proof-of-humanity": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 234,
-   "score_at_discovery": 92,
-   "source_at_discovery": "search"
-  },
-  "huami1314/Facet": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 919,
-   "score_at_discovery": 91,
-   "source_at_discovery": "search"
-  },
-  "heygen-com/hyperframes": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 104902,
-   "score_at_discovery": 89,
-   "source_at_discovery": "trending"
-  },
-  "cayden970207/nb3-pixel-character-craft": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 686,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
-  "vanwayplus/open_solved_jepa": {
-   "first_seen": "2026-12-15",
-   "until": "2026-12-29",
-   "stars_at_discovery": 306,
-   "score_at_discovery": 89,
-   "source_at_discovery": "search"
-  },
   "horizon-rust/horizon": {
    "first_seen": "2026-12-16",
    "until": "2026-12-30",
@@ -1098,7 +1028,84 @@
    "stars_at_discovery": 277188,
    "score_at_discovery": 77,
    "source_at_discovery": "trending"
+  },
+  "pbakaus/impeccable": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 133530,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "infiniflow/ragflow": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 97002,
+   "score_at_discovery": 100,
+   "source_at_discovery": "trending"
+  },
+  "kklemon/gpucc": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 853,
+   "score_at_discovery": 99,
+   "source_at_discovery": "hn"
+  },
+  "stlin256/paper-broadside": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 511,
+   "score_at_discovery": 96,
+   "source_at_discovery": "search"
+  },
+  "mino-minomushi/NatuPy": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 381,
+   "score_at_discovery": 95,
+   "source_at_discovery": "search"
+  },
+  "AmaLS367/AmaFloat": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 196,
+   "score_at_discovery": 93,
+   "source_at_discovery": "hn"
+  },
+  "andrewtdiz/anime-meadow": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 202,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "kevinzhow/mili-tts": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 461,
+   "score_at_discovery": 92,
+   "source_at_discovery": "search"
+  },
+  "firecrawl/firecrawl": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 225796,
+   "score_at_discovery": 91,
+   "source_at_discovery": "trending"
+  },
+  "LayoutXML/Umber-Finch-check": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 498,
+   "score_at_discovery": 91,
+   "source_at_discovery": "search"
+  },
+  "cursor/plugins": {
+   "first_seen": "2026-12-30",
+   "until": "2027-01-13",
+   "stars_at_discovery": 31622,
+   "score_at_discovery": 95,
+   "source_at_discovery": "trending"
   }
  },
- "updated_at": "2026-12-29T13:10:05.067344+00:00"
+ "updated_at": "2026-12-30T12:23:05.154353+00:00"
 }

@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T12:19:36+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 1,
+  "semi_min_met": false,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "githubnext/pdd-kit",
+      "url": "https://github.com/githubnext/pdd-kit",
+      "description": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+      "topic": "semi",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "stars": 1201,
+      "forks": 71,
+      "created_at": "2026-12-09T10:53:56Z",
+      "pushed_at": "2026-12-26T21:11:56Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 70,
+      "verified_at": "2026-12-30T12:19:33+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "topic": "ai",
+      "language": "Go",
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
+      ],
+      "license": "Apache-2.0",
+      "stars": 97002,
+      "forks": 11890,
+      "created_at": "2023-12-12T06:13:13Z",
+      "pushed_at": "2026-12-30T11:56:04Z",
+      "growth": {
+        "since": "2026-12-29",
+        "window_days": 1,
+        "stars_gained": 586,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2026-12-30T12:19:33+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "AmaLS367/AmaFloat",
+      "url": "https://github.com/AmaLS367/AmaFloat",
+      "description": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "bf16",
+        "cuda",
+        "deep-learning",
+        "entropy-coding",
+        "gpu",
+        "gpu-acceleration",
+        "huffman-coding",
+        "inference-engine",
+        "llm",
+        "llm-inference",
+        "lossless-compression",
+        "machine-learning",
+        "memory-optimization",
+        "mistralrs",
+        "model-compression",
+        "rust",
+        "safetensors",
+        "weight-compression"
+      ],
+      "license": "Apache-2.0",
+      "stars": 196,
+      "forks": 22,
+      "created_at": "2026-12-06T21:55:55Z",
+      "pushed_at": "2026-12-30T08:20:18Z",
+      "growth": {
+        "since": "2026-12-29",
+        "window_days": 1,
+        "stars_gained": 108,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "hn"
+        ],
+        "hn_title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+        "hn_score": 23,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 83,
+      "verified_at": "2026-12-30T12:19:34+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "kevinzhow/mili-tts",
+      "url": "https://github.com/kevinzhow/mili-tts",
+      "description": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 461,
+      "forks": 22,
+      "created_at": "2026-12-28T07:32:55Z",
+      "pushed_at": "2026-12-30T06:20:30Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 82,
+      "verified_at": "2026-12-30T12:19:34+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "LayoutXML/Umber-Finch-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "check",
+        "claude",
+        "finch",
+        "privacy",
+        "umber"
+      ],
+      "license": "",
+      "stars": 498,
+      "forks": 26,
+      "created_at": "2026-12-28T20:20:34Z",
+      "pushed_at": "2026-12-30T01:11:51Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 81,
+      "verified_at": "2026-12-30T12:19:34+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "zhengxinlan1995-code/Atelier-Canvas",
+      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "canvas",
+        "creative-tools",
+        "image-generation",
+        "infinite-canvas",
+        "mcp",
+        "react",
+        "tauri",
+        "typescript",
+        "video-generation"
+      ],
+      "license": "MIT",
+      "stars": 135,
+      "forks": 44,
+      "created_at": "2026-12-29T14:13:39Z",
+      "pushed_at": "2026-12-30T04:32:47Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 80,
+      "verified_at": "2026-12-30T12:19:35+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "speridlabs/mundus-dev",
+      "url": "https://github.com/speridlabs/mundus-dev",
+      "description": "Mundus Dev: an open-source 3D world model. Explorable scenes from text, photos or both.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "360-panorama",
+        "3d-generation",
+        "3d-world-model",
+        "gaussian-splatting",
+        "image-to-3d",
+        "text-to-3d",
+        "world-model"
+      ],
+      "license": "NOASSERTION",
+      "stars": 107,
+      "forks": 11,
+      "created_at": "2026-12-28T19:04:03Z",
+      "pushed_at": "2026-12-29T20:16:05Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 79,
+      "verified_at": "2026-12-30T12:19:35+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "skydivelight/SkydiveLight",
+      "url": "https://github.com/skydivelight/SkydiveLight",
+      "description": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "computer-use",
+        "computer-use-agents",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "full-duplex",
+        "gui-agent",
+        "multimodal",
+        "qwen",
+        "real-time",
+        "vllm",
+        "voice-agent"
+      ],
+      "license": "Apache-2.0",
+      "stars": 298,
+      "forks": 15,
+      "created_at": "2026-12-26T13:47:37Z",
+      "pushed_at": "2026-12-28T14:59:22Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2026-12-30T12:19:36+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "SenmuuuuW/dsh-Grind",
+      "url": "https://github.com/SenmuuuuW/dsh-Grind",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ai-tutor",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "education",
+        "feynman-technique",
+        "learning",
+        "whiteboard"
+      ],
+      "license": "MIT",
+      "stars": 537,
+      "forks": 28,
+      "created_at": "2026-12-25T02:58:40Z",
+      "pushed_at": "2026-12-30T10:09:07Z",
+      "growth": {
+        "since": "2026-12-29",
+        "window_days": 1,
+        "stars_gained": 171,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2026-12-30T12:19:36+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "alesha-pro/Tundra",
+      "url": "https://github.com/alesha-pro/Tundra",
+      "description": "Ampere-first LLM inference engine.",
+      "topic": "ai",
+      "language": "C++",
+      "topics": [
+        "ampere",
+        "cuda",
+        "gguf",
+        "inference",
+        "llm",
+        "local-ai",
+        "moe",
+        "openai-compatible",
+        "rtx-3090",
+        "vlm"
+      ],
+      "license": "MIT",
+      "stars": 431,
+      "forks": 55,
+      "created_at": "2026-12-26T08:00:49Z",
+      "pushed_at": "2026-12-30T09:46:37Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 77,
+      "verified_at": "2026-12-30T12:19:36+00:00"
+    }
+  ]
+}

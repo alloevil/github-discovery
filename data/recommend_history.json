@@ -1,7 +1,7 @@
 {
   "repos": {
     "obra/superpowers": {
-      "count": 15,
+      "count": 16,
       "scores": [
         100,
         100,
@@ -17,9 +17,10 @@
         90,
         91,
         67,
+        90,
         90
       ],
-      "last_recommended": "2026-12-16T00:46:51.945104+00:00"
+      "last_recommended": "2026-12-30T12:19:32.976506+00:00"
     },
     "mattpocock/skills": {
       "count": 14,
@@ -102,13 +103,14 @@
       "last_recommended": "2026-12-01T23:12:49.750567+00:00"
     },
     "cursor/plugins": {
-      "count": 3,
+      "count": 4,
       "scores": [
         94,
         95,
-        93
+        93,
+        95
       ],
-      "last_recommended": "2026-12-03T04:20:59.778079+00:00"
+      "last_recommended": "2026-12-30T12:19:32.973083+00:00"
     },
     "HKUDS/CLI-Anything": {
       "count": 3,
@@ -146,77 +148,15 @@
       ],
       "last_recommended": "2026-12-04T05:36:00.398923+00:00"
     },
-    "beautifulrem/tdl-next": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-11-29T13:48:21.358568+00:00"
-    },
-    "Root0ne/gguf-radar": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-29T13:48:21.360075+00:00"
-    },
-    "forguse/ref-to-pptx-skill": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-11-29T13:48:21.361240+00:00"
-    },
-    "vix0e0e/VIctory-LITE": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-11-29T13:48:21.362384+00:00"
-    },
-    "Reukix/Reloc": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-11-29T13:48:21.363525+00:00"
-    },
     "DeadInternetStudios/100x-engineer-skill": {
-      "count": 3,
+      "count": 4,
       "scores": [
         90,
         70,
-        72
+        72,
+        91
       ],
-      "last_recommended": "2026-12-18T10:49:50.971118+00:00"
-    },
-    "kitlangton/effect-institute": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-29T13:48:21.365847+00:00"
-    },
-    "herreirasaint/machine-learning-signal-finder": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-29T13:48:21.366988+00:00"
-    },
-    "kamalnandana/viruagent-automation-cli": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-29T13:48:21.368136+00:00"
-    },
-    "abenalisrandolph/riverse-ai-agent": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-11-29T13:48:21.369287+00:00"
+      "last_recommended": "2026-12-30T12:19:32.974967+00:00"
     },
     "leaf7684/windows-modern-media-player": {
       "count": 1,
@@ -2322,7 +2262,77 @@
         90
       ],
       "last_recommended": "2026-12-29T13:06:36.885476+00:00"
+    },
+    "pbakaus/impeccable": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-30T12:19:32.958762+00:00"
+    },
+    "infiniflow/ragflow": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-30T12:19:32.960324+00:00"
+    },
+    "kklemon/gpucc": {
+      "count": 1,
+      "scores": [
+        99
+      ],
+      "last_recommended": "2026-12-30T12:19:32.961699+00:00"
+    },
+    "stlin256/paper-broadside": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-30T12:19:32.963057+00:00"
+    },
+    "mino-minomushi/NatuPy": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-30T12:19:32.964443+00:00"
+    },
+    "AmaLS367/AmaFloat": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-30T12:19:32.965886+00:00"
+    },
+    "andrewtdiz/anime-meadow": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-30T12:19:32.967247+00:00"
+    },
+    "kevinzhow/mili-tts": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2026-12-30T12:19:32.968595+00:00"
+    },
+    "firecrawl/firecrawl": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-30T12:19:32.970174+00:00"
+    },
+    "LayoutXML/Umber-Finch-check": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2026-12-30T12:19:32.971629+00:00"
     }
   },
-  "updated_at": "2026-12-29T13:06:36.888130+00:00"
+  "updated_at": "2026-12-30T12:19:32.976527+00:00"
 }
