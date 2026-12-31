@@ -3,12 +3,78 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-30T18:00:00Z</updated>
+  <updated>2026-12-31T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</title>
+    <id>https://github.com/shinyobjectz/raea#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/shinyobjectz/raea"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+
+Why: +943/day · Trending · 7.6x accelerating
+Score: 100/100 | Language: TypeScript | ⭐ 9008 (+943.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>physicsdolphin/nv-uefi-unlocker — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</title>
+    <id>https://github.com/physicsdolphin/nv-uefi-unlocker#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/physicsdolphin/nv-uefi-unlocker"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.
+
+Why: +1855/day · Trending · 17.5x accelerating
+Score: 100/100 | Language: Rust | ⭐ 6979 (+1855.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>anomalyco/switchblade — A native keyboard launcher for macOS, Windows, and Linux, written in Blood.</title>
+    <id>https://github.com/anomalyco/switchblade#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/anomalyco/switchblade"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
+
+Why: +512/day · Search
+Score: 96/100 | Language: C | ⭐ 1025 (+512.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>toyxyz/Anime-Character-AI-Guide — A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.</title>
+    <id>https://github.com/toyxyz/Anime-Character-AI-Guide#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/toyxyz/Anime-Character-AI-Guide"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.
+
+Why: +455/day · AI/ML
+Score: 96/100 | Language: HTML | ⭐ 455 (+455.0/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>WindySha/WinDroid — Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.</title>
+    <id>https://github.com/WindySha/WinDroid#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/WindySha/WinDroid"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.
+
+Why: +398/day · Search
+Score: 95/100 | Language: C++ | ⭐ 1194 (+398.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</title>
+    <id>https://github.com/KeygraphHQ/shannon#2026-12-31</id>
+    <link rel="alternate" type="text/html" href="https://github.com/KeygraphHQ/shannon"/>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <published>2026-12-31T18:00:00Z</published>
+    <summary>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+Why: +171/day · Trending
+Score: 77/100 | Language: TypeScript | ⭐ 55772 (+171.0/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>pbakaus/impeccable — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</title>
     <id>https://github.com/pbakaus/impeccable#2026-12-30</id>
@@ -833,60 +899,5 @@ Score: 97/100 | Language: Go | ⭐ 41079 (+245.0/day) | Source: trending</summar
 
 Why: +242/day · AI/ML
 Score: 72/100 | Language: JavaScript | ⭐ 7756 (+241.8/day) | Source: ai-trending</summary>
-  </entry>
-  <entry>
-    <title>danieldaeschle/rusty-teams — A fast, native Microsoft Teams chat client.</title>
-    <id>https://github.com/danieldaeschle/rusty-teams#2026-12-17</id>
-    <link rel="alternate" type="text/html" href="https://github.com/danieldaeschle/rusty-teams"/>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <published>2026-12-17T18:00:00Z</published>
-    <summary>A fast, native Microsoft Teams chat client.
-
-Why: +1003/day · Trending · 24.4x accelerating
-Score: 100/100 | Language: Rust | ⭐ 2872 (+1003.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>naklecha/caramel-2 — Caramel-2, a voice model that runs on your MacBook</title>
-    <id>https://github.com/naklecha/caramel-2#2026-12-17</id>
-    <link rel="alternate" type="text/html" href="https://github.com/naklecha/caramel-2"/>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <published>2026-12-17T18:00:00Z</published>
-    <summary>Caramel-2, a voice model that runs on your MacBook
-
-Why: +552/day · Search
-Score: 96/100 | Language: Python | ⭐ 552 (+552.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>lymvista/DeskDive — Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</title>
-    <id>https://github.com/lymvista/DeskDive#2026-12-17</id>
-    <link rel="alternate" type="text/html" href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <published>2026-12-17T18:00:00Z</published>
-    <summary>Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-
-Why: +1683/day · Search+HN · 1.9x accelerating
-Score: 95/100 | Language: Rust | ⭐ 1758 (+1683.0/day) | Source: search + hn</summary>
-  </entry>
-  <entry>
-    <title>nexu-io/opentv — 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.</title>
-    <id>https://github.com/nexu-io/opentv#2026-12-17</id>
-    <link rel="alternate" type="text/html" href="https://github.com/nexu-io/opentv"/>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <published>2026-12-17T18:00:00Z</published>
-    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.
-
-Why: +397/day · Search
-Score: 95/100 | Language: TypeScript | ⭐ 794 (+397.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</title>
-    <id>https://github.com/TiElixir/blender-anything#2026-12-17</id>
-    <link rel="alternate" type="text/html" href="https://github.com/TiElixir/blender-anything"/>
-    <updated>2026-12-17T18:00:00Z</updated>
-    <published>2026-12-17T18:00:00Z</published>
-    <summary>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-
-Why: +417/day · Search
-Score: 95/100 | Language: Python | ⭐ 417 (+417.0/day) | Source: search</summary>
   </entry>
 </feed>

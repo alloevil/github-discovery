@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-31",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 363112,
+   "language": "Shell"
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 226925,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "stars": 90236,
+   "language": "Python"
+  },
+  {
+   "full_name": "bytedance/deer-flow",
+   "stars": 88026,
+   "language": "Python"
+  },
+  {
+   "full_name": "KeygraphHQ/shannon",
+   "stars": 55772,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "soxoj/maigret",
+   "stars": 42611,
+   "language": "Python"
+  },
+  {
+   "full_name": "OpenBMB/MiniCPM-o",
+   "stars": 27863,
+   "language": "Python"
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 15517,
+   "language": "Python"
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "stars": 9008,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "hatchet-dev/hatchet",
+   "stars": 8610,
+   "language": "Go"
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 6979,
+   "language": "Rust"
+  }
+ ]
+}

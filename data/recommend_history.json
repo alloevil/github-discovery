@@ -158,76 +158,6 @@
       ],
       "last_recommended": "2026-12-30T12:19:32.974967+00:00"
     },
-    "leaf7684/windows-modern-media-player": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.842912+00:00"
-    },
-    "oatraven/pro-tools-audio-x64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.845197+00:00"
-    },
-    "syscall879/nsp-box-emulator-x64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.847244+00:00"
-    },
-    "chunkbuffer/gemma-3-local-ai-win64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.849258+00:00"
-    },
-    "sparktart87/localsend-pro": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.851311+00:00"
-    },
-    "tantivyassembly/american-truck-simulator-companion-x64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.853307+00:00"
-    },
-    "statorwander4815/reaper-daw": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.855296+00:00"
-    },
-    "Graysons504/liveportrait-webui": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.857648+00:00"
-    },
-    "BjornLester82/code-blocks-session-manager-x64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.859630+00:00"
-    },
-    "catherinehosseini/trellis-3d-cuda": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-11-30T16:13:43.861615+00:00"
-    },
     "readmet3xt-lab/foxhound": {
       "count": 1,
       "scores": [
@@ -1228,11 +1158,12 @@
       "last_recommended": "2026-12-15T05:41:58.911010+00:00"
     },
     "KeygraphHQ/shannon": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        100
+        100,
+        77
       ],
-      "last_recommended": "2026-12-15T05:41:58.913078+00:00"
+      "last_recommended": "2026-12-31T12:44:59.922723+00:00"
     },
     "future-agi/omega": {
       "count": 1,
@@ -2332,7 +2263,77 @@
         91
       ],
       "last_recommended": "2026-12-30T12:19:32.971629+00:00"
+    },
+    "shinyobjectz/raea": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-31T12:44:59.906281+00:00"
+    },
+    "physicsdolphin/nv-uefi-unlocker": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2026-12-31T12:44:59.908050+00:00"
+    },
+    "anomalyco/switchblade": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-31T12:44:59.909527+00:00"
+    },
+    "toyxyz/Anime-Character-AI-Guide": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2026-12-31T12:44:59.911973+00:00"
+    },
+    "WindySha/WinDroid": {
+      "count": 1,
+      "scores": [
+        95
+      ],
+      "last_recommended": "2026-12-31T12:44:59.913550+00:00"
+    },
+    "s-kris/transfuse": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-31T12:44:59.914876+00:00"
+    },
+    "ai-forever/Kandinsky3D": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-31T12:44:59.916210+00:00"
+    },
+    "facebookresearch/stem-fission": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2026-12-31T12:44:59.917579+00:00"
+    },
+    "colombo-77/Trapman": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-31T12:44:59.919066+00:00"
+    },
+    "gabrielbuzziv/social-farm": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2026-12-31T12:44:59.921094+00:00"
     }
   },
-  "updated_at": "2026-12-30T12:19:32.976527+00:00"
+  "updated_at": "2026-12-31T12:44:59.922737+00:00"
 }
