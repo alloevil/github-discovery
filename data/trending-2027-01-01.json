@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-01",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 364153,
+   "language": "Shell"
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 227838,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 86370,
+   "language": "Python"
+  },
+  {
+   "full_name": "LadybirdBrowser/ladybird",
+   "stars": 73421,
+   "language": "Rust"
+  },
+  {
+   "full_name": "KeygraphHQ/shannon",
+   "stars": 56215,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "DavidHDev/react-bits",
+   "stars": 56186,
+   "language": "JavaScript"
+  },
+  {
+   "full_name": "soxoj/maigret",
+   "stars": 43336,
+   "language": "Python"
+  },
+  {
+   "full_name": "AlexsJones/llmfit",
+   "stars": 42291,
+   "language": "Rust"
+  },
+  {
+   "full_name": "OpenBMB/MiniCPM-o",
+   "stars": 28217,
+   "language": "Python"
+  },
+  {
+   "full_name": "huggingface/speech-to-speech",
+   "stars": 14473,
+   "language": "Python"
+  },
+  {
+   "full_name": "google/osv-scanner",
+   "stars": 12413,
+   "language": "Go"
+  },
+  {
+   "full_name": "hatchet-dev/hatchet",
+   "stars": 8927,
+   "language": "Go"
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 8549,
+   "language": "Rust"
+  },
+  {
+   "full_name": "t8y2/motty",
+   "stars": 6605,
+   "language": "Go"
+  },
+  {
+   "full_name": "NVIDIA/SkillEvaluator",
+   "stars": 5461,
+   "language": "Python"
+  }
+ ]
+}

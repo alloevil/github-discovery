@@ -75,33 +75,6 @@
       ],
       "last_recommended": "2026-12-05T13:47:11.381188+00:00"
     },
-    "elementalsouls/Claude-BugHunter": {
-      "count": 3,
-      "scores": [
-        100,
-        100,
-        100
-      ],
-      "last_recommended": "2026-12-01T23:12:49.746164+00:00"
-    },
-    "mvanhorn/last30days-skill": {
-      "count": 3,
-      "scores": [
-        100,
-        99,
-        100
-      ],
-      "last_recommended": "2026-12-01T23:12:49.749247+00:00"
-    },
-    "google-labs-code/stitch-skills": {
-      "count": 3,
-      "scores": [
-        98,
-        99,
-        100
-      ],
-      "last_recommended": "2026-12-01T23:12:49.750567+00:00"
-    },
     "cursor/plugins": {
       "count": 4,
       "scores": [
@@ -157,146 +130,6 @@
         91
       ],
       "last_recommended": "2026-12-30T12:19:32.974967+00:00"
-    },
-    "readmet3xt-lab/foxhound": {
-      "count": 1,
-      "scores": [
-        100
-      ],
-      "last_recommended": "2026-12-01T23:12:49.724812+00:00"
-    },
-    "Nwflower/Reims-Go": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-12-01T23:12:49.726349+00:00"
-    },
-    "uplandmiller/claude-code-cli-studio-x64": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-12-01T23:12:49.727851+00:00"
-    },
-    "antfu/img-auto-parallax": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-12-01T23:12:49.729166+00:00"
-    },
-    "QuixiAI/nvdriver": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-12-01T23:12:49.735283+00:00"
-    },
-    "plug650/geoserver-pro-x64": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-12-01T23:12:49.738633+00:00"
-    },
-    "quiccheese/code-blocks-session-manager": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-12-01T23:12:49.741121+00:00"
-    },
-    "finiteloop/truss": {
-      "count": 1,
-      "scores": [
-        95
-      ],
-      "last_recommended": "2026-12-01T23:12:49.742383+00:00"
-    },
-    "vktory6/VKtory": {
-      "count": 1,
-      "scores": [
-        94
-      ],
-      "last_recommended": "2026-12-01T23:12:49.743692+00:00"
-    },
-    "morainefailover5640/rabby-wallet-bot-cli": {
-      "count": 1,
-      "scores": [
-        93
-      ],
-      "last_recommended": "2026-12-01T23:12:49.744957+00:00"
-    },
-    "hedgerowriverbed/rustdesk-pro": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-12-02T06:09:11.948488+00:00"
-    },
-    "forth288/code-blocks-session-manager": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-12-02T06:09:11.950680+00:00"
-    },
-    "arashpalmer875/sd-xl-offset-example-lora-1-portable-x64": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-12-02T06:09:11.952764+00:00"
-    },
-    "phillip3275/parallels-desktop-setup": {
-      "count": 1,
-      "scores": [
-        90
-      ],
-      "last_recommended": "2026-12-02T06:09:11.954815+00:00"
-    },
-    "lantern665/meteora-dlmm-bot-cli": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-12-02T06:09:11.956933+00:00"
-    },
-    "prairiesshd93/jito-mev-shredstream-bot-trading": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-12-02T06:09:11.961436+00:00"
-    },
-    "gaborhood/ldsr-portable": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-12-02T06:09:11.963516+00:00"
-    },
-    "HSgod/ps5-fpsunlocker-gta6": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-12-02T06:09:11.965567+00:00"
-    },
-    "shashanks44/play-ht-pro-2026": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-12-02T06:09:11.967580+00:00"
-    },
-    "volkannowak/matlab-r2024b": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-12-02T06:09:11.969644+00:00"
     },
     "paipiange/uncensored-nsfw-ai-zh": {
       "count": 1,
@@ -517,11 +350,12 @@
       "last_recommended": "2026-12-06T13:58:31.873897+00:00"
     },
     "unslothai/unsloth": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        100
+        100,
+        78
       ],
-      "last_recommended": "2026-12-06T13:58:31.876104+00:00"
+      "last_recommended": "2027-01-01T13:13:45.606274+00:00"
     },
     "thesysdev/openui": {
       "count": 2,
@@ -1151,11 +985,12 @@
       "last_recommended": "2026-12-15T05:41:58.908681+00:00"
     },
     "AlexsJones/llmfit": {
-      "count": 1,
+      "count": 2,
       "scores": [
-        100
+        100,
+        70
       ],
-      "last_recommended": "2026-12-15T05:41:58.911010+00:00"
+      "last_recommended": "2027-01-01T13:13:45.608403+00:00"
     },
     "KeygraphHQ/shannon": {
       "count": 2,
@@ -2333,7 +2168,77 @@
         93
       ],
       "last_recommended": "2026-12-31T12:44:59.921094+00:00"
+    },
+    "soxoj/maigret": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2027-01-01T13:13:45.585837+00:00"
+    },
+    "OpenBMB/MiniCPM-o": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2027-01-01T13:13:45.588104+00:00"
+    },
+    "hatchet-dev/hatchet": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2027-01-01T13:13:45.590107+00:00"
+    },
+    "yasirnoori/unslop-dashboard": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2027-01-01T13:13:45.592121+00:00"
+    },
+    "anomalyco/bleed": {
+      "count": 1,
+      "scores": [
+        96
+      ],
+      "last_recommended": "2027-01-01T13:13:45.594204+00:00"
+    },
+    "di404/lvdou-tts": {
+      "count": 1,
+      "scores": [
+        94
+      ],
+      "last_recommended": "2027-01-01T13:13:45.596190+00:00"
+    },
+    "fr4gout/glide": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2027-01-01T13:13:45.598197+00:00"
+    },
+    "kaoticon/qlens": {
+      "count": 1,
+      "scores": [
+        93
+      ],
+      "last_recommended": "2027-01-01T13:13:45.600231+00:00"
+    },
+    "farrashaykar/not-just-x": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2027-01-01T13:13:45.602228+00:00"
+    },
+    "alecharmon/smear": {
+      "count": 1,
+      "scores": [
+        92
+      ],
+      "last_recommended": "2027-01-01T13:13:45.604251+00:00"
     }
   },
-  "updated_at": "2026-12-31T12:44:59.922737+00:00"
+  "updated_at": "2027-01-01T13:13:45.608429+00:00"
 }

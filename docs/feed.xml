@@ -3,12 +3,89 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2026-12-31T18:00:00Z</updated>
+  <updated>2027-01-01T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>soxoj/maigret — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites</title>
+    <id>https://github.com/soxoj/maigret#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/soxoj/maigret"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+
+Why: +725/day · Trending · 39.8x accelerating
+Score: 100/100 | Language: Python | ⭐ 43336 (+725.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>OpenBMB/MiniCPM-o — See, listen, and speak while thinking and acting.</title>
+    <id>https://github.com/OpenBMB/MiniCPM-o#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/OpenBMB/MiniCPM-o"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>See, listen, and speak while thinking and acting.
+
+Why: +354/day · Trending · 13.4x accelerating
+Score: 98/100 | Language: Python | ⭐ 28217 (+354.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>hatchet-dev/hatchet — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows</title>
+    <id>https://github.com/hatchet-dev/hatchet#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/hatchet-dev/hatchet"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+Why: +317/day · Trending · 39.5x accelerating
+Score: 98/100 | Language: Go | ⭐ 8927 (+317.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>yasirnoori/unslop-dashboard — A Claude skill that turns a vibecoded dashboard into one that looks designed.</title>
+    <id>https://github.com/yasirnoori/unslop-dashboard#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/yasirnoori/unslop-dashboard"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>A Claude skill that turns a vibecoded dashboard into one that looks designed.
+
+Why: +601/day · AI/ML
+Score: 96/100 | Language: CSS | ⭐ 601 (+601.0/day) | Source: ai-trending</summary>
+  </entry>
+  <entry>
+    <title>anomalyco/bleed — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.</title>
+    <id>https://github.com/anomalyco/bleed#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/anomalyco/bleed"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+
+Why: +786/day · Search
+Score: 96/100 | Language: ? | ⭐ 1573 (+786.5/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>unslothai/unsloth — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</title>
+    <id>https://github.com/unslothai/unsloth#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+Why: +136/day · Trending · 1.8x accelerating
+Score: 78/100 | Language: Python | ⭐ 86370 (+135.7/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
+    <id>https://github.com/AlexsJones/llmfit#2027-01-01</id>
+    <link rel="alternate" type="text/html" href="https://github.com/AlexsJones/llmfit"/>
+    <updated>2027-01-01T18:00:00Z</updated>
+    <published>2027-01-01T18:00:00Z</published>
+    <summary>Hundreds of models &amp; providers. One command to find what runs on your hardware.
+
+Why: +63/day · Trending
+Score: 70/100 | Language: Rust | ⭐ 42291 (+62.7/day) | Source: trending</summary>
+  </entry>
   <entry>
     <title>shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</title>
     <id>https://github.com/shinyobjectz/raea#2026-12-31</id>
@@ -833,71 +910,5 @@ Score: 91/100 | Language: Python | ⭐ 163 (+163.0/day) | Source: rising</summar
 
 Why: +3839/day · Search+AI/ML
 Score: 90/100 | Language: Python | ⭐ 32001 (+3839.0/day) | Source: search + ai-trending</summary>
-  </entry>
-  <entry>
-    <title>shanraisshan/claude-code-best-practice — from vibe coding to agentic engineering - practice makes claude perfect</title>
-    <id>https://github.com/shanraisshan/claude-code-best-practice#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/shanraisshan/claude-code-best-practice"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>from vibe coding to agentic engineering - practice makes claude perfect
-
-Why: +1141/day · Trending · 6.4x accelerating
-Score: 100/100 | Language: HTML | ⭐ 73028 (+1141.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions</title>
-    <id>https://github.com/google-gemini/gemini-skills#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/gemini-skills"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>Skills for the Gemini API, SDK and model/agent interactions
-
-Why: +696/day · Trending · 34.8x accelerating
-Score: 100/100 | Language: Python | ⭐ 6304 (+696.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>commaai/openpilot — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</title>
-    <id>https://github.com/commaai/openpilot#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/commaai/openpilot"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-
-Why: +698/day · Trending · 39.1x accelerating
-Score: 100/100 | Language: Python | ⭐ 65607 (+698.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>aquasecurity/trivy — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</title>
-    <id>https://github.com/aquasecurity/trivy#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/aquasecurity/trivy"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-
-Why: +312/day · Trending · 21.4x accelerating
-Score: 98/100 | Language: Go | ⭐ 40965 (+312.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>gofiber/fiber — ⚡️ Express inspired web framework written in Go</title>
-    <id>https://github.com/gofiber/fiber#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/gofiber/fiber"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>⚡️ Express inspired web framework written in Go
-
-Why: +245/day · Trending · 15.1x accelerating
-Score: 97/100 | Language: Go | ⭐ 41079 (+245.0/day) | Source: trending</summary>
-  </entry>
-  <entry>
-    <title>DeadInternetStudios/100x-engineer-skill — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</title>
-    <id>https://github.com/DeadInternetStudios/100x-engineer-skill#2026-12-18</id>
-    <link rel="alternate" type="text/html" href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <published>2026-12-18T18:00:00Z</published>
-    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-
-Why: +242/day · AI/ML
-Score: 72/100 | Language: JavaScript | ⭐ 7756 (+241.8/day) | Source: ai-trending</summary>
   </entry>
 </feed>
