@@ -3,12 +3,67 @@
   <title>GitHub Discovery</title>
   <subtitle>Discover trending GitHub repos before they go viral</subtitle>
   <id>https://alloevil.github.io/github-discovery/</id>
-  <updated>2027-01-01T18:00:00Z</updated>
+  <updated>2027-01-02T18:00:00Z</updated>
   <author>
     <name>GitHub Discovery</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://alloevil.github.io/github-discovery/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alloevil.github.io/github-discovery"/>
+  <entry>
+    <title>NVIDIA/SkillEvaluator — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</title>
+    <id>https://github.com/NVIDIA/SkillEvaluator#2027-01-02</id>
+    <link rel="alternate" type="text/html" href="https://github.com/NVIDIA/SkillEvaluator"/>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <published>2027-01-02T18:00:00Z</published>
+    <summary>Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
+
+Why: +726/day · Trending · 22.5x accelerating
+Score: 100/100 | Language: Python | ⭐ 6187 (+726.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>t8y2/motty — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</title>
+    <id>https://github.com/t8y2/motty#2027-01-02</id>
+    <link rel="alternate" type="text/html" href="https://github.com/t8y2/motty"/>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <published>2027-01-02T18:00:00Z</published>
+    <summary>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+
+Why: +615/day · Trending · 6.1x accelerating
+Score: 100/100 | Language: Go | ⭐ 7220 (+615.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>iagoesteevezz/toysRust — A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.</title>
+    <id>https://github.com/iagoesteevezz/toysRust#2027-01-02</id>
+    <link rel="alternate" type="text/html" href="https://github.com/iagoesteevezz/toysRust"/>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <published>2027-01-02T18:00:00Z</published>
+    <summary>A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.
+
+Why: +993/day · Search · 3.2x accelerating
+Score: 100/100 | Language: Rust | ⭐ 1539 (+993.0/day) | Source: search</summary>
+  </entry>
+  <entry>
+    <title>LadybirdBrowser/ladybird — Truly independent web browser</title>
+    <id>https://github.com/LadybirdBrowser/ladybird#2027-01-02</id>
+    <link rel="alternate" type="text/html" href="https://github.com/LadybirdBrowser/ladybird"/>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <published>2027-01-02T18:00:00Z</published>
+    <summary>Truly independent web browser
+
+Why: +353/day · Trending · 4.5x accelerating
+Score: 98/100 | Language: Rust | ⭐ 73774 (+353.0/day) | Source: trending</summary>
+  </entry>
+  <entry>
+    <title>Accio-org/SkyCUA — ⚡ SkyCUA | Real-time computer use — act fast, think when needed.</title>
+    <id>https://github.com/Accio-org/SkyCUA#2027-01-02</id>
+    <link rel="alternate" type="text/html" href="https://github.com/Accio-org/SkyCUA"/>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <published>2027-01-02T18:00:00Z</published>
+    <summary>⚡ SkyCUA | Real-time computer use — act fast, think when needed.
+
+Why: +901/day · Search+HF Papers
+Score: 91/100 | Language: Python | ⭐ 1424 (+901.0/day) | Source: search + hf-papers</summary>
+  </entry>
   <entry>
     <title>soxoj/maigret — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites</title>
     <id>https://github.com/soxoj/maigret#2027-01-01</id>
@@ -855,60 +910,5 @@ Score: 96/100 | Language: Python | ⭐ 911 (+911.0/day) | Source: search</summar
 
 Why: +3023/day · Search
 Score: 92/100 | Language: C | ⭐ 6496 (+3023.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.</title>
-    <id>https://github.com/web-casa/divemakeup#2026-12-19</id>
-    <link rel="alternate" type="text/html" href="https://github.com/web-casa/divemakeup"/>
-    <updated>2026-12-19T18:00:00Z</updated>
-    <published>2026-12-19T18:00:00Z</published>
-    <summary>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.
-
-Why: +446/day · Search
-Score: 95/100 | Language: Go | ⭐ 893 (+446.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>jd-opensource/AnyDive — A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.</title>
-    <id>https://github.com/jd-opensource/AnyDive#2026-12-19</id>
-    <link rel="alternate" type="text/html" href="https://github.com/jd-opensource/AnyDive"/>
-    <updated>2026-12-19T18:00:00Z</updated>
-    <published>2026-12-19T18:00:00Z</published>
-    <summary>A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.
-
-Why: +322/day · Search
-Score: 94/100 | Language: Python | ⭐ 643 (+321.5/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.</title>
-    <id>https://github.com/azakhary/humanoit#2026-12-19</id>
-    <link rel="alternate" type="text/html" href="https://github.com/azakhary/humanoit"/>
-    <updated>2026-12-19T18:00:00Z</updated>
-    <published>2026-12-19T18:00:00Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-
-Why: +1234/day · Search
-Score: 91/100 | Language: JavaScript | ⭐ 3115 (+1234.0/day) | Source: search</summary>
-  </entry>
-  <entry>
-    <title>JoasASantos/artex-arsenal-kit — Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.</title>
-    <id>https://github.com/JoasASantos/artex-arsenal-kit#2026-12-19</id>
-    <link rel="alternate" type="text/html" href="https://github.com/JoasASantos/artex-arsenal-kit"/>
-    <updated>2026-12-19T18:00:00Z</updated>
-    <published>2026-12-19T18:00:00Z</published>
-    <summary>Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.
-
-Why: +163/day · Rising
-Score: 91/100 | Language: Python | ⭐ 163 (+163.0/day) | Source: rising</summary>
-  </entry>
-  <entry>
-    <title>walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</title>
-    <id>https://github.com/walidboulanouar/freefall#2026-12-19</id>
-    <link rel="alternate" type="text/html" href="https://github.com/walidboulanouar/freefall"/>
-    <updated>2026-12-19T18:00:00Z</updated>
-    <published>2026-12-19T18:00:00Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-
-Why: +3839/day · Search+AI/ML
-Score: 90/100 | Language: Python | ⭐ 32001 (+3839.0/day) | Source: search + ai-trending</summary>
   </entry>
 </feed>
