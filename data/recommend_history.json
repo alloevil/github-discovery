@@ -131,76 +131,6 @@
       ],
       "last_recommended": "2026-12-30T12:19:32.974967+00:00"
     },
-    "paipiange/uncensored-nsfw-ai-zh": {
-      "count": 1,
-      "scores": [
-        96
-      ],
-      "last_recommended": "2026-12-03T04:20:59.760858+00:00"
-    },
-    "mxhm11cr/WSM": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-12-03T04:20:59.762827+00:00"
-    },
-    "Futureppo/fuck_baidunetdisk": {
-      "count": 1,
-      "scores": [
-        91
-      ],
-      "last_recommended": "2026-12-03T04:20:59.764574+00:00"
-    },
-    "theNetworkChuck/the-burrow": {
-      "count": 1,
-      "scores": [
-        89
-      ],
-      "last_recommended": "2026-12-03T04:20:59.766271+00:00"
-    },
-    "lobomfz/VIctory-xmem": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-12-03T04:20:59.767985+00:00"
-    },
-    "joeseesun/qiaomu-ui-learn-agy": {
-      "count": 1,
-      "scores": [
-        88
-      ],
-      "last_recommended": "2026-12-03T04:20:59.769671+00:00"
-    },
-    "LumineResearch/Lumine2": {
-      "count": 1,
-      "scores": [
-        86
-      ],
-      "last_recommended": "2026-12-03T04:20:59.771345+00:00"
-    },
-    "QwenAudio/Qwen-Audio-Jev": {
-      "count": 1,
-      "scores": [
-        86
-      ],
-      "last_recommended": "2026-12-03T04:20:59.773011+00:00"
-    },
-    "flatwhiteflow/flatwhite-ha": {
-      "count": 1,
-      "scores": [
-        85
-      ],
-      "last_recommended": "2026-12-03T04:20:59.774685+00:00"
-    },
-    "syncproxybyte/crystaldiskinfo-pro": {
-      "count": 1,
-      "scores": [
-        85
-      ],
-      "last_recommended": "2026-12-03T04:20:59.776375+00:00"
-    },
     "kasonye/browser-pilot": {
       "count": 1,
       "scores": [
@@ -2238,7 +2168,77 @@
         92
       ],
       "last_recommended": "2027-01-01T13:13:45.604251+00:00"
+    },
+    "NVIDIA/SkillEvaluator": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2027-01-02T11:47:42.141363+00:00"
+    },
+    "t8y2/motty": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2027-01-02T11:47:42.143361+00:00"
+    },
+    "iagoesteevezz/toysRust": {
+      "count": 1,
+      "scores": [
+        100
+      ],
+      "last_recommended": "2027-01-02T11:47:42.145063+00:00"
+    },
+    "LadybirdBrowser/ladybird": {
+      "count": 1,
+      "scores": [
+        98
+      ],
+      "last_recommended": "2027-01-02T11:47:42.146688+00:00"
+    },
+    "Accio-org/SkyCUA": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2027-01-02T11:47:42.148367+00:00"
+    },
+    "mahimairaja/tinyasr.blood": {
+      "count": 1,
+      "scores": [
+        91
+      ],
+      "last_recommended": "2027-01-02T11:47:42.150035+00:00"
+    },
+    "storytold/craft-anything": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2027-01-02T11:47:42.151694+00:00"
+    },
+    "zhinea/tinydroid": {
+      "count": 1,
+      "scores": [
+        90
+      ],
+      "last_recommended": "2027-01-02T11:47:42.153338+00:00"
+    },
+    "RitianLuo/HearthMagician": {
+      "count": 1,
+      "scores": [
+        89
+      ],
+      "last_recommended": "2027-01-02T11:47:42.154980+00:00"
+    },
+    "lutfur-rahman-build/ai-talking-head-reel-editor": {
+      "count": 1,
+      "scores": [
+        88
+      ],
+      "last_recommended": "2027-01-02T11:47:42.156632+00:00"
     }
   },
-  "updated_at": "2027-01-01T13:13:45.608429+00:00"
+  "updated_at": "2027-01-02T11:47:42.156652+00:00"
 }

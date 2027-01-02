@@ -1,0 +1,442 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:47:46+00:00",
+  "every_days": 3,
+  "count": 10,
+  "semi_count": 2,
+  "semi_min_met": true,
+  "picks": [
+    {
+      "rank": 1,
+      "full_name": "KiCad/kicad-source-mirror",
+      "url": "https://github.com/KiCad/kicad-source-mirror",
+      "description": "This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). Pull requests on GitHub are not accepted or watched.",
+      "topic": "semi",
+      "language": "C++",
+      "topics": [
+        "cad",
+        "eda",
+        "electronics",
+        "engineering",
+        "kicad",
+        "linux",
+        "macos",
+        "pcb",
+        "schematic",
+        "windows",
+        "wxwidgets"
+      ],
+      "license": "GPL-3.0",
+      "stars": 3407,
+      "forks": 850,
+      "created_at": "2013-12-02T01:35:37Z",
+      "pushed_at": "2027-01-02T03:25:50Z",
+      "growth": {
+        "since": "2026-12-22",
+        "window_days": 11,
+        "stars_gained": 68,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 70,
+      "verified_at": "2027-01-02T11:47:42+00:00"
+    },
+    {
+      "rank": 2,
+      "full_name": "LibrePCB/LibrePCB",
+      "url": "https://github.com/LibrePCB/LibrePCB",
+      "description": "A powerful, innovative and intuitive EDA suite for everyone!",
+      "topic": "semi",
+      "language": "C++",
+      "topics": [
+        "cad",
+        "eda",
+        "electronics",
+        "hacktoberfest",
+        "linux",
+        "macos",
+        "pcb",
+        "qt",
+        "schematic",
+        "unix",
+        "windows"
+      ],
+      "license": "GPL-3.0",
+      "stars": 3125,
+      "forks": 359,
+      "created_at": "2015-06-19T17:21:08Z",
+      "pushed_at": "2027-01-01T08:27:43Z",
+      "growth": {
+        "since": "2026-12-22",
+        "window_days": 11,
+        "stars_gained": 37,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 69,
+      "verified_at": "2027-01-02T11:47:43+00:00"
+    },
+    {
+      "rank": 3,
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "topic": "ai",
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "docker",
+        "golang",
+        "homelab",
+        "nas",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "self-hosted",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc",
+        "web-terminal"
+      ],
+      "license": "Apache-2.0",
+      "stars": 7220,
+      "forks": 651,
+      "created_at": "2026-10-22T09:56:24Z",
+      "pushed_at": "2027-01-02T10:07:34Z",
+      "growth": {
+        "since": "2027-01-01",
+        "window_days": 1,
+        "stars_gained": 615,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 90,
+      "verified_at": "2027-01-02T11:47:43+00:00"
+    },
+    {
+      "rank": 4,
+      "full_name": "RitianLuo/HearthMagician",
+      "url": "https://github.com/RitianLuo/HearthMagician",
+      "description": "Hearthstone AI | 炉石传说 AI · Self-play PPO reinforcement learning, offline simulator and neural search. Top 50 Legend on the Chinese server.",
+      "topic": "ai",
+      "language": "C#",
+      "topics": [
+        "card-game",
+        "deep-reinforcement-learning",
+        "game-ai",
+        "hearthstone",
+        "hearthstone-ai",
+        "ppo",
+        "pytorch",
+        "reinforcement-learning",
+        "self-play",
+        "transformer"
+      ],
+      "license": "AGPL-3.0",
+      "stars": 105,
+      "forks": 33,
+      "created_at": "2026-12-31T16:39:35Z",
+      "pushed_at": "2027-01-02T00:27:58Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "ai-trending"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 79,
+      "verified_at": "2027-01-02T11:47:43+00:00"
+    },
+    {
+      "rank": 5,
+      "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
+      "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+      "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent-skill",
+        "ai-reel-editing-skill",
+        "ai-reel-editor",
+        "bangla-caption",
+        "claude-code-skill",
+        "claude-code-skills",
+        "claude-skills",
+        "free-video-editing",
+        "kinetic-reel-edit",
+        "reel-editing-skill-claude",
+        "skills",
+        "talking-head-reel-edit",
+        "text-behind-speaker",
+        "video",
+        "video-editing"
+      ],
+      "license": "NOASSERTION",
+      "stars": 296,
+      "forks": 8,
+      "created_at": "2026-12-29T18:41:30Z",
+      "pushed_at": "2026-12-30T18:47:16Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2027-01-02T11:47:44+00:00"
+    },
+    {
+      "rank": 6,
+      "full_name": "lokospace-ai/LokoSpace-AI-Desktop",
+      "url": "https://github.com/lokospace-ai/LokoSpace-AI-Desktop",
+      "description": "Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals, MCP & .lokoharness plugins.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "ai-desktop",
+        "ai-plugins",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "fde",
+        "forward-deployed-engineering",
+        "human-in-the-loop",
+        "mcp",
+        "multi-agent",
+        "plugin-sdk",
+        "typescript",
+        "workflow-automation"
+      ],
+      "license": "MIT",
+      "stars": 185,
+      "forks": 33,
+      "created_at": "2026-12-30T14:20:26Z",
+      "pushed_at": "2026-12-30T14:22:30Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 78,
+      "verified_at": "2027-01-02T11:47:44+00:00"
+    },
+    {
+      "rank": 7,
+      "full_name": "ZDisket/Tambora",
+      "url": "https://github.com/ZDisket/Tambora",
+      "description": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
+      "topic": "ai",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "blender",
+        "blender-addon",
+        "denoising",
+        "ray-tracing",
+        "real-time-rendering",
+        "render-engine",
+        "vulkan"
+      ],
+      "license": "GPL-3.0",
+      "stars": 380,
+      "forks": 28,
+      "created_at": "2026-12-28T22:30:12Z",
+      "pushed_at": "2027-01-02T01:33:22Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 76,
+      "verified_at": "2027-01-02T11:47:45+00:00"
+    },
+    {
+      "rank": 8,
+      "full_name": "examslice/examslice",
+      "url": "https://github.com/examslice/examslice",
+      "description": "Local-first WebGPU/CPU (WASM) exam splitting & nesting engine in the browser · 零后端浏览器本地试卷切题与多级嵌套引擎（支持双栏/三栏/65-35 教辅）",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "computer-vision",
+        "document-layout",
+        "edtech",
+        "exam-splitting",
+        "layout-analysis",
+        "local-first",
+        "ocr",
+        "onnx",
+        "onnxruntime-web",
+        "pdf",
+        "question-segmentation",
+        "transformer",
+        "typescript",
+        "wasm",
+        "webassembly",
+        "webgpu"
+      ],
+      "license": "NOASSERTION",
+      "stars": 233,
+      "forks": 26,
+      "created_at": "2026-12-30T10:37:09Z",
+      "pushed_at": "2027-01-02T08:22:48Z",
+      "growth": {
+        "since": "2027-01-01",
+        "window_days": 1,
+        "stars_gained": 125,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 76,
+      "verified_at": "2027-01-02T11:47:45+00:00"
+    },
+    {
+      "rank": 9,
+      "full_name": "Zenshi-dev/zenshi",
+      "url": "https://github.com/Zenshi-dev/zenshi",
+      "description": "Desktop coding agent, multi-provider API router with key failover, multi-agent Swarm, and Rust sandbox for Windows, macOS, and Linux.",
+      "topic": "ai",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "coding-agent",
+        "desktop-app",
+        "electron",
+        "mcp",
+        "model-router",
+        "multi-agent",
+        "react",
+        "rust",
+        "sandbox",
+        "swarm",
+        "typescript"
+      ],
+      "license": "Apache-2.0",
+      "stars": 137,
+      "forks": 10,
+      "created_at": "2026-12-30T06:18:00Z",
+      "pushed_at": "2027-01-02T10:36:10Z",
+      "growth": null,
+      "evidence": {
+        "sources": [
+          "search"
+        ],
+        "hn_title": null,
+        "hn_score": null,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 75,
+      "verified_at": "2027-01-02T11:47:46+00:00"
+    },
+    {
+      "rank": 10,
+      "full_name": "sunmodza/picgrep",
+      "url": "https://github.com/sunmodza/picgrep",
+      "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "topic": "ai",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "clip",
+        "computer-vision",
+        "dataset-curation",
+        "developer-tools",
+        "gemini-cli-extension",
+        "grep",
+        "image-search",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "onnx",
+        "playwright",
+        "rust",
+        "semantic-search",
+        "yolo"
+      ],
+      "license": "MIT",
+      "stars": 459,
+      "forks": 15,
+      "created_at": "2026-12-29T18:36:56Z",
+      "pushed_at": "2027-01-02T07:27:09Z",
+      "growth": {
+        "since": "2027-01-01",
+        "window_days": 1,
+        "stars_gained": 110,
+        "source": "star_snapshots"
+      },
+      "evidence": {
+        "sources": [
+          "search",
+          "hn"
+        ],
+        "hn_title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "hn_score": 227,
+        "hf_title": null,
+        "hf_upvotes": null
+      },
+      "score": 73,
+      "verified_at": "2027-01-02T11:47:46+00:00"
+    }
+  ]
+}

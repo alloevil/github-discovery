@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-02",
+ "source": "https://github.com/trending?since=daily",
+ "repos": [
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 365533,
+   "language": "Shell"
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 228844,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "unslothai/unsloth",
+   "stars": 86776,
+   "language": "Python"
+  },
+  {
+   "full_name": "LadybirdBrowser/ladybird",
+   "stars": 73774,
+   "language": "Rust"
+  },
+  {
+   "full_name": "storytold/craft-anything",
+   "stars": 58833,
+   "language": "Rust"
+  },
+  {
+   "full_name": "soxoj/maigret",
+   "stars": 44086,
+   "language": "Python"
+  },
+  {
+   "full_name": "AlexsJones/llmfit",
+   "stars": 42641,
+   "language": "Rust"
+  },
+  {
+   "full_name": "stanfordnlp/dspy",
+   "stars": 40216,
+   "language": "Python"
+  },
+  {
+   "full_name": "anefzaoui/misterdownloadmanager",
+   "stars": 29229,
+   "language": "Rust"
+  },
+  {
+   "full_name": "monicahq/monica",
+   "stars": 26603,
+   "language": "PHP"
+  },
+  {
+   "full_name": "shinyobjectz/raea",
+   "stars": 10514,
+   "language": "TypeScript"
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 10381,
+   "language": "Rust"
+  },
+  {
+   "full_name": "hatchet-dev/hatchet",
+   "stars": 9293,
+   "language": "Go"
+  },
+  {
+   "full_name": "t8y2/motty",
+   "stars": 7220,
+   "language": "Go"
+  },
+  {
+   "full_name": "NVIDIA/SkillEvaluator",
+   "stars": 6187,
+   "language": "Python"
+  }
+ ]
+}
